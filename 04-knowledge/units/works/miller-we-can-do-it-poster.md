@@ -8,7 +8,7 @@ sources:
     evidence_ref:
       doc_id: "wdh-37"
       chapter_id: "37"
-      source_file_status: needs_precise_source_file
+      source_file: "02-sources/original-pdfs/chapter-37.pdf"
   - citation: "U.S. National Archives. We can do it!, NAID 535413."
     url: "https://www.archives.gov/research/still-pictures/highlights/we-can-do-it"
     location: "作品记录、年代及初期使用语境"
@@ -18,7 +18,7 @@ confidence: low
 consensus: tentative
 source_count: 2
 evidence_status: partially_verified
-version: 2
+version: 3
 ---
 
 ## 描述

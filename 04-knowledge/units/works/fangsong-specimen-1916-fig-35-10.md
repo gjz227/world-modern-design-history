@@ -8,14 +8,14 @@ sources:
     evidence_ref:
       doc_id: "wdh-35"
       chapter_id: "35"
-      source_file_status: needs_precise_source_file
+      source_file: "02-sources/original-pdfs/chapter-35.pdf"
 created: 2026-12-05
 updated: 2026-12-05
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 2
+version: 3
 ---
 
 ## 描述
@@ -46,7 +46,7 @@ The figure documents a specimen dated 1916 rather than the full history of Fangs
 
 未批准正式关系。
 
-- **比较阅读，非正式关系：** [阿卡维新阿拉伯字母第二方案](akkawi-arabic-letter-design-fig-32-11.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- **比较阅读，非正式关系：** [新罗马字样](times-new-roman-specimen.md)。与本卡的问题对应：比较两件字样进入出版的场景，不推定存在继承关系。
 - [第 35 章知识元分析](../../../chapters/35.md#知识元分析)
 
 ## 验证状态

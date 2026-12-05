@@ -8,14 +8,14 @@ sources:
     evidence_ref:
       doc_id: "wdh-09"
       chapter_id: "09"
-      source_file_status: needs_precise_source_file
+      source_file: "02-sources/original-pdfs/chapter-09.pdf"
 created: 2026-12-05
 updated: 2026-12-05
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 2
+version: 3
 ---
 
 ## 描述
@@ -55,7 +55,7 @@ The illustrated tea service is an example of everyday product design described i
 
 ## 验证状态
 
-基于原书页定位与 OCR 初读；原件图注还需复核，不作独立验证或硬门禁通过声明。没有上传原始 PDF，不虚填源文件路径和核验日期。
+基于原书页定位与 OCR 初读；原件图注还需复核，不作独立验证或硬门禁通过声明。[底本 PDF](../../../02-sources/original-pdfs/chapter-09.pdf)现已归档。核验日期仍按实际核验范围登记。
 
 增补时查看了图 9.04 的原图图注与同页讨论；标题改用「电镀」，旧文件名保留以维持链接。
 

@@ -8,14 +8,14 @@ sources:
     evidence_ref:
       doc_id: "wdh-03"
       chapter_id: "03"
-      source_file_status: needs_precise_source_file
+      source_file: "02-sources/original-pdfs/chapter-03.pdf"
 created: 2026-12-05
 updated: 2026-12-05
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,8 @@ The chapter illustrates a terracotta drinking cup bearing a stable scene. [wdh-0
 - **材料与图像：** 赤陶饮杯表面绘制马厩场景；人物是器物描绘的题材，不是此卡的独立研究对象。 [wdh-03，PDF p.4，图 3.01]
 
 - **材料与题材：** 雅典赤陶饮杯，表面绘马厩和骑乘相关人物；器形承担饮用，杯面承担叙事。 [wdh-03，PDF p.4，图 3.01]
+
+- **断代与绘饰归属（据原书图注）：** 约公元前 540 年；图注将绘饰归于画家阿玛西斯（Amasis），不据此推定陶坯制作者或工作坊。[wdh-03，PDF p.4，图 3.01；证据 003]
 
 ## 历史意义
 
@@ -51,7 +53,7 @@ The chapter illustrates a terracotta drinking cup bearing a stable scene. [wdh-0
 
 ## 验证状态
 
-- 已登记原书片段与源文件目录。原始扫描未随仓库发布，因此没有填写不存在的 `source_file` 路径。
+- 已登记原书片段与源文件目录。原书扫描已归档，当前可打开[底本 PDF](../../../02-sources/original-pdfs/chapter-03.pdf)回查。
 - 提炼依据含扫描识别文本；未把未校引语、外部来源或验证日期写成已有事实。此处未填写 `last_verified`、`review_due`，不宣称通过正式字段门禁。
 - [逐条证据与定位](../../quality/evidence/works/attic-kylix-fig-3-01.md)
 

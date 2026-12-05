@@ -8,14 +8,14 @@ sources:
     evidence_ref:
       doc_id: "wdh-07"
       chapter_id: "07"
-      source_file_status: needs_precise_source_file
+      source_file: "02-sources/original-pdfs/chapter-07.pdf"
 created: 2026-12-05
 updated: 2026-12-05
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -51,7 +51,7 @@ Figure 7.19 documents this edition associated with Hon’ami Kōetsu and Suminok
 
 ## 验证状态
 
-- 已登记原书片段与源文件目录。原始扫描未随仓库发布，因此没有填写不存在的 `source_file` 路径。
+- 已登记原书片段与源文件目录。原书扫描已归档，当前可打开[底本 PDF](../../../02-sources/original-pdfs/chapter-07.pdf)回查。
 - 提炼依据含扫描识别文本；未把未校引语、外部来源或验证日期写成已有事实。此处未填写 `last_verified`、`review_due`，不宣称通过正式字段门禁。
 - [逐条证据与定位](../../quality/evidence/publications/tales-of-ise-1608-print.md)
 

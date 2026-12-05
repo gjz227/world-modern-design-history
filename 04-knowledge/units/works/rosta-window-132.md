@@ -8,14 +8,14 @@ sources:
     evidence_ref:
       doc_id: "wdh-20"
       chapter_id: "20"
-      source_file_status: needs_precise_source_file
+      source_file: "02-sources/original-pdfs/chapter-20.pdf"
 created: 2026-12-05
 updated: 2026-12-05
 consensus: tentative
 confidence: low
 source_count: 1
 evidence_status: unverified
-version: 2
+version: 3
 ---
 
 ## 描述

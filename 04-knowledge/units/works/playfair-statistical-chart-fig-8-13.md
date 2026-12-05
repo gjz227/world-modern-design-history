@@ -8,14 +8,14 @@ sources:
     evidence_ref:
       doc_id: "wdh-08"
       chapter_id: "08"
-      source_file_status: needs_precise_source_file
+      source_file: "02-sources/original-pdfs/chapter-08.pdf"
 created: 2026-12-05
 updated: 2026-12-05
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 2
+version: 3
 ---
 
 ## 描述
@@ -32,7 +32,7 @@ The chapter uses the chart as a published visual form for statistics; it is dist
 
 ## 历史意义
 
-价格以纵向黑色量形呈现、工资为折线、王朝为时间段，共用历史时间轴。用这三层读图，而不是套用邻段所述苏格兰贸易的柱状图。（基于上述底本的分析，不作独立事实证据。）
+价格以纵向黑色量形呈现、工资为折线、君主在位时期用时间段标示，共用历史时间轴。用这三层读图，而不是套用邻段所述苏格兰贸易的柱状图。（基于上述底本的分析，不作独立事实证据。）
 
 ## 比较与研究问题
 
@@ -51,7 +51,7 @@ The chapter uses the chart as a published visual form for statistics; it is dist
 
 ## 验证状态
 
-基于原书页定位与 OCR 初读；原件图注还需复核，不作独立验证或硬门禁通过声明。没有上传原始 PDF，不虚填源文件路径和核验日期。
+基于原书页定位与 OCR 初读；已对照图题和出处图注；其余解释和外部来源未作全量核验。[底本 PDF](../../../02-sources/original-pdfs/chapter-08.pdf)现已归档。核验日期仍按实际核验范围登记。
 
 增补时查看了图 8.13 原图标题及图形，不采信相邻段落对其他统计图的描述作为此图题名。
 

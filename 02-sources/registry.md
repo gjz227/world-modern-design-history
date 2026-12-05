@@ -5,7 +5,7 @@
 - 证据独立性组：`book_wdh`，章节间不算独立互证
 - 引用页码：对应拆分 PDF 的物理页，从 1 起算；不与书页码混用。
 
-[原书扫描 PDF 清单与 SHA-256](original-pdfs/README.md)。按底本物理页回查；旧知识卡中「原始 PDF 未随仓库发布」为分析初稿当时的记录。
+[原书扫描 PDF 清单与 SHA-256](original-pdfs/README.md)。按底本物理页回查。知识卡中的 `sources[].evidence_ref.source_file` 已指向对应扫描。
 
 ## 37 个编号章节
 
