@@ -4,7 +4,9 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-attic-kylix-fig-3-01-001 | attic-kylix-fig-3-01 | claim-attic-kylix-fig-3-01-01 · 对象辨识 | wdh-03 | PDF p.4，图 3.01 | | entity_identity_only | book_wdh | |
+| evd-attic-kylix-fig-3-01-001 | attic-kylix-fig-3-01 | claim-attic-kylix-fig-3-01-01 · 对象辨识 | wdh-03 | PDF p.4，图 3.01 | 赤陶基里克斯（水杯） | entity_identity_only | book_wdh | |
 | evd-attic-kylix-fig-3-01-002 | attic-kylix-fig-3-01 | claim-attic-kylix-fig-3-01-02 · 材料与图像 | wdh-03 | PDF p.4，图 3.01 | | source_claim | book_wdh | |
 
 [对应知识卡](../../../units/works/attic-kylix-fig-3-01.md) · [断言登记](../../claims-ch01-07.md)
+
+**原图局部核对（2026-12-05）：**仅核对 evd-attic-kylix-fig-3-01-001 的 PDF p.4、图 3.01。图注核见赤陶饮杯和马厩画面；图中人物不是该卡对象。 [复核表](../../figure-review-ch01-37.md)

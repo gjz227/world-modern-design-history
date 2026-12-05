@@ -2,6 +2,8 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-normandie-pitcher-fig-28-02-001 | normandie-pitcher-fig-28-02 | claim-normandie-pitcher-fig-28-02-01 · 描述 | wdh-28 | PDF p.10，图 28.02 | | source_claim | book_wdh | |
+| evd-normandie-pitcher-fig-28-02-001 | normandie-pitcher-fig-28-02 | claim-normandie-pitcher-fig-28-02-01 · 描述 | wdh-28 | PDF p.10，图 28.02 | “诺曼底”水壶，1935年 | source_claim | book_wdh | |
 
-引文未逐字对照，留空。[知识卡](../../../units/works/normandie-pitcher-fig-28-02.md) · [断言账](../../claims-ch24-37.md)
+未逐字对照的项目继续留空。[知识卡](../../../units/works/normandie-pitcher-fig-28-02.md) · [断言账](../../claims-ch24-37.md)
+
+**原图局部核对（2026-12-05）：**仅核对 evd-normandie-pitcher-fig-28-02-001 的 PDF p.10、图 28.02。图注确认是水壶，不是同名客轮。 [复核表](../../figure-review-ch01-37.md)

@@ -43,3 +43,5 @@ The caption identifies one numbered panel rather than the complete series. [wdh-
 ## 参考文献
 
 1. 《世界设计史》第 20 章，PDF p.6，图 20.04。[来源登记](../../../02-sources/registry.md) · [证据定位](../../quality/evidence/works/rosta-window-132.md)
+
+**原图局部核对：**已对照 PDF p.6、图 20.04 的图注；复核仅覆盖该条，不代表整卡或独立来源已验证。[见原图复核表](../../quality/figure-review-ch01-37.md)。

@@ -45,3 +45,5 @@ The caption locates the Brahmi text on the remains of an Ashokan pillar in India
 ## 参考文献
 
 1. 《世界设计史》第一卷，第 5 章〈亚洲、非洲和美洲〉，PDF p.12，图 5.07。[底本登记](../../../02-sources/registry.md)
+
+**原图局部核对：**已对照 PDF p.12、图 5.07 的图注；复核仅覆盖该条，不代表整卡或独立来源已验证。[见原图复核表](../../quality/figure-review-ch01-37.md)。

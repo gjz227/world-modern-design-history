@@ -43,3 +43,5 @@ The 1905 cover documents a printed publication rather than a particular performa
 ## 参考文献
 
 1. 《世界设计史》第二卷，第 30 章〈拉丁美洲：智利、阿根廷〉，PDF p.10，图 30.03。[来源登记](../../../02-sources/registry.md) · [证据定位](../../quality/evidence/publications/chilean-opera-cover-fig-30-03.md)
+
+**原图局部核对：**已对照 PDF p.10、图 30.03 的图注；复核仅覆盖该条，不代表整卡或独立来源已验证。[见原图复核表](../../quality/figure-review-ch01-37.md)。

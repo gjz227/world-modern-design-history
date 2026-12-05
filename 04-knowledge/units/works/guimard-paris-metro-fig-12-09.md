@@ -43,3 +43,5 @@ The card concerns the entrance design shown, distinct from the lettering example
 ## 参考文献
 
 1. 《世界设计史》第一卷，第 12 章〈新艺术和装饰的冲动〉，PDF p.13，图 12.09。[来源登记](../../../02-sources/registry.md) · [证据](../../quality/evidence/works/guimard-paris-metro-fig-12-09.md)
+
+**原图局部核对：**已对照 PDF p.13、图 12.09 的图注；复核仅覆盖该条，不代表整卡或独立来源已验证。[见原图复核表](../../quality/figure-review-ch01-37.md)。

@@ -43,3 +43,5 @@ An example of mechanized British spinning, distinct from the water frame discuss
 ## 参考文献
 
 1. 《世界设计史》第一卷，第 8 章〈欧洲与美国的工业革命〉，PDF p.2，图 8.01。[来源登记](../../../02-sources/registry.md) · [证据](../../quality/evidence/works/spinning-jenny-fig-8-01.md)
+
+**原图局部核对：**已对照 PDF p.2、图 8.01 的图注；复核仅覆盖该条，不代表整卡或独立来源已验证。[见原图复核表](../../quality/figure-review-ch01-37.md)。

@@ -43,3 +43,5 @@ The pictured edition documents Pugin’s position in the Gothic Revival discussi
 ## 参考文献
 
 1. 《世界设计史》第一卷，第 9 章〈博览会时代：英国〉，PDF p.5，图 9.02。[来源登记](../../../02-sources/registry.md) · [证据](../../quality/evidence/publications/pugin-contrasts-1836.md)
+
+**原图局部核对：**已对照 PDF p.5、图 9.02 的图注；复核仅覆盖该条，不代表整卡或独立来源已验证。[见原图复核表](../../quality/figure-review-ch01-37.md)。

@@ -43,3 +43,5 @@ The caption presents an 1882 tram as an example of German industrial design. [wd
 ## 参考文献
 
 1. 《世界设计史》第一卷，第 11 章〈博览会时代：英国之外的欧洲〉，PDF p.12，图 11.06。[来源登记](../../../02-sources/registry.md) · [证据](../../quality/evidence/works/siemens-halske-tram-fig-11-06.md)
+
+**原图局部核对：**已对照 PDF p.12、图 11.06 的图注；复核仅覆盖该条，不代表整卡或独立来源已验证。[见原图复核表](../../quality/figure-review-ch01-37.md)。

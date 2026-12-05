@@ -4,7 +4,9 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-tres-riches-heures-october-001 | tres-riches-heures-october | claim-tres-riches-heures-october-01 · 对象辨识 | wdh-04 | PDF p.11，图 4.05 | | entity_identity_only | book_wdh | |
+| evd-tres-riches-heures-october-001 | tres-riches-heures-october | claim-tres-riches-heures-october-01 · 对象辨识 | wdh-04 | PDF p.11，图 4.05 | 福利奥（十月） | entity_identity_only | book_wdh | |
 | evd-tres-riches-heures-october-002 | tres-riches-heures-october | claim-tres-riches-heures-october-02 · 媒介与改类理由 | wdh-04 | PDF p.11，图 4.05 | | source_claim | book_wdh | |
 
 [对应知识卡](../../../units/works/tres-riches-heures-october.md) · [断言登记](../../claims-ch01-07.md)
+
+**原图局部核对（2026-12-05）：**仅核对 evd-tres-riches-heures-october-001 的 PDF p.11、图 4.05。图注明确为时祷书十月页；不据图注给整部手稿断代。 [复核表](../../figure-review-ch01-37.md)

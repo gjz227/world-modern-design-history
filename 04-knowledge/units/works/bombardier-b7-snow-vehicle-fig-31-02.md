@@ -43,3 +43,5 @@ The caption gives a 1937 snow vehicle as an example of transport designed for lo
 ## 参考文献
 
 1. 《世界设计史》第二卷，第 31 章〈英联邦国家：加拿大、澳大利亚和新西兰〉，PDF p.15，图 31.02。[来源登记](../../../02-sources/registry.md) · [证据定位](../../quality/evidence/works/bombardier-b7-snow-vehicle-fig-31-02.md)
+
+**原图局部核对：**已对照 PDF p.15、图 31.02 的图注；复核仅覆盖该条，不代表整卡或独立来源已验证。[见原图复核表](../../quality/figure-review-ch01-37.md)。

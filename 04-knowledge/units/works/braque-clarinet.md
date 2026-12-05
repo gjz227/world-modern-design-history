@@ -43,3 +43,5 @@ The caption identifies one work dated 1913. [wdh-18，PDF p.8，图 18.04]
 ## 参考文献
 
 1. 《世界设计史》第 18 章，PDF p.8，图 18.04。[来源登记](../../../02-sources/registry.md) · [证据定位](../../quality/evidence/works/braque-clarinet.md)
+
+**原图局部核对：**已对照 PDF p.8、图 18.04 的图注；复核仅覆盖该条，不代表整卡或独立来源已验证。[见原图复核表](../../quality/figure-review-ch01-37.md)。

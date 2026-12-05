@@ -13,4 +13,4 @@
 
 **入口：** [章节目录](chapters/README.md) · [辅助资料说明](chapters/supplementary.md) · [来源登记](02-sources/registry.md) · [覆盖与质量记录](04-processing/reports/coverage.md) · [统一入库规则](04-processing/workflow-profile.md)
 
-
+[原图图注抽核：每章 1 条](04-knowledge/quality/figure-review-ch01-37.md)

@@ -43,3 +43,5 @@ The 1935 pitcher is an object with a name, not the ocean liner itself. [wdh-28�
 ## 参考文献
 
 1. 《世界设计史》第二卷，第 28 章〈美国〉，PDF p.10，图 28.02。[来源登记](../../../02-sources/registry.md) · [证据定位](../../quality/evidence/works/normandie-pitcher-fig-28-02.md)
+
+**原图局部核对：**已对照 PDF p.10、图 28.02 的图注；复核仅覆盖该条，不代表整卡或独立来源已验证。[见原图复核表](../../quality/figure-review-ch01-37.md)。

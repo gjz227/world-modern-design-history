@@ -43,3 +43,5 @@ The caption associates the pictured gourd vessel with dairy storage without gene
 ## 参考文献
 
 1. 《世界设计史》第二卷，第 33 章〈非洲〉，PDF p.7，图 33.01。[来源登记](../../../02-sources/registry.md) · [证据定位](../../quality/evidence/works/fulani-gourd-vessel-fig-33-01.md)
+
+**原图局部核对：**已对照 PDF p.7、图 33.01 的图注；复核仅覆盖该条，不代表整卡或独立来源已验证。[见原图复核表](../../quality/figure-review-ch01-37.md)。

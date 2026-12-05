@@ -43,3 +43,5 @@ The caption identifies the pictured PH 4-3 table lamp with a 1927 date. [wdh-26�
 ## 参考文献
 
 1. 《世界设计史》第二卷，第 26 章〈斯堪的纳维亚〉，PDF p.11，图 26.09。[来源登记](../../../02-sources/registry.md) · [证据定位](../../quality/evidence/works/henningsen-ph-4-3-fig-26-09.md)
+
+**原图局部核对：**已对照 PDF p.11、图 26.09 的图注；复核仅覆盖该条，不代表整卡或独立来源已验证。[见原图复核表](../../quality/figure-review-ch01-37.md)。

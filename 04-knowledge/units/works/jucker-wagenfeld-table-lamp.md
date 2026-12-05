@@ -43,3 +43,5 @@ The caption names both designers without resolving their individual roles. [wdh-
 ## 参考文献
 
 1. 《世界设计史》第 21 章，PDF p.12，图 21.10。[来源登记](../../../02-sources/registry.md) · [证据定位](../../quality/evidence/works/jucker-wagenfeld-table-lamp.md)
+
+**原图局部核对：**已对照 PDF p.12、图 21.10 的图注；复核仅覆盖该条，不代表整卡或独立来源已验证。[见原图复核表](../../quality/figure-review-ch01-37.md)。

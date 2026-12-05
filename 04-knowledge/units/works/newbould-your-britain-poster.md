@@ -1,5 +1,5 @@
 ---
-title: "纽博尔德《你的英国》海报（Frank Newbould’s Your Britain Poster）"
+title: "纽博尔德《你的英国，为她而战》海报（Frank Newbould’s Your Britain Poster）"
 name_en: "Frank Newbould’s Your Britain Poster"
 type: work
 sources:
@@ -26,7 +26,7 @@ The caption identifies the 1942 poster as an individual example of British publi
 
 ## 核心内容
 
-**收录边界：** 这一条目指 纽博尔德《你的英国》海报 的图示对象，不合并同名的品牌、组织或其他实物。
+**收录边界：** 这一条目指 纽博尔德《你的英国，为她而战》海报 的图示对象，不合并同名的品牌、组织或其他实物。
 
 ## 在层级体系中的位置
 
@@ -43,3 +43,5 @@ The caption identifies the 1942 poster as an individual example of British publi
 ## 参考文献
 
 1. 《世界设计史》第二卷，第 37 章〈二战时期〉，PDF p.59，图 37.24。[来源登记](../../../02-sources/registry.md) · [证据定位](../../quality/evidence/works/newbould-your-britain-poster.md)
+
+**原图局部核对：**已对照 PDF p.59、图 37.24 的图注；复核仅覆盖该条，不代表整卡或独立来源已验证。[见原图复核表](../../quality/figure-review-ch01-37.md)。

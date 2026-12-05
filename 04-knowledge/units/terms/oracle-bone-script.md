@@ -45,3 +45,5 @@ A Shang-period example anchors the chapter’s discussion of early Chinese writi
 ## 参考文献
 
 1. 《世界设计史》第一卷，第 2 章〈早期文明〉，PDF p.17，图 2.11。[底本登记](../../../02-sources/registry.md)
+
+**原图局部核对：**已对照 PDF p.17、图 2.11 的图注；复核仅覆盖该条，不代表整卡或独立来源已验证。[见原图复核表](../../quality/figure-review-ch01-37.md)。

@@ -43,3 +43,5 @@ The pictured peony pattern is one documented drawing, not a proxy for the entire
 ## 参考文献
 
 1. 《世界设计史》第一卷，第 10 章〈手工艺理想与艺术运动：英国及其他地区〉，PDF p.6，图 10.02。[来源登记](../../../02-sources/registry.md) · [证据](../../quality/evidence/works/kate-faulkner-peony-fig-10-02.md)
+
+**原图局部核对：**已对照 PDF p.6、图 10.02 的图注；复核仅覆盖该条，不代表整卡或独立来源已验证。[见原图复核表](../../quality/figure-review-ch01-37.md)。

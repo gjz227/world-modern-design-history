@@ -1,5 +1,5 @@
 ---
-title: "马萨格尔 1928 年哈瓦那杂志封面（Conrado Massaguer’s Havana Magazine Cover）"
+title: "马萨格尔《生活》杂志哈瓦那号封面（Conrado Massaguer’s Havana Magazine Cover）"
 name_en: "Conrado Massaguer’s Havana Magazine Cover"
 type: publication
 sources:
@@ -26,7 +26,7 @@ The caption documents a Havana periodical cover without resolving the full bibli
 
 ## 核心内容
 
-**收录边界：** 这一条目指 马萨格尔 1928 年哈瓦那杂志封面 的图示对象，不合并同名的品牌、组织或其他实物。
+**收录边界：** 这一条目指 马萨格尔《生活》杂志哈瓦那号封面 的图示对象，不合并同名的品牌、组织或其他实物。
 
 ## 在层级体系中的位置
 
@@ -43,3 +43,5 @@ The caption documents a Havana periodical cover without resolving the full bibli
 ## 参考文献
 
 1. 《世界设计史》第二卷，第 29 章〈拉丁美洲：古巴、墨西哥和巴西〉，PDF p.13，图 29.03。[来源登记](../../../02-sources/registry.md) · [证据定位](../../quality/evidence/publications/social-havana-cover-fig-29-03.md)
+
+**原图局部核对：**已对照 PDF p.13、图 29.03 的图注；复核仅覆盖该条，不代表整卡或独立来源已验证。[见原图复核表](../../quality/figure-review-ch01-37.md)。
