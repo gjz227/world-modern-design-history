@@ -1,21 +1,10 @@
 # 上卷｜总论
 
-原书文件：`3总论.pdf` · 8 个原 PDF 物理页 · [图文来源总目录](README.md)
+原书文件：`3总论.pdf` · 8 个原 PDF 物理页 · [原书图文总目录](README.md)
 
-这是原书的可搜索文字层和压缩页图，不是重新排版的校勘稿。每 4 页共用一张页图，点击可放大；页图保留原版插图和原始页序。原 PDF 页码从 1 起算，与书上印刷页码不同。OCR、分栏、特殊字符和断行都可能误识，引用请以扫描图或备份原件为准。
-
-### 页图 1–4
-
-<details>
-<summary>展开原书页图（PDF p. 1–4）</summary>
-
-[![原书扫描页 1–4](volume-1-overview-p001-004.jpg)](volume-1-overview-p001-004.jpg)
-
-</details>
+按原 PDF 物理页分节。同页以原书栏序组织，图版只截取插图、封面或图表本身，放回对应图注前；图下注明原图号、原页与栏位。Markdown 的单栏流不复刻扫描页的像素坐标。文字为底本的可搜索文字层，图注转写未逐条校勘，请勿当作核准引文。
 
 ## PDF p. 1
-
-[查看此页原图](volume-1-overview-p001-004.jpg)
 
 总论
 
@@ -133,8 +122,6 @@ Tomaszewski)、龟仓雄策(Yusaku Kamekura)
 
 ## PDF p. 2
 
-[查看此页原图](volume-1-overview-p001-004.jpg)
-
 016
 
 行的。这意味着不能对设计进行单一的定义，我
@@ -251,10 +238,6 @@ design)"这个术语。它表明在设计之前以实践
 
 ## PDF p. 3
 
-[查看此页原图](volume-1-overview-p001-004.jpg)
-
-017
-
 20世纪90年代的美国设计。
 
 我把不同社会和文化背景下的活动称之为设
@@ -311,6 +294,8 @@ design)"这个术语。它表明在设计之前以实践
 
 人艺术家，而不是一个有社会属性的艺术家。
 
+017
+
 相反，设计有艺术的成分，但其结果却总
 
 是被人们用作特定的目的。这并不否定它所传
@@ -364,8 +349,6 @@ William Morris to Walter Gropius)和齐格弗里
 (Mechanization Takes Command)分别于 20 世
 
 ## PDF p. 4
-
-[查看此页原图](volume-1-overview-p001-004.jpg)
 
 018
 
@@ -481,20 +464,7 @@ Design History) 上。
 
 新的历史研究受到越来越多自身学科课程体系的
 
-### 页图 5–8
-
-<details>
-<summary>展开原书页图（PDF p. 5–8）</summary>
-
-[![原书扫描页 5–8](volume-1-overview-p005-008.jpg)](volume-1-overview-p005-008.jpg)
-
-</details>
-
 ## PDF p. 5
-
-[查看此页原图](volume-1-overview-p005-008.jpg)
-
-019
 
 束缚。鉴于教材出版商更愿意将设计史课程的学
 
@@ -551,6 +521,8 @@ Design History) 上。
 他在早期形式的视觉交流和更现代的视觉交流之
 
 间建立了连续性，相比以往，这给了平面设计史
+
+019
 
 经历更长的时间轨迹以充分理由，也可以说是一
 
@@ -609,8 +581,6 @@ Lucie-Smith )的小书《家具》(Furniture)就以
 原因之一是主要的博物馆在许多年以前就开始搜
 
 ## PDF p. 6
-
-[查看此页原图](volume-1-overview-p005-008.jpg)
 
 020
 
@@ -724,10 +694,6 @@ Lucie-Smith )的小书《家具》(Furniture)就以
 
 ## PDF p. 7
 
-[查看此页原图](volume-1-overview-p005-008.jpg)
-
-021
-
 史运动逐渐兴起并因此出现了大量的相关文献，
 
 世界历史学会、期刊和年度研讨会也风头正劲。
@@ -783,6 +749,8 @@ Adamson)、乔治♦雷诺士( Giorgio Riel lo )、
 样被严肃对待。一个关于跨学科历史突破边缘化
 
 的例子是费尔南，布罗代尔(Fernand Braudel)
+
+021
 
 的《15到18世纪的文明和资本主义X Civilization
 
@@ -841,8 +809,6 @@ and Capitalism, 15th-18th Centuries),这是—本
 特点很重要，并且我把这些作为我叙述的一部分,
 
 ## PDF p. 8
-
-[查看此页原图](volume-1-overview-p005-008.jpg)
 
 022
 

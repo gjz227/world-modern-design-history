@@ -1,29 +1,16 @@
 # 第15章其他各个地区的初步工业化
 
-原书文件：`第15章其他各个地区的初步工业化.pdf` · 30 个原 PDF 物理页 · [图文来源总目录](README.md)
+原书文件：`第15章其他各个地区的初步工业化.pdf` · 30 个原 PDF 物理页 · [原书图文总目录](README.md)
 
-这是原书的可搜索文字层和压缩页图，不是重新排版的校勘稿。每 4 页共用一张页图，点击可放大；页图保留原版插图和原始页序。原 PDF 页码从 1 起算，与书上印刷页码不同。OCR、分栏、特殊字符和断行都可能误识，引用请以扫描图或备份原件为准。
-
-### 页图 1–4
-
-<details>
-<summary>展开原书页图（PDF p. 1–4）</summary>
-
-[![原书扫描页 1–4](chapter-15-p001-004.jpg)](chapter-15-p001-004.jpg)
-
-</details>
+按原 PDF 物理页分节。同页以原书栏序组织，图版只截取插图、封面或图表本身，放回对应图注前；图下注明原图号、原页与栏位。Markdown 的单栏流不复刻扫描页的像素坐标。文字为底本的可搜索文字层，图注转写未逐条校勘，请勿当作核准引文。
 
 ## PDF p. 1
-
-[查看此页原图](chapter-15-p001-004.jpg)
 
 第15章其他各个地区的初步工业化
 
 (175() 1900)
 
 ## PDF p. 2
-
-[查看此页原图](chapter-15-p001-004.jpg)
 
 把"•简介
 
@@ -70,6 +57,8 @@
 国在某些行业已形成产业优势，如军工和海军舰
 
 船，但没有用以建立广义消费文明的基础构架。
+
+第15章 其他各个地区的初步工业化(1750--1900 )
 
 ・拉丁美洲
 
@@ -133,11 +122,9 @@
 
 里建立了有轨电车系统以取代马车。此外，还安
 
-第15章 其他各个地区的初步工业化(1750--1900 ) 472
+472
 
 ## PDF p. 3
-
-[查看此页原图](chapter-15-p001-004.jpg)
 
 装了煤气路灯以及遍及整个大陆的电力网络。作
 
@@ -203,6 +190,8 @@
 
 地区外的国际市场。此外，皮革也被加工和制成
 
+473
+
 各种产品，以满足家用或产业需求，包括鞋子、
 
 围裙和长裤，以及养马用的缰绳、皮带、包和桶。
@@ -263,11 +252,9 @@ Progresso a Vapor 和 Moreiro Carvalho e Ciao 至U 了
 
 的。在法国和美国革命的鼓舞下，知识分子们关
 
-473 世界设计史1
+世界设计史1
 
 ## PDF p. 4
-
-[查看此页原图](chapter-15-p001-004.jpg)
 
 注国外发生的重大事件，并找印刷商发表政治和
 
@@ -287,9 +274,15 @@ Progresso a Vapor 和 Moreiro Carvalho e Ciao 至U 了
 
 图像的需求。
 
+![原书图版（图号待核）](chapter-15-p004-funk-01.jpg)
+
+**原书图版（图号待核）** · 原 PDF 第 4 页 · 左栏
+
 图15Q1:伊格纳西奥•甘布里多，《墨西哥专辑》，扉页，1849年。
 
 版权信息：Courtesy of Boston Public Library
+
+第15章 其他各个地区的初步工业化(1750-1900)
 
 墨西哥
 
@@ -355,20 +348,9 @@ de Ledny White )作于1869年的评论《文艺复兴》
 
 可用的字体和装饰。历史学家玛丽安•加罗尼
 
-第15章 其他各个地区的初步工业化(1750-1900) 474
-
-### 页图 5–8
-
-<details>
-<summary>展开原书页图（PDF p. 5–8）</summary>
-
-[![原书扫描页 5–8](chapter-15-p005-008.jpg)](chapter-15-p005-008.jpg)
-
-</details>
+474
 
 ## PDF p. 5
-
-[查看此页原图](chapter-15-p005-008.jpg)
 
 (Marian Garone)所指出，他的书里包括了
 
@@ -434,6 +416,8 @@ Guadalupe Posada, 1852—1913 年)的作品却是
 
 奇幻故事、菜谱、歌谱，甚至还有情书写作指
 
+475
+
 南。波萨达也为阿罗约那些有关时事的宽幅报
 
 纸画插图，同时还向这位出版商创建的大众性
@@ -498,81 +482,141 @@ von Stuck )以及19世纪德国浪漫主义画家阿诺
 
 诗歌绘制插图外，鲁拉斯也为杂志设计刊头、装 434
 
-475 世界设计史1
+世界设计史1
 
 ## PDF p. 6
 
-[查看此页原图](chapter-15-p005-008.jpg)
-
-on enviado d，di Nadte 6«
-
-«o al Pantada
-
-Eapantan
-
-Todoa faeron militareB；
-
-C»!，ver» « el
-
-看历痴 Mo &amp; 191ft
+Nadte 6«
 
 Diciendo misa ias veo； ? r*8pon»ofi p»r» s! Pap*
 
-l^^iv" fa4 la primer* Un Mpraaentaiita env^&gt; Y 顧 que&lt;Ucaiavera； De tantw eo«*a Pw *6.
+Y se hayeu en ^raetda Calaveru del mentdo.
 
-Laa ata son de (Mciales 量化cincuna曲痴(必a,
+•F todofl «na subaltern os
 
-奥carha como ana Si V 加摩自 l« eaiavewy
+Tembi&amp;n al fuerefio i~a
 
-Foercn granclea paraonaj"： 后 hlderon u)do a sa an崎。. Coma 戢&#93;es y cOM^sntes
+Son como bueom Gobiemoa
 
-M*yoraa can ehar«terM 。唾bum &amp;号 inatruedifej 知dig Mii cd&amp;veras CalaVWM del mootA.
+Su pugita en la Seats,
 
-•F todofl «na subaltern os Son como bueom Gobiemoa Calaveras del mantdn.
+Calaveras del mantdn.
 
-ibai加鹹方 pu1qv«« ijeree evK»L6, O^Isvvrs «■ *視遍i&#91; Pan sd@ 晔 e姉価幽
-
-Mpammoa p r el chino V vamofi viendc dsapueB, Qoe al Hegar A so dentine ；
-
-La moerte se 1« &#93;le«4 Eb sq Inmo eomo fœrce. Madnro wariLmvEots Pero que"6 la œ»dera Ps querer aer presideote 5 volviersn ^flsvE*
+«o al Pantada
 
 1£1 and at g I■飴 JI 城&amp;1, Fodit&lt;M «oa calaveraa u&amp;laveTM del montS
 
 iZ vcd oA jijMroo EiStjM
 
-Qne 8" nnmere la Idlee Que grite 依 caUvera: Va，Wts-oos «Q si panie4o.
+Foercn granclea paraonaj"：
 
-Ya «e ll«"6 el pantedn
+Laa ata son de (Mciales
 
-Y se hayeu en ^raetda Calaveru del mentdo.
+后 hlderon u)do a sa an崎。.
 
-Tembi&amp;n al fuerefio i~a Su pugita en la Seats,
+量化cincuna曲痴(必a,
 
-I
+Coma 戢&#93;es y cOM^sntes
 
-Calaveraa &amp;®1 montdii.
+M*yoraa can ehar«terM 。唾bum &amp;号 inatruedifej
 
-堂a 1*8 io8jta» placer a# Ha LiS«rav buena forWna, 狰oh aadar «»&amp;dienda Ena； Se vsEviMvs l»i»^D»L Lo m»wo el 務補 «L!e8«krL&gt; ^LM,s Im e«idiI«j«M»； Son ro/daa e»MvW&gt;«； Calavema de&#93; meilt&amp;i.
+Mpammoa p r el chino
 
-痴1笳該旗He 8u easa.
+知dig Mii cd&amp;veras
 
-£1 veaHedo* ,6 lag pem Loa aaeA moelail 負屈EAdcM, Sc han qneda^n eala«w*^ Y am Is, d竊*t_ Rhdoa.
+V vamofi viendc dsapueB,
 
-Con e) enc&lt;*rgo del Ray. Tu p*m«Hg ph^ntara Vaen mi ,sp^ssn!sr^6o, Pero quedd calavera Cala«era del moot^D.
+CalaVWM del mootA.
 
-Lot valientea tiradcr^, SoldaJw de ar tiller fa Juntos eon Ins sapadotM； G»laveras soo ・n este dh 岡 svl8sLu de primers
+Qoe al Hegar A so dentine ；
 
-图15.02:何塞•瓜达卢普•波萨达，1号，封面，1910年左右。
+l^^iv" fa4 la primer* Un Mpraaentaiita env^&gt; Y 顧 que&lt;Ucaiavera；
+
+C»!，ver» « el
+
+De tantw eo«*a Pw *6.
+
+![图 15.02](chapter-15-p006-f15-02-01.jpg)
+
+**图 15.02** · 原 PDF 第 6 页 · 左栏
+
+*原书图注首行（文字层转写）：何塞•瓜达卢普•波萨达，1号，封面，1910年左右。*
 
 版权信息：Library of Congress, LC-DIG-ppmsc-03450
 
-第15章 其他各个地区的初步工业化(1750-1900 ) 476
+第15章 其他各个地区的初步工业化(1750-1900 )
 
 MJTOZ.
 
-## PDF p. 7
+on enviado d，di
 
-[查看此页原图](chapter-15-p005-008.jpg)
+Con e) enc&lt;*rgo del Ray. Tu p*m«Hg ph^ntara
+
+La moerte se 1« &#93;le«4
+
+Vaen mi ,sp^ssn!sr^6o,
+
+Eb sq Inmo eomo fœrce.
+
+Pero quedd calavera
+
+Madnro wariLmvEots
+
+Cala«era del moot^D.
+
+Pero que"6 la œ»dera
+
+Lot valientea tiradcr^,
+
+Ps querer aer presideote 5 volviersn ^flsvE*
+
+SoldaJw de ar tiller fa Juntos eon Ins sapadotM；
+
+ibai加鹹方 pu1qv««
+
+G»laveras soo ・n este dh
+
+ijeree evK»L6,
+
+岡 svl8sLu de primers
+
+O^Isvvrs «■ *視遍i&#91; Pan sd@ 晔 e姉価幽
+
+Eapantan
+
+痴1笳該旗He 8u easa.
+
+Todoa faeron militareB；
+
+£1 veaHedo* ,6 lag pem Loa aaeA moelail 負屈EAdcM, Sc han qneda^n eala«w*^
+
+Qne 8" nnmere la Idlee
+
+Y am Is, d竊*t_ Rhdoa.
+
+Que grite 依 caUvera: Va，Wts-oos «Q si panie4o.
+
+Ya «e ll«"6 el pantedn
+
+Calaveraa &amp;®1 montdii.
+
+堂a 1*8 io8jta» placer a# Ha LiS«rav buena forWna, 狰oh aadar «»&amp;dienda Ena；
+
+奥carha como ana Si
+
+Se vsEviMvs l»i»^D»L
+
+V 加摩自 l« eaiavewy
+
+Lo m»wo el 務補 «L!e8«krL&gt; ^LM,s Im e«idiI«j«M»； Son ro/daa e»MvW&gt;«； Calavema de&#93; meilt&amp;i.
+
+I
+
+看历痴 Mo &amp; 191ft
+
+476
+
+## PDF p. 7
 
 饰性边框、首字母以及装饰图案。
 
@@ -598,9 +642,15 @@ Janeiro ),尽管这份报纸汲取了以前在葡萄牙和
 
 “* Sdux，（wwijaJ.—皆 vwdj^e, ja nio h* criu^1 M*3™。. 一Eatlo, quer dK-ra fhgo oo nig ? t* Suuu. — Pou 耽"城 ten； ignm torno cokMo, nuo ・* queimar « k^^.
 
-图15.03：《图画周刊》，封面，1869年。
+![图 15.03](chapter-15-p007-f15-03-01.jpg)
+
+**图 15.03** · 原 PDF 第 7 页 · 左栏
+
+*原书图注首行（文字层转写）：《图画周刊》，封面，1869年。*
 
 版权信息：Courtesy Arquivo Nacional - Ministerio da Justiga, Rio de Janeiro
+
+477
 
 弗朗西斯科•德•保拉•布里托(Francisco
 
@@ -666,11 +716,9 @@ Ilustrada} ±,这家刊物是巴西首批重要的画报
 
 继《图画周刊》之后，弗洛伊斯又启动了
 
-477 世界设计史1
+世界设计史1
 
 ## PDF p. 8
-
-[查看此页原图](chapter-15-p005-008.jpg)
 
 其他几种画报，包括1876年至1878年之间发
 
@@ -726,7 +774,7 @@ Aventuras de Ze Caiporao
 
 Heinrich Carls, 1808—1894 年)。他的平版印刷
 
-435 公司承担了各种印刷工作，如往来信件、公文，
+公司承担了各种印刷工作，如往来信件、公文， 435
 
 以及其正式文件，还有地图、乐谱、肖像和画报
 
@@ -735,6 +783,8 @@ Heinrich Carls, 1808—1894 年)。他的平版印刷
 雪茄烟和其他产品创作和印刷商标。这些商标风
 
 格各异，它们将取自学院派绘画的图像拼合在一
+
+第15章 其他各个地区的初步工业化(1750-1900 )
 
 起，字体富于装饰感。
 
@@ -798,22 +848,15 @@ Collivadino, 1869—1945 年)，这是一位生在 80
 
 最新的欧洲平面艺术风格的案例之一。新艺术运
 
-第15章 其他各个地区的初步工业化(1750-1900 ) 478
-
-### 页图 9–12
-
-<details>
-<summary>展开原书页图（PDF p. 9–12）</summary>
-
-[![原书扫描页 9–12](chapter-15-p009-012.jpg)](chapter-15-p009-012.jpg)
-
-</details>
+478
 
 ## PDF p. 9
 
-[查看此页原图](chapter-15-p009-012.jpg)
+![图 15.04](chapter-15-p009-f15-04-01.jpg)
 
-图15.04:《面孔和面具》，封面，1905年。
+**图 15.04** · 原 PDF 第 9 页 · 左栏
+
+*原书图注首行（文字层转写）：《面孔和面具》，封面，1905年。*
 
 版权信息：Robarts Library, University of Toronto
 
@@ -842,6 +885,8 @@ Telegrafo Mercantil)算起，阿根廷见证了稳定的
 又有了时尚杂志——《时尚》(LaModa)。
 
 带插图的周刊《面孔和面具》(C"asy
+
+479
 
 Caretas )的发行要晚得多，初刊于1898年。它
 
@@ -905,11 +950,9 @@ Maria Cao, 1862—1918年)，他们为杂志画了许
 
 刷标志。其他雪茄制造商也如法炮制，品牌的
 
-479 世界设计史1
+世界设计史1
 
 ## PDF p. 10
-
-[查看此页原图](chapter-15-p009-012.jpg)
 
 数量也开始增加(彩图53 )。有些标志是在古
 
@@ -970,6 +1013,8 @@ Maria Cao, 1862—1918年)，他们为杂志画了许
 在此之前，日本与外界的接触一直十分有限，这
 
 种状态持续了 220年。在江户时代，幕府将军或
+
+第15章 其他各个地区的初步工业化( 1750—1900)
 
 封建军阀统治着这个国家，人们很少重视工业的
 
@@ -1035,11 +1080,9 @@ Maria Cao, 1862—1918年)，他们为杂志画了许
 
 车。此人的祖父曾以其第一辆蒸汽机车的发明开
 
-第15章 其他各个地区的初步工业化( 1750—1900) 480
+480
 
 ## PDF p. 11
-
-[查看此页原图](chapter-15-p009-012.jpg)
 
 启了英国铁路的发展历程。
 
@@ -1059,7 +1102,7 @@ Maria Cao, 1862—1918年)，他们为杂志画了许
 
 大的军事力量。
 
-43S 其次，日本没有因为争权夺利而与邻国疏远，
+其次，日本没有因为争权夺利而与邻国疏远， 43S
 
 直至19世纪末，情况才有所改变。再次，在明治
 
@@ -1080,6 +1123,16 @@ Maria Cao, 1862—1918年)，他们为杂志画了许
 明治时代也出现过一些发明，但那些东西
 
 与西方产品形态不是一回事。或许最突出的就
+
+![图 15.05](chapter-15-p011-f15-05-01.jpg)
+
+**图 15.05** · 原 PDF 第 11 页 · 左栏
+
+*原书图注首行（文字层转写）：人力车，日本，1890年左右。*
+
+版权信息：Library of Congress, LC-USZC4-14282
+
+481
 
 是jinrikisha,意为"人力车”（图15.05） 0它
 
@@ -1121,10 +1174,6 @@ Kosuke.生卒年不详）。
 
 可以为更广泛的人群所使用。
 
-图15.05:人力车，日本，1890年左右。
-
-版权信息：Library of Congress, LC-USZC4-14282
-
 日本人学习西方的主要渠道之一是通过参加 43"
 
 国际博览会。他们将传统工艺品送到伦敦参加
@@ -1149,11 +1198,9 @@ Kosuke.生卒年不详）。
 
 循着对西方的最初体验，日本人试图培植一
 
-481 世界设计史1
+世界设计史1
 
 ## PDF p. 12
-
-[查看此页原图](chapter-15-p009-012.jpg)
 
 种艺术教育体制，可以让学生设计出他们在其他
 
@@ -1219,6 +1266,8 @@ Kosuke.生卒年不详）。
 
 的层面。它由绘画、艺术工艺和普通工艺组成。
 
+第15章 其他各个地区的初步工业化(1750—1900)
+
 按照设计史家藤田晴彦(Haruhiko Fujita)的观点，
 
 该校绘画部专事各类绘画在产品表面上的运用，
@@ -1283,20 +1332,9 @@ Dresser)便是这样。
 
 已经开始在军力方面与西方比肩了。1903年，
 
-第15章 其他各个地区的初步工业化(1750—1900) 482
-
-### 页图 13–16
-
-<details>
-<summary>展开原书页图（PDF p. 13–16）</summary>
-
-[![原书扫描页 13–16](chapter-15-p013-016.jpg)](chapter-15-p013-016.jpg)
-
-</details>
+482
 
 ## PDF p. 13
-
-[查看此页原图](chapter-15-p013-016.jpg)
 
 日本的兵工厂和造船厂已在雇佣50,000名工人
 
@@ -1358,6 +1396,8 @@ Utamaro,约1753-1806年)以及葛饰北斋
 
 在明治时代初期有了现代报刊，读卖瓦版实为其
 
+483
+
 前身。
 
 在许多外国人都要光顾的重要港口城市横
@@ -1400,7 +1440,7 @@ Making Clothes )呈现了这样一幅画面：一位西
 
 现了西方社会的许多东西。首先，它描绘了身着
 
-西方服饰的人物— -女人穿着拖地长裙，男人
+-女人穿着拖地长裙，男人西方服饰的人物—
 
 打着领结，穿着马甲、长裤和皮鞋。版画呈现
 
@@ -1422,11 +1462,9 @@ Making Clothes )呈现了这样一幅画面：一位西
 
 数精英采用了这种方式。对于大多数日本人而言，
 
-483 世界设计史1
+世界设计史1
 
 ## PDF p. 14
-
-[查看此页原图](chapter-15-p013-016.jpg)
 
 西方人的形象和他们的服饰仍然属于异域，属于
 
@@ -1492,6 +1530,8 @@ Meech-Pekarik )指出，大众性木版画对于日本
 
 业时代的江户时代的版画大相径庭。
 
+第15章 其他各个地区的初步工业化(1750-1900)
+
 羽饰、招牌、招贴
 
 在17世纪至19世纪幕府将军执政的江户时
@@ -1554,11 +1594,9 @@ Meech-Pekarik )指出，大众性木版画对于日本
 
 纹用于商业大概可以标志日本广告业的开端。在
 
-第15章 其他各个地区的初步工业化(1750-1900) 484
+484
 
 ## PDF p. 15
-
-[查看此页原图](chapter-15-p013-016.jpg)
 
 江户之末明治之初,一种新的广告形式开始使用，
 
@@ -1588,6 +1626,12 @@ Meech-Pekarik )指出，大众性木版画对于日本
 
 不同，因为它们的信息量很大(图15.06) o
 
+![图 15.06](chapter-15-p015-f15-06-01.jpg)
+
+**图 15.06** · 原 PDF 第 15 页 · 左栏
+
+*原书图注首行（文字层转写）：番付（剧5海报）,1815年。*
+
 I860年，一个普鲁士代表团将平版印刷机
 
 带到日本。它直到1874年才被启用，人们用它
@@ -1616,15 +1660,13 @@ I860年，一个普鲁士代表团将平版印刷机
 
 一家大型干货商场了。
 
-图15.06:番付（剧5海报）,1815年。
-
 版权信息：National Diet Library Digital Collections, “Edo sanshibai monbanzuke &#91;10&#93;," Frame Number 22. http://www.ndl.gp.jp/en/
 
-485 世界设计史1
+485
+
+世界设计史1
 
 ## PDF p. 16
-
-[查看此页原图](chapter-15-p013-016.jpg)
 
 1877年，意大利印刷商基奥索内(Chiossone )
 
@@ -1683,6 +1725,8 @@ I860年，一个普鲁士代表团将平版印刷机
 市里进行的也大多是居家生产，而劳动力就是家
 
 庭成员。也有较大的手工工坊，会雇用家庭之外
+
+第15章 其他各个地区的初步工业化(1750-1900)
 
 的工人。最初，这些生产往往不需要机器，尽管
 
@@ -1748,20 +1792,9 @@ I860年，一个普鲁士代表团将平版印刷机
 
 而这些网络在某种程度上是抵制外货的。尽管各
 
-第15章 其他各个地区的初步工业化(1750-1900) 486
-
-### 页图 17–20
-
-<details>
-<summary>展开原书页图（PDF p. 17–20）</summary>
-
-[![原书扫描页 17–20](chapter-15-p017-020.jpg)](chapter-15-p017-020.jpg)
-
-</details>
+486
 
 ## PDF p. 17
-
-[查看此页原图](chapter-15-p017-020.jpg)
 
 通商口岸的贸易活动如火如荼，清政府仍旧抵制
 
@@ -1827,6 +1860,8 @@ I860年，一个普鲁士代表团将平版印刷机
 
 存在。除了江南制造局之外，还有其他一些项目，
 
+487
+
 包括上海制造局、宁波制造局、天津机械厂以及
 
 福州船政学堂，后者也成为学习西方科技和语言
@@ -1891,11 +1926,9 @@ I860年，一个普鲁士代表团将平版印刷机
 
 年至19世纪末，俄国、比利时、德国、日本等
 
-487 世界设计史1
+世界设计史1
 
 ## PDF p. 18
-
-[查看此页原图](chapter-15-p017-020.jpg)
 
 国在中国建造了不同的铁路，一些最重要的铁路
 
@@ -1961,6 +1994,8 @@ I860年，一个普鲁士代表团将平版印刷机
 
 炫耀中国产品，但却有心向国外参展者学习，以
 
+第15章 其他各个地区的初步工业化(1750-1900)
+
 提高其产品的质量。展出的还有传统的艺术和工
 
 艺，以及现代军事装备和机械。在"航空周"，
@@ -2021,15 +2056,17 @@ Major, 1841—1908年)兄弟与中国员工一同创
 
 后来，梅杰兄弟收购了几家中国书籍公司，
 
-第15章 其他各个地区的初步工业化(1750-1900) 488
+488
 
 ## PDF p. 19
 
-[查看此页原图](chapter-15-p017-020.jpg)
-
 44"42f
 
-图15.07:《点石斋画报》，封面。
+![图 15.07](chapter-15-p019-f15-07-01.jpg)
+
+**图 15.07** · 原 PDF 第 19 页 · 左栏
+
+*原书图注首行（文字层转写）：《点石斋画报》，封面。*
 
 版权信息：Rare Books Division, The New York Public Library,
 
@@ -2052,6 +2089,8 @@ Astor Lenox and Tilden Foundations
 周刊工作的画家一样，吴友如及其他《点石斋画
 
 报》画家描绘着当前事件以及日常生活的场景（图
+
+489
 
 15.07） o他们既工于西洋绘画，也擅长中国传
 
@@ -2115,11 +2154,9 @@ Astor Lenox and Tilden Foundations
 
 世纪最早的招贴或许是刻本灶君月份牌，这是一
 
-489 世界设计史1
+世界设计史1
 
 ## PDF p. 20
-
-[查看此页原图](chapter-15-p017-020.jpg)
 
 种描绘四季景色的中国新年版画。1888年.《申
 
@@ -2133,9 +2170,15 @@ Astor Lenox and Tilden Foundations
 
 本地风光和传统文学情节。
 
-图15.08:灶君，招贴，1920年左右。
+![图 15.08](chapter-15-p020-f15-08-01.jpg)
+
+**图 15.08** · 原 PDF 第 20 页 · 左栏
+
+*原书图注首行（文字层转写）：灶君，招贴，1920年左右。*
 
 版权信息：© CL Archive/Alamy
+
+第15章 其他各个地区的初步工业化(1750—1900)
 
 ♦香港地区
 
@@ -2199,20 +2242,9 @@ Astor Lenox and Tilden Foundations
 
 装，这些产品都是由港岛的工厂和小型企业生产 449
 
-第15章 其他各个地区的初步工业化(1750—1900) 490
-
-### 页图 21–24
-
-<details>
-<summary>展开原书页图（PDF p. 21–24）</summary>
-
-[![原书扫描页 21–24](chapter-15-p021-024.jpg)](chapter-15-p021-024.jpg)
-
-</details>
+490
 
 ## PDF p. 21
-
-[查看此页原图](chapter-15-p021-024.jpg)
 
 的，以药品居多。
 
@@ -2273,6 +2305,8 @@ Ali Pasha, 1769—1849 年)在 1805 年夺取了权力，
 了从欧洲进口的机器，一家被服厂在1827年开
 
 张了，专门生产制服、鞋类、餐具盒以及其他装
+
+491
 
 置。1835年，一家土耳其毡帽厂在伊兹密尔建
 
@@ -2338,11 +2372,9 @@ Ali Pasha, 1769—1849 年)在 1805 年夺取了权力，
 
 制造方面的革新介绍给土耳其人。机械和技术人
 
-491 世界设计史1
+世界设计史1
 
 ## PDF p. 22
-
-[查看此页原图](chapter-15-p021-024.jpg)
 
 员从欧洲来到这里，外籍工作人员包括绘图员、
 
@@ -2408,7 +2440,13 @@ Ali Pasha, 1769—1849 年)在 1805 年夺取了权力，
 
 瞩目的工业成就，因为他们会对其奥斯曼市场形
 
-图15.09:吸纳尔吉尔(水烟管)的男子，1900年左右。
+第15章 其他各个地区的初步工业化(1750—1900)
+
+![图 15.09](chapter-15-p022-f15-09-01.jpg)
+
+**图 15.09** · 原 PDF 第 22 页 · 右栏
+
+*原书图注首行（文字层转写）：吸纳尔吉尔(水烟管)的男子，1900年左右。*
 
 版权信息：Library of Congress, LC-M32-1310
 
@@ -2450,11 +2488,9 @@ Ali Pasha, 1769—1849 年)在 1805 年夺取了权力，
 
 使他们能够在出口市场中占据优势。公司专事纺
 
-第15章 其他各个地区的初步工业化(1750—1900) 492
+492
 
 ## PDF p. 23
-
-[查看此页原图](chapter-15-p021-024.jpg)
 
 纱、印染和结边等工序，而后将编织报给一些作
 
@@ -2520,6 +2556,8 @@ Ali Pasha, 1769—1849 年)在 1805 年夺取了权力，
 
 和欠发达的，而这非常应和展览组会的口味。把
 
+493
+
 这些欠发达的国家罗曼蒂克一番总比把它们当成
 
 潜在的竞争对手惬意得多。
@@ -2580,11 +2618,9 @@ Ali Pasha, 1769—1849 年)在 1805 年夺取了权力，
 
 多幅黑白及彩色插图(图15.10)。埃及学院也
 
-493 世界设计史1
+世界设计史1
 
 ## PDF p. 24
-
-[查看此页原图](chapter-15-p021-024.jpg)
 
 出版了两种法文刊物：《埃及十年》｛La Decade
 
@@ -2638,24 +2674,19 @@ Tahtawi （ 1801—1873 年）于 183 6 创立 了一所
 
 志 Abou Naddara: Organe de la Jeunesse d'Egypte
 
-图15.10:《描述埃及》，第5卷，狮身人面像和孟菲斯金字塔，1809年。
+![图 15.10](chapter-15-p024-f15-10-01.jpg)
+
+**图 15.10** · 原 PDF 第 24 页 · 跨栏
+
+*原书图注首行（文字层转写）：《描述埃及》，第5卷，狮身人面像和孟菲斯金字塔，1809年。*
 
 版权信息：© The Art Archive/Alamy
 
-第15章 其他各个地区的初步工业化（1750-1900 ） 494
+第15章 其他各个地区的初步工业化（1750-1900 ）
 
-### 页图 25–28
-
-<details>
-<summary>展开原书页图（PDF p. 25–28）</summary>
-
-[![原书扫描页 25–28](chapter-15-p025-028.jpg)](chapter-15-p025-028.jpg)
-
-</details>
+494
 
 ## PDF p. 25
-
-[查看此页原图](chapter-15-p025-028.jpg)
 
 于1877年在埃及出版。它的编辑是Yaqub Sanu
 
@@ -2683,25 +2714,55 @@ Sanua的杂志很快就受到打压，而他自己也离开
 
 相生，其方式是由土耳其语词汇取代阿拉伯语和
 
-j^i s\ "&amp;&gt;a①効-*炉寸 g#i*』!Aj 増1ali 尿一鼻—
+到空¥产0一科学-&amp;1辺
+
+j^i s\ "&amp;&gt;a①効-*炉寸
+
+.*“)也必ps 如 訊磅1X-®I
+
+g#i*』!Aj 増1ali 尿一鼻—
 
 渺・依£》1掰I闕小二*
 
-•gl絶叨睁導1沖“3-尸&amp;)
+2 口&amp; 戸1&gt;3ge d4h d
+
+•gl絶
+
+\* *&gt; -i/ \ 诬1 仁、J -u 降
+
+叨睁導1沖“3-尸&amp;)
+
+"飴n 不*［冊，»—»* \/^ |-£ - Ql»i w 一g1声/)一
 
 八一与毗4联W 3gM W f|^砂处气-力%M^.jU、G •
 
-・2/学工^户 -(浓¥ pB0^，M I ^^，) ^^•^ _ 亦。3八砲U” W \&gt;cU 応- △+ 吋期 %&gt;Zb - W
+—4 +* ,卄一翁、p
 
-到空¥产0一科学-&amp;1辺 .*“)也必ps 如 訊磅1X-®I
+・2/学工^户
 
-2 口&amp; 戸1&gt;3ge d4h d * *&gt; -i/ \ 诬1 仁、J -u 降
+&amp; 5 .,一~^a)| ¥(£^ J、 a 而―—
 
-"飴n 不*［冊，»—»* \/^ |-£ - Ql»i w 一g1声/)一 —4 +* ,卄一翁、p
+-(浓¥ pB0^，M I ^^，)
 
-&amp; 5 .,一~^a)| ¥(£^ J、 a 而―— 融 JI- ”* “I W1 •&gt; —,产 承 E^必i&gt;i然不—"心。
+融 JI- ”* “I W1 •&gt; —,产 承 E^必i&gt;i然不—"心。
+
+^^•^ _ 亦。3八砲U” W
 
 " 一听»j1-?少也*UI_
+
+\&gt;cU 応- △+ 吋期 %&gt;Zb - W
+
+![图 15.11](chapter-15-p025-f15-11-01.jpg)
+
+**图 15.11** · 原 PDF 第 25 页 · 左栏
+
+*原书图注首行（文字层转写）：Y叫ubSanu,《笛手》，1880年。*
+
+版权信息：Private Collecnon/Photo©Christie's Images/The Bridgeman Art
+
+Libraty
+
+495
 
 波斯语词汇。而这又伴随着拼写系统的修正，以
 
@@ -2761,17 +2822,9 @@ Bey (⑻ 9—1880年)，以及 Sami Efendi ( 1837—
 
 曼视觉图景的重要组成部分。
 
-图15.11: Y叫ubSanu,《笛手》，1880年。
-
-版权信息：Private Collecnon/Photo©Christie's Images/The Bridgeman Art
-
-Libraty
-
-495 世界设计史1
+世界设计史1
 
 ## PDF p. 26
-
-[查看此页原图](chapter-15-p025-028.jpg)
 
 •波斯
 
@@ -2803,6 +2856,34 @@ Dar-al Fonoun,即波斯第一所现代化大学。卡比
 
 在视觉艺术领域，欧洲的影响起到了积极作
 
+•参考文献
+
+文献综述
+
+目前对“原工业化"的确切含义没有一致意
+
+见，因此没有关于这种现象的正史。本章中涉及
+
+的国家和地区，代表了我对它们在19世纪工业
+
+化进程中的相关阶段的见解。关于这一时期拉丁
+
+美洲历史的书目很多。我在莱斯利•贝瑟尔(Leslie
+
+Bethell)编辑的《拉丁美洲剑桥史3-5卷》(The
+
+Cambridge History of Latin America, Vols. 3—5 )中
+
+查找到了关于这些国家的相关文章并将其作为
+
+重要的背景性研究资料。阿诺德•鲍尔(Arnold
+
+Bauer)的《商品、权力、历史：拉丁美洲的物
+
+质文化》(Goods, Power, History: Latin America k
+
+第15章 其他各个地区的初步工业化(1750-1900)
+
 用。Sani-al-Molk ( 1814—1866 年)是纳歇尔-
 
 丁国王的一位宫廷画家，他在1847年游学欧洲，
@@ -2833,32 +2914,6 @@ Elliyeh-e Iran ),而他在平版印刷方面的知识使
 
 绘插图册页的替代品。
 
-•参考文献
-
-文献综述
-
-目前对“原工业化"的确切含义没有一致意
-
-见，因此没有关于这种现象的正史。本章中涉及
-
-的国家和地区，代表了我对它们在19世纪工业
-
-化进程中的相关阶段的见解。关于这一时期拉丁
-
-美洲历史的书目很多。我在莱斯利•贝瑟尔(Leslie
-
-Bethell)编辑的《拉丁美洲剑桥史3-5卷》(The
-
-Cambridge History of Latin America, Vols. 3—5 )中
-
-查找到了关于这些国家的相关文章并将其作为
-
-重要的背景性研究资料。阿诺德•鲍尔(Arnold
-
-Bauer)的《商品、权力、历史：拉丁美洲的物
-
-质文化》(Goods, Power, History: Latin America k
-
 Material Culture)中解决了与商品生产和消费有
 
 关的具体问题。关于早期日本工业化的研究见泰
@@ -2887,11 +2942,9 @@ Japanese Industrialization, 1750—1920) o 春彦藤
 
 (Notomi Kaijiro: An Industrial Art Pioneer and the
 
-第15章 其他各个地区的初步工业化(1750-1900) 496
+496
 
 ## PDF p. 27
-
-[查看此页原图](chapter-15-p025-028.jpg)
 
 First Design Educator of Modern Japan)专注于研
 
@@ -2899,7 +2952,7 @@ First Design Educator of Modern Japan)专注于研
 
 M. Adshead )编辑的《世界史中的中国(第三版)》
 
-455 ( China in World History, 3rd ed.)是一部正史，
+( China in World History, 3rd ed.)是一部正史， 455
 
 而经济发展的情况则收录在艾伯特•福伊尔沃克
 
@@ -2956,6 +3009,8 @@ Turkey, Vol. 2)《改革、革命和共和国：现代土
 and Republic: The Rise of Modem Turkey, 1808—
 
 1975)是一部有关现代土耳其和奥斯曼帝国基
+
+497
 
 本历史的优秀著作。由唐纳德•奎塔特(Donald
 
@@ -3021,11 +3076,9 @@ Cuts、Posada: El Genio de la Estampa, the catalog
 
 of a large Posada exhibition in Aguascalientes,
 
-497 世界设计史1
+世界设计史1
 
 ## PDF p. 28
-
-[查看此页原图](chapter-15-p025-028.jpg)
 
 Mexico ； Luisa Martinez Leal, “La Tipografia
 
@@ -3091,6 +3144,8 @@ the Twentieth Century )还包括一些19世纪的资
 
 和十九世纪末中国的印刷文化》(The Pictorial
 
+第15章 其他各个地区的初步工业化(1750-1900 )
+
 Turn: Realism, Modernity and China's Print Culture
 
 in the Late Nineteenth Century ) o
@@ -3151,20 +3206,9 @@ Morris-Suzuki, Tessa. The Technological
 
 Transformation of Japan: From the Seventeenth to
 
-第15章 其他各个地区的初步工业化(1750-1900 ) 498
-
-### 页图 29–30
-
-<details>
-<summary>展开原书页图（PDF p. 29–30）</summary>
-
-[![原书扫描页 29–30](chapter-15-p029-030.jpg)](chapter-15-p029-030.jpg)
-
-</details>
+498
 
 ## PDF p. 29
-
-[查看此页原图](chapter-15-p029-030.jpg)
 
 the Twenty-First Century. Cambridge: Cambridge
 
@@ -3225,6 +3269,8 @@ Displaying the Orient: Architecture of Islam at
 Nineteenth-Century World's Fairs* Berkeley, Los
 
 Angeles, and Oxford: University of California Press,
+
+499
 
 1992.
 
@@ -3288,11 +3334,9 @@ Society/' in Donald Quataert, ed. Consumption
 
 Studies and the History of the Ottoman Empire,
 
-499 世界设计史1
+世界设计史1
 
 ## PDF p. 30
-
-[查看此页原图](chapter-15-p029-030.jpg)
 
 1550—1922. Albany: State University of New York
 
@@ -3338,6 +3382,8 @@ Timur, Sebnem, “The Eastern Way of
 
 Timekeeping: The Object and Ritual of Nargile/1
 
+第15章 其他各个地区的初步工业化(1750—1900)
+
 Design Issues 22, no. 2 ( Spring 2006 ).
 
 Turan, Giilname, “Turkey in the Great
@@ -3380,4 +3426,4 @@ anpuhsp. org.br/../Karen%2OFernanda%20Rodrig
 
 (accessed December 31, 2011).
 
-第15章 其他各个地区的初步工业化(1750—1900) 500
+500

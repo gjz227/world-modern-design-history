@@ -1,35 +1,16 @@
 # 第9章博览会时代：英国
 
-原书文件：`第9章博览会时代：英国.pdf` · 22 个原 PDF 物理页 · [图文来源总目录](README.md)
+原书文件：`第9章博览会时代：英国.pdf` · 22 个原 PDF 物理页 · [原书图文总目录](README.md)
 
-这是原书的可搜索文字层和压缩页图，不是重新排版的校勘稿。每 4 页共用一张页图，点击可放大；页图保留原版插图和原始页序。原 PDF 页码从 1 起算，与书上印刷页码不同。OCR、分栏、特殊字符和断行都可能误识，引用请以扫描图或备份原件为准。
-
-### 页图 1–4
-
-<details>
-<summary>展开原书页图（PDF p. 1–4）</summary>
-
-[![原书扫描页 1–4](chapter-09-p001-004.jpg)](chapter-09-p001-004.jpg)
-
-</details>
+按原 PDF 物理页分节。同页以原书栏序组织，图版只截取插图、封面或图表本身，放回对应图注前；图下注明原图号、原页与栏位。Markdown 的单栏流不复刻扫描页的像素坐标。文字为底本的可搜索文字层，图注转写未逐条校勘，请勿当作核准引文。
 
 ## PDF p. 1
-
-[查看此页原图](chapter-09-p001-004.jpg)
 
 第9章博览会时代：英国
 
 (1830—190())
 
 ## PDF p. 2
-
-[查看此页原图](chapter-09-p001-004.jpg)
-
-德国也是英国的主要竞争对手。到19世纪末，
-
-英国虽仍称得上工业强国，但其“世界工厂"的
-
-声望已不复从前。
 
 公〕7，简介
 
@@ -80,6 +61,14 @@ Exhibition of the Works of Industry of All Nations )
 是美国。随着时间的推移，美国在19世纪中期
 
 持续缩小与英国领先制造业之间的差距c法国和
+
+第9章 博览会时代：英国(1830-1900)
+
+德国也是英国的主要竞争对手。到19世纪末，
+
+英国虽仍称得上工业强国，但其“世界工厂"的
+
+声望已不复从前。
 
 “水晶宫"是第一届世界博览会的主场馆，
 
@@ -135,11 +124,9 @@ Manufactures )来解决英国设计中存在的问题。
 
 具备传统工匠手工制品所独有的品质。例如，手
 
-第9章 博览会时代：英国(1830-1900) 228
+228
 
 ## PDF p. 3
-
-[查看此页原图](chapter-09-p001-004.jpg)
 
 工制造的陶瓷、银器或家具中文雅精致的品位就
 
@@ -205,6 +192,8 @@ Manufactures )来解决英国设计中存在的问题。
 
 校长职位。此后两年，这里变成了中产及以上阶
 
+229
+
 层妇女的私立学校，教授未婚女子一些必要的
 
 "技能" O
@@ -265,13 +254,15 @@ Manufactures )来解决英国设计中存在的问题。
 
 画面，引发了一些争议。
 
-229 世界设计史1
+世界设计史1
 
 ## PDF p. 4
 
-[查看此页原图](chapter-09-p001-004.jpg)
+![图 9.01](chapter-09-p004-f9-01-01.jpg)
 
-图9.01:亨利•科尔（即费列克斯•萨默利），茶具,
+**图 9.01** · 原 PDF 第 4 页 · 左栏
+
+*原书图注首行（文字层转写）：亨利•科尔（即费列克斯•萨默利），茶具,*
 
 1846—1871 年。
 
@@ -318,6 +309,8 @@ Manufactures）,希望借此机会重扬"将最好的
 如威廉•戴斯、理查德•瑞德格瑞福（Richard
 
 Redgrave, 1804—1888 年）以及约翰•贝尔（John
+
+第9章 博览会时代：英国（ 1830-1900 1
 
 Bell,生卒年不详）。作为一名中间人，科尔将
 
@@ -379,22 +372,15 @@ Bell,生卒年不详）。作为一名中间人，科尔将
 
 很早就存在，且至今不变。对于普金来说，哥特
 
-第9章 博览会时代：英国（ 1830-1900 1 230
-
-### 页图 5–8
-
-<details>
-<summary>展开原书页图（PDF p. 5–8）</summary>
-
-[![原书扫描页 5–8](chapter-09-p005-008.jpg)](chapter-09-p005-008.jpg)
-
-</details>
+230
 
 ## PDF p. 5
 
-[查看此页原图](chapter-09-p005-008.jpg)
+![图 9.02](chapter-09-p005-f9-02-01.jpg)
 
-图9.02: A.W. N.普金，《对照》，1836年。
+**图 9.02** · 原 PDF 第 5 页 · 左栏
+
+*原书图注首行（文字层转写）：A.W. N.普金，《对照》，1836年。*
 
 版权信息：Courtesy Dr. Chris Mullen
 
@@ -422,7 +408,9 @@ Bell,生卒年不详）。作为一名中间人，科尔将
 
 教堂的彩色玻璃、烛台、圣餐杯等等。
 
-210 1836年，普金出版了一本蚀刻版画合集《对
+1836年，普金出版了一本蚀刻版画合集《对 210
+
+231
 
 照》(Contrasts、，对中世纪城镇与现代工业城
 
@@ -450,11 +438,9 @@ Eastlake )和威廉，莫里斯。基本上，普金澄清
 
 了材料的本质，对于材料支撑的建筑细节和结构
 
-231 世界设计史1
+世界设计史1
 
 ## PDF p. 6
-
-[查看此页原图](chapter-09-p005-008.jpg)
 
 之间的关系也做出了中肯的说明。他相信，建筑
 
@@ -520,6 +506,8 @@ of Parliament),这座建筑充分展示了普金如何
 
 钟表和伞架等现代产品的创作生产中。在普金之
 
+第9章 博览会时代：英国(1第0—1900)
+
 前，罗伯特•亚当以自身对古典建筑的理解设计
 
 出了协调统一的内饰风格，而普金也通过自己对
@@ -580,39 +568,17 @@ of Parliament),这座建筑充分展示了普金如何
 
 格却遭到《设计与制造学报》的批评，理由是它
 
-第9章 博览会时代：英国(1第0—1900) 232
+232
 
 ## PDF p. 7
 
-[查看此页原图](chapter-09-p005-008.jpg)
+![图 9.03](chapter-09-p007-f9-03-01.jpg)
 
-图9.03:约瑟夫•帕克斯顿，水晶宫，伦敦，1851年。
+**图 9.03** · 原 PDF 第 7 页 · 左栏
+
+*原书图注首行（文字层转写）：约瑟夫•帕克斯顿，水晶宫，伦敦，1851年。*
 
 版权信息：Image Asset Management Ltd/Alamy
-
-外国，在长达八英里的会场上展出了十万多件独
-
-立展品(彩图26)。展出的产品种类繁杂，从
-
-机械院(Machine Court)提供的大型机械装置到
-
-来自法国的装饰家居，从印度和其他殖民地运来
-
-的各种工艺品以及原材料，到A.W.N•普金组织
-
-的中世纪教廷哥特风格产品展示。
-
-展览和目录册中的很多展品带有典型维多利
-
-亚式设计的特点：过度繁杂的装饰或装修、经不
-
-起推敲和蹩脚的仿古风格、很多展品运用廉价材
-
-料以及在产品中套用人物形象强调叙事情节的
-
-手法。科尼利厄斯(Cornelius)的燃气水晶吊灯
-
-(Gas Chandelier)展示了一种将产品的外部装
 
 不适合于现代产品。
 
@@ -650,9 +616,35 @@ of Parliament),这座建筑充分展示了普金如何
 
 个月，所需的预制铁质零件与大幅玻璃被运往伦
 
-212 敦海德公园(Hyde Park)内的建筑工地。
+敦海德公园(Hyde Park)内的建筑工地。 212
 
 本次展览约有14,000名参展商，半数来自
+
+233
+
+外国，在长达八英里的会场上展出了十万多件独
+
+立展品(彩图26)。展出的产品种类繁杂，从
+
+机械院(Machine Court)提供的大型机械装置到
+
+来自法国的装饰家居，从印度和其他殖民地运来
+
+的各种工艺品以及原材料，到A.W.N•普金组织
+
+的中世纪教廷哥特风格产品展示。
+
+展览和目录册中的很多展品带有典型维多利
+
+亚式设计的特点：过度繁杂的装饰或装修、经不
+
+起推敲和蹩脚的仿古风格、很多展品运用廉价材
+
+料以及在产品中套用人物形象强调叙事情节的
+
+手法。科尼利厄斯(Cornelius)的燃气水晶吊灯
+
+(Gas Chandelier)展示了一种将产品的外部装
 
 饰细节融入其基本结构的方式，承重柱和基座向
 
@@ -694,11 +686,9 @@ of Parliament),这座建筑充分展示了普金如何
 
 设计的产品。这些产品的展览时间很长，可供其
 
-233 世界设计史1
+世界设计史1
 
 ## PDF p. 8
-
-[查看此页原图](chapter-09-p005-008.jpg)
 
 他一些由于诸多原因错过展览的人们进行深入研
 
@@ -708,7 +698,7 @@ of Parliament),这座建筑充分展示了普金如何
 
 尔特的左轮手枪以及赛勒斯•麦克尔米克的收割
 
-机— -起初它被《泰晤士报》嘲弄为"一个装在
+-起初它被《泰晤士报》嘲弄为"一个装在机—
 
 旋转机器上的叉子，一架有轮子的搬运车和一辆
 
@@ -734,7 +724,7 @@ of Parliament),这座建筑充分展示了普金如何
 
 且这次盛会盈利颇丰。然而，亨利-科尔和组织
 
-213 委员会的其他成员们清楚地认识到：英国的设计
+委员会的其他成员们清楚地认识到：英国的设计 213
 
 并未受到强有力的刺激和推动，还需要在相关教
 
@@ -759,6 +749,8 @@ Art)。然而新建学校的计划尚未实施，科尔就
 受到贸易委员会主席的委派接管艺术学校的行政
 
 工作，致力于组建一个新的实用艺术系，一年之
+
+第9章 博览会时代：英国(1830-1900)
 
 后改称为科学与艺术系。在那里，科尔建成了产
 
@@ -820,20 +812,9 @@ Art)。然而新建学校的计划尚未实施，科尔就
 
 被驱离出德国。在伦敦，他的兴趣从建筑转向应
 
-第9章 博览会时代：英国(1830-1900) 234
-
-### 页图 9–12
-
-<details>
-<summary>展开原书页图（PDF p. 9–12）</summary>
-
-[![原书扫描页 9–12](chapter-09-p009-012.jpg)](chapter-09-p009-012.jpg)
-
-</details>
+234
 
 ## PDF p. 9
-
-[查看此页原图](chapter-09-p009-012.jpg)
 
 用艺术，并与科尔的圈子有了交集，他在《设计
 
@@ -869,7 +850,7 @@ Industrie und Kunst),他在书中批评了水晶宫世
 
 佩尔是唯一一个将设计概念从"艺术制造"(art
 
-214 manufactures)延伸到更广领域的人。他从车厢、
+manufactures)延伸到更广领域的人。他从车厢、 214
 
 武器和乐器等实用物品中引证，这些产品都强调
 
@@ -898,6 +879,8 @@ Industrie und Kunst),他在书中批评了水晶宫世
 形式，反对历史风格的应用，主张风格的来源并
 
 非历史，而应当由产品功能所需的基本原型演化
+
+235
 
 而来。除功能之外，森佩尔还将时间、产地与当
 
@@ -959,11 +942,9 @@ the Alhambra ),书籍共分为十二个部分，也涵
 
 《装饰法则》收纳了 112幅平版印刷的彩页，
 
-235 世界设计史1
+世界设计史1
 
 ## PDF p. 10
-
-[查看此页原图](chapter-09-p009-012.jpg)
 
 它是维多利亚时代彩色印刷的一本奇妙之作(彩
 
@@ -1029,6 +1010,8 @@ the Alhambra ),书籍共分为十二个部分，也涵
 
 美的设计通过满足人的“眼睛、智慧和情感”引
 
+第9章 博览会时代：英国(1830-1900)
+
 发共鸣，这样的主张还引发了一些争议，即关于
 
 产品设计对主人或使用者的情感所产生的影响。
@@ -1089,11 +1072,9 @@ the Alhambra ),书籍共分为十二个部分，也涵
 
 学校，虽然当时的学校开始采取一系列改革措施，
 
-第9章 博览会时代：英国(1830-1900) 236
+236
 
 ## PDF p. 11
-
-[查看此页原图](chapter-09-p009-012.jpg)
 
 但是在1854年之前还都是附属机构。经过两年
 
@@ -1141,9 +1122,15 @@ the Alhambra ),书籍共分为十二个部分，也涵
 
 主体结构中剥离开来，但与森佩尔相比，德雷瑟
 
-图9.04:克里斯托弗•德雷瑟，镀铢银茶具，1880年。
+![图 9.04](chapter-09-p011-f9-04-01.jpg)
+
+**图 9.04** · 原 PDF 第 11 页 · 左栏
+
+*原书图注首行（文字层转写）：克里斯托弗•德雷瑟，镀铢银茶具，1880年。*
 
 版权信息： Victoria and Albert Museum, London
+
+237
 
 肯定了装饰品为人们带来的正面价值。这种思想
 
@@ -1209,11 +1196,9 @@ of Decoration )中，他这样写道："少数几种兴
 
 应性理论设计而成。
 
-237 世界设计史1
+世界设计史1
 
 ## PDF p. 12
-
-[查看此页原图](chapter-09-p009-012.jpg)
 
 德雷瑟在他感兴趣的各种文化类型装饰品
 
@@ -1274,6 +1259,8 @@ Ornamentation)中。他表示自己确是受到某种
 是森佩尔、琼斯和德雷瑟著作中所讨论的形式与
 
 装饰问题。依照亨利•科尔和其他艺术学校制定
+
+第9章 博览会时代：英国(183A1900)
 
 的标准，小型工坊中独立的机械师是不能算作
 
@@ -1337,22 +1324,15 @@ J. Larson,生卒年不详)发明，但是并未得到普
 
 B. Dunlop, 1840—1921年)发明的充气轮胎。
 
-第9章 博览会时代：英国(183A1900) 238
-
-### 页图 13–16
-
-<details>
-<summary>展开原书页图（PDF p. 13–16）</summary>
-
-[![原书扫描页 13–16](chapter-09-p013-016.jpg)](chapter-09-p013-016.jpg)
-
-</details>
+238
 
 ## PDF p. 13
 
-[查看此页原图](chapter-09-p013-016.jpg)
-
 THE ROVER SAFETY
+
+![原书图版（图号待核）](chapter-09-p013-funk-01.jpg)
+
+**原书图版（图号待核）** · 原 PDF 第 13 页 · 左栏
 
 STARLEY &amp; SUTTON, METEOR WORKS, WEST DIEHARD, COVENTRY. ENGLAND.
 
@@ -1395,6 +1375,8 @@ THcreiM, and the - Cm^Ory Chair, " llkistmted, free aa applieaLM.
 展。因此，与英国竞争的其他国家的船舶设计师
 
 和建造师的设计标准也不断提升。
+
+239
 
 泰晤士钢铁与造船公司(Thames Ironworks
 
@@ -1460,13 +1442,15 @@ W. G.阿姆斯特朗公司(W. G. Armstrong )
 
 的机械制造厂，成立不久即受到英国军队委托改
 
-239 世界设计史1
+世界设计史1
 
 ## PDF p. 14
 
-[查看此页原图](chapter-09-p013-016.jpg)
+![图 9.06](chapter-09-p014-f9-06-01.jpg)
 
-图9.06:阿姆斯特朗火炮，1862年。
+**图 9.06** · 原 PDF 第 14 页 · 左栏
+
+*原书图注首行（文字层转写）：阿姆斯特朗火炮，1862年。*
 
 版权信 息：SSPL via Getty Images
 
@@ -1505,6 +1489,8 @@ W. G.阿姆斯特朗公司(W. G. Armstrong )
 时对于印刷品的需求巨大，如报纸和期刊、传单
 
 和大型墙体海报等。从需求核心分析，消费文化
+
+第9章 博览会时代：英国(1830-1900)
 
 在社会服务和制造业商品总量的成熟推动了印刷 2")
 
@@ -1570,11 +1556,9 @@ Richard )的古都铎黑体字(Old Tudor Black)呈
 
 现的传统样式唤起了人们对手工印刷的记忆，对
 
-第9章 博览会时代：英国(1830-1900) 240
+240
 
 ## PDF p. 15
-
-[查看此页原图](chapter-09-p013-016.jpg)
 
 比已经实现现代机械化的高速印刷行业，这是一
 
@@ -1636,9 +1620,11 @@ Richard )的古都铎黑体字(Old Tudor Black)呈
 
 以《伦敦新闻画报》为代表的每周画报的出
 
-221 版需要艺术师、木刻工、排版工、排字工和出版
+版需要艺术师、木刻工、排版工、排字工和出版 221
 
 人等更多工种，这就引出了艺术总监这一需要
+
+241
 
 负责整个出版流程的新职位。艺术总监职位是
 
@@ -1704,43 +1690,37 @@ the Nineteenth Century)是一个典型案例，这是
 
 成部分。在英国新闻报纸继续抵制图片合成广告
 
-241 世界设计史1
+世界设计史1
 
 ## PDF p. 16
-
-[查看此页原图](chapter-09-p013-016.jpg)
 
 219
 
 tHK ILLUSTRATED
 
-r%3 &lt;#而心哪碗砒必8*負浓«"，"/**
+No. I.j
 
-No. I.j FOR THE WEEK ENDING SATURDAY, MAY II, 1842.
-
-|ror«rH xxi'Ki.vr.J
-
-&#91;Sixpence.
-
-ttiaintein—lmw，nay y 柄血 anMclr, ln&gt;ne. »iui sinew to dit 3”“ taken mid the &lt;,u”c .f”m 小,】堪 l&gt;ri»«ii« ta b，yr up“" E.ipmi»n«, a whole twUnry qf vi«unni» ilhutiatiuis. What "".H." dm* amid the r,“；n“i，,”、“「？.、“，,•.，aiibout nny prominent；理inion* of N» o»v, uv en do witk itouhle rexti* larits uud wmktencj, nnd th“《fvr» with niorr rahtaWc ZRct. Murcawr,： rtpird tlw hvn鯉度狙tutrado* «Kicd vorkl^ waj fl Wie mk-soro vNl afford:—yiiw Eoor-1»«»—yotrr Con»-；BW# —yow Tactory-biih—your IwwBfr-taXcK! l^ok at tlw field of publie jwrtwiluK pnwvMled 1« y.&gt;itr Hau»M “LI*苏曲頂绘 alsw, !u«lmr«VWiu，8 Severy conntitueney in the Uu4. Open
-
-&gt;—"i» 加—ftio, y«ar «m»»«k!»», your ^nm!n»r,nI^,&gt;-K- &gt;11 iKvDKitkiil imrrowof'lhiMuliuini'itr.'itiim «5 jii«lirS ~ymi can &lt;&gt;»" '' hreadl, Uforr you. will. ^mH. .,;' f.,r.-r, ..f A，&#93;“・ul，・，“f i kiraclvr, »i »1 rn&gt;»«; aud if U,« |kh k- cvo» led into soil*. «iuii« argitinfiil, the ixttwij iiuwl nt kail bo oraritinr with ttw »)&gt;&gt;ril ni tfHth.
-
-hi the «»M 0f aipjoniacy, in tlm ”ehitwmw of foreign l»B&lt;y. *« can 区絞 yo« every hick vf the grrot Mh4 ihM "her enipirfsiure m疝big k&gt; level or t。rai毋 h there pcaw ? the dull i&lt;» arts, impiemsik, and xianusacturtai i« »pn«-r &gt;ipo&gt;i our PNM. The iitewrtutc—the nwl.nnx—the drws-naj-, •l&gt;* hl»tituiionii ami lix^iiie* i,f 3b«r hn% «hsli：i&gt;e l^cught gme in ymi h•汕*pMq wi»h ^Kvly, Mid, w« hope, with di«re- &lt;i»n and talc, 1» du'W w»t? ihet xhall iu $eatand avdoi»' be laid naked before »«•概b, No &lt;*必"《-皿 fe^ftpb-no »teanvwin»e&lt;iT£iue&#93;—aoovt-rlaiiil »»il,!ili*)l briugintdiigeniic w our »Wcs ttwt 4iuH »« be lifted with JnduMry* ««i iUa&lt;- traM with skill i» the columns “ thia jout.mi； and whether tho eovanUce of China or the ireachvo of AHglmnutan kihe theme us).&gt;ur al&gt;honniw &lt;&gt;r rewntiu«n&lt;, yet shall al lco«l luve u much liiM&lt;.iic；J det.iil of both “, while it gmtilira »™*ril cwriosiiy, "hai&#91; «ii«i«er tn thv iinturni xnrieHen at lionie of tlwge wlw ixave friend* uid t«lation&gt; amid Ilie »cvu«i dehnvot 曲、血 tbe'eveu&amp;dHcri!设d.
-
-T»k* another K-qirkut d«i»kd »f illmtniiioo, ths pieuurM of the people !不痴深 die*怜";联hr cooceita, tlieir gda«, ihcir mis . and that &amp;ir»! AgB* tb«iii»»»urM of tds onitvenu-x^
-
-■—their court I««UvaK, t)«Ir W- uuuque, their levees. Umir 6»»«i»8-r«»u!&gt;-7-tde eni«|Jexiœi of lli«r graudeur andthir ^r-： eunMitanep of Mt their pomp!
-
-I” KtHoiurc, a Italy beautiful u«na will b« entemi upon; for w* 血巾 not «U7, in »&gt;v«l oulaaixi, Iu», v th* qiporlunity
+FOR THE WEEK ENDING SATURDAY, MAY II, 1842.
 
 &lt;M：K ADD*悶&amp; k» "H^e"：闻 *lic find，"側1科 vs iJw 1Mll_%TEi*鈍 L»«dt»« 、，”、I” fk&gt; H由"3 lS/r. Vf V”縫 f；.：b auikc 11 炉萌“求 Mib；.- into di w»J" ：“" grand ur&gt;ii;i, whi. h Bill lu-ne&lt;&lt;sort)i eouUt:1 *a many «««ir. for our Ufwsit. sikI «oi»any apectators «f wr cah'fr. tnjilnin 3喋8吗 we do nnt wradocetld* ；&#93;】”，- trafed Me«-spaper wilhom Miint- lanity, much amMiion, and a fond MUs lW,«v*)ii&gt;U be |wr&lt;l»iic4 Jtif i&gt;resliBn4i«iof (be sirxi m皿Idy 1›f米加&amp;加*加，"w餘虱沁》of ch, lot. For Iho &#93;&gt;»sl t«q ；^!&gt;&lt;PH^"Mr« *sltdw(l with- AiliniMtiou and 痴沦》' »!»«» tb» j«og&gt;«iMoT iUn»ln»«&gt;V&lt;' art, anil the vaM revHittMn
 
 ：wliirh 江"uw Mmuskt 1v,1&gt;k v&gt;r16o!' piiHI i«M ion, ihKf贈扣疝
 
-j&#93;H&gt;1fh!：fli»Hlta&gt;«iiihosiliiit«&gt;i^rtyemji!rei T«di»w&lt;»d«ful Mk»t1» «,fMni&lt;M-st literotnn- jt b«» givp» iui impekls snU rtt- |»,!n v ：ihun»l &lt;-i&gt;e.|ii;il wiiluhe gi.-.oiiic power .tiMeAln. It ha* .■oKv.-rt.'ai.iutVs'unowi.don:, .ui；l ；uve» win,'wand spiritl»&#93;^n&gt;- 船枚工難 a龍》g£城(■•» w&lt;M»l. It Itiw 输 i!* turn st&lt;lorii&lt;sl, gilded^ wHikimL 痴k! intMtjirelcd nenriy »v«-&gt;;- K.riu of iho:&gt;gl&gt;t. st %做 «iven m laHejr n new •IweJHtijf.pJaw, t« iniajjinstion a luoro IX^NMN.-I，! !l&gt;rc»u&gt;, li 1ms «-t n)&gt; Eredt luid-iii;uk« df poetry, /、-«■ rtemcr puiiacMy lo «iir«, and n.api- J，e "1c *。・ #«(d&gt;y «f miri j willi dearer huundstiM a»&lt;i »uorc L»&lt;iE and kii»i&gt;ii» iwHRgrtm than il Htr bar. alone. Art « sow ftrt- twwl, a向芻寸知词彻* in l be |&gt;eviiliar ami i»^!« A«p«lmi!i&gt;»of wood enM»vwK- -1&gt;»^.' io r.u i, liccomv ilic brid^ of literatures *&lt;*ius R&gt;» 遥m itnr us i&lt;» La"；h”aid&#91; nn&lt;I pni"""牛 h«w "--»»pck dv *l*i» laurel* thm «aly sevm to grew 遍 grmer； n&gt;« longer tlisy are worn.
+j&#93;H&gt;1fh!：fli»Hlta&gt;«iiihosiliiit«&gt;i^rtyemji!rei T«di»w&lt;»d«ful Mk»t1» «,fMni&lt;M-st literotnn- jt b«» givp» iui impekls snU rtt- |»,!n v ：ihun»l &lt;-i&gt;e.|ii;il wiiluhe gi.-.oiiic power .tiMeAln. It ha* .■oKv.-rt.'ai.iutVs'unowi.don:, .ui；l ；uve» win,'wand spiritl»&#93;^n&gt;-
 
-And llxre i* nw no »I,&gt;,j»^ the udvaiic&lt;&lt; of this art into u)l lilt di'jMtrtBK UfH of WIT Iiurlal -) .,1,1,,. it UeRae in a few i»o !.'! '"i "巾ime -st"kh"l IbMlf nrist over fiUdx of ua"，加 hi.- l'"&gt; “nd wiyn«-»jiein-lr«te^ iJie nre*ii：v &lt;&gt;k «tir iE&gt; 爲w^wL l"，i"t，"，--;“" n，.“l，・N“"p.""on、,hip、、iih“nr h，&gt;“*h“H book*. A&lt; onr 川？吗：it *“ in th” dylh “ the vtrrain of 1»&gt;M^ — &gt;&gt;«Mi»« viik^, e««y current ・paH2kin暂 of tlæ x*»*&gt; 疝4 adJiwj； to the sjwvkk-nifi Ju' *Mri曲s waicn—andiio re^huig &lt;&gt;p &gt;*ry son! t-fMN»». ilui r«mMuiks|xg eetMrioH* clothed «itli u ttew ^anty, &lt;d&gt;ik other Uudred iMMU of enrJananaRi' 幽vuieil««ir 做济》tv fa；tv'&lt;* pul rm feswrpxsrmmim taivrmrir ibi* marriage1 ns tiw&gt;is intue* to th» arU. Ulitui it WM 漁mftH aiuong rdSjv^, v«oi &gt;»^&gt; tliaisoam v&lt;.««^, »nd vi««vd "“&gt; }&lt;”，祖，h，、i Ixnacs in U"5&#93;i "亩Kg* mu! p«r!iSW, »&gt; roRghi«h &amp;，"*■•: l«&lt;t ^ x&gt;Iiu die ；ilii.trativcai:&lt;l ihe k!&gt;&gt;n&gt;euvv prin ^ple strongly w«irkr4 ujx&gt;»,，&lt;“d “dmiraMf 2林&amp;断書fiirthc MN^r«i iitiprowftK'Hi us the human mw. Lastly,証 took U&gt;»
+»)&gt;&gt;ril ni tfHth.
+
+船枚工難 a龍》g£城(■•» w&lt;M»l. It Itiw 输 i!* turn st&lt;lorii&lt;sl, gilded^ wHikimL 痴k! intMtjirelcd nenriy »v«-&gt;;- K.riu of iho:&gt;gl&gt;t. st %做 «iven m laHejr n new •IweJHtijf.pJaw, t« iniajjinstion a luoro IX^NMN.-I，! !l&gt;rc»u&gt;, li 1ms «-t n)&gt; Eredt luid-iii;uk« df poetry, /、-«■ rtemcr puiiacMy lo «iir«, and n.api- J，e "1c *。・ #«(d&gt;y «f miri j willi dearer huundstiM a»&lt;i »uorc L»&lt;iE and kii»i&gt;ii» iwHRgrtm than il Htr bar. alone. Art « sow ftrt- twwl, a向芻寸知词彻* in l be |&gt;eviiliar ami i»^!« A«p«lmi!i&gt;»of wood enM»vwK- -1&gt;»^.' io r.u i, liccomv ilic brid^ of literatures *&lt;*ius R&gt;» 遥m itnr us i&lt;» La"；h”aid&#91; nn&lt;I pni"""牛 h«w "--»»pck dv *l*i» laurel* thm «aly sevm to grew 遍 grmer； n&gt;« longer tlisy are worn.
+
+And llxre i* nw no »I,&gt;,j»^ the udvaiic&lt;&lt; of this art into u)l lilt di'jMtrtBK UfH of WIT Iiurlal -) .,1,1,,. it UeRae in a few i»o !.'! '"i "巾ime -st"kh"l IbMlf nrist over fiUdx of ua"，加 hi.- l'"&gt; “nd wiyn«-»jiein-lr«te^ iJie nre*ii：v &lt;&gt;k «tir iE&gt; 爲w^wL l"，i"t，"，--;“" n，.“l，・N“"p.""on、,hip、、iih“nr h，&gt;“*h“H book*. A&lt; onr 川？吗：it *“ in th” dylh “ the vtrrain of 1»&gt;M^ —
+
+dehnvot 曲、血 tbe'eveu&amp;dHcri!设d.
+
+&gt;&gt;«Mi»« viik^, e««y current ・paH2kin暂 of tlæ x*»*&gt; 疝4 adJiwj； to the sjwvkk-nifi Ju' *Mri曲s waicn—andiio re^huig &lt;&gt;p &gt;*ry son! t-fMN»». ilui r«mMuiks|xg eetMrioH* clothed «itli u ttew ^anty, &lt;d&gt;ik other Uudred iMMU of enrJananaRi' 幽vuieil««ir 做济》tv fa；tv'&lt;* pul rm feswrpxsrmmim taivrmrir ibi* marriage1 ns tiw&gt;is intue* to th» arU. Ulitui it WM 漁mftH
+
+eunMitanep of Mt their pomp!
+
+aiuong rdSjv^, v«oi &gt;»^&gt; tliaisoam v&lt;.««^, »nd vi««vd "“&gt; }&lt;”，祖，h，、i Ixnacs in U"5&#93;i "亩Kg* mu! p«r!iSW, »&gt; roRghi«h &amp;，"*■•: l«&lt;t ^ x&gt;Iiu die ；ilii.trativcai:&lt;l ihe k!&gt;&gt;n&gt;euvv prin ^ple strongly w«irkr4 ujx&gt;»,，&lt;“d “dmiraMf 2林&amp;断書fiirthc MN^r«i iitiprowftK'Hi us the human mw. Lastly,証 took U&gt;»
 
 ，““rry 画&gt;&lt;« of sii», sortie, sMir、《ad Mlmtgt; Mid 小r 7m»“1 M &lt;%“r；w； h/ii" tu blviul iwK vich &lt;&#93;)« -stirtvr x&lt;ll&gt;u- Imn os !'- »». &lt;■&gt;&lt;•!«!. &gt; Jijx ：,!UI S.itiirduy Mj-axioc..
 
@@ -1760,36 +1740,149 @@ Th" p”M" Wil! 1,1' &lt;&lt; I»VH»^&lt; f»rlJ&gt; mules t|n&gt;ir 臓油*•
 
 Add ' II «•■• ：&lt;!.• -,»&lt;.»- in i“- &lt;*m" Hvo a.h.j/t -if ihisws；, », *c p尿!兴"UHchw： «o be. w the pxrpese ।
 
-us HhiMrelMK our “&amp;“ reviews, M vf Iwsrowing K'Wi&amp;a* f&gt;W the illn«truti»tw »i ili« »Mmei&lt;»&gt;N 収出 wbi«h thr i*wS k Lri&gt;5 iwnrinu »»&lt;!&gt;&gt;. w rlalwrawiy enibellii&amp;Ki vilk,v««i- cuts hi 0ie1iM««t »tyk of an.
+&#91;Sixpence.
 
-!» «)&gt;« field of Ila* art*--b«Het ik«- tKIuw speak, oad i«t &lt;n cii(&gt; pruuiUc in llu? wiu«. Wfc kirr pvrlti^* a«id cnej顔，， witlisut condctccnding lo flie NttlE« »o too atiwh dtteil, to ”*"瘦 the general out*”e ef «(t ilni^n ： Md w&lt;&gt; tni*t 1« the kindneu and &gt;ul«iligent» &lt;^ aur resden to imugine fat u« a sri-at deol niwv Uu»n welw« been able to crowd into Uw c«n- W«.»t«« imrudurforj' kiuler. Mateo ver, we would irfmtt 循弘： 3n•mine w fxixcsUon 様 gr;M:u帳 for all xuM^nn, that may ityearwr rrnch u»&gt; »nd 麻：way mir «4喰t«s» of 5«叫 tW
+|ror«rH xxi'Ki.vr.J
 
-p«kiwe«tHU&gt; MMncss; to eNw* iH Wine ok t«w Hint wty wcure aid »,M foot for«n» lv»*lMtr«w&lt;&lt;* «f fiunilies; tu *ei?k in alt chl gmi eauw at »&gt;uWic B»w«Jhs; m kwp r«,»im«Ki! «xe »t" tk» «.^S » !iWs M3. »'ov)&gt;&gt;« MM««» JKMW.stid iulhumera; «uti t» wWlTreW from aocirty ,»&gt; p«mt that il» liknitur&lt;&gt; e«» Iukv^» ar it, urt adorn, «&gt; lon» "the im&gt;it&gt;»: os that Hlemiu喏 imd the (pint of dial art, can be Eryl“ &lt;»&gt;I&gt;&gt;&gt;» tin- n«ek and eoi»&#93;i.u* of iba Editori us ,Kr- JlkviktiuttD LoxMN jffEWK!
+ttiaintein—lmw，nay y 柄血 anMclr, ln&gt;ne. »iui sinew to dit
+
+us HhiMrelMK our “&amp;“ reviews, M vf Iwsrowing K'Wi&amp;a*
+
+3”“ taken mid the &lt;,u”c .f”m 小,】堪 l&gt;ri»«ii« ta b，yr up“"
+
+f&gt;W the illn«truti»tw »i ili« »Mmei&lt;»&gt;N 収出 wbi«h thr i*wS
+
+E.ipmi»n«, a whole twUnry qf vi«unni» ilhutiatiuis. What
+
+k Lri&gt;5 iwnrinu »»&lt;!&gt;&gt;. w rlalwrawiy enibellii&amp;Ki vilk,v««i- cuts hi 0ie1iM««t »tyk of an.
+
+"".H." dm* amid the r,“；n“i，,”、“「？.、“，,•.，aiibout nny
+
+!» «)&gt;« field of Ila* art*--b«Het ik«- tKIuw speak, oad i«t &lt;n cii(&gt; pruuiUc in llu? wiu«. Wfc kirr pvrlti^* a«id cnej顔，，
+
+prominent；理inion* of N» o»v, uv en do witk itouhle rexti* larits uud wmktencj, nnd th“《fvr» with niorr rahtaWc ZRct.
+
+witlisut condctccnding lo flie NttlE« »o too atiwh dtteil, to ”*"瘦 the general out*”e ef «(t ilni^n ： Md w&lt;&gt; tni*t 1« the
+
+Murcawr,： rtpird tlw hvn鯉度狙tutrado* «Kicd vorkl^ waj
+
+kindneu and &gt;ul«iligent» &lt;^ aur resden to imugine fat u« a
+
+fl Wie mk-soro vNl afford:—yiiw Eoor-1»«»—yotrr Con»-；BW# —yow Tactory-biih—your IwwBfr-taXcK! l^ok at tlw field
+
+sri-at deol niwv Uu»n welw« been able to crowd into Uw c«n- W«.»t«« imrudurforj' kiuler. Mateo ver, we would irfmtt 循弘：
+
+of publie jwrtwiluK pnwvMled 1« y.&gt;itr Hau»M “LI*苏曲頂绘
+
+3n•mine w fxixcsUon 様 gr;M:u帳 for all xuM^nn, that may
+
+alsw, !u«lmr«VWiu，8 Severy conntitueney in the Uu4. Open
+
+ityearwr rrnch u»&gt; »nd 麻：way mir «4喰t«s» of 5«叫 tW
+
+&gt;—"i» 加—ftio, y«ar «m»»«k!»», your ^nm!n»r,nI^,&gt;-K- &gt;11 iKvDKitkiil imrrowof'lhiMuliuini'itr.'itiim «5 jii«lirS ~ymi can &lt;&gt;»" '' hreadl, Uforr you. will. ^mH. .,;' f.,r.-r, ..f A，&#93;“・ul，・，“f i kiraclvr, »i »1 rn&gt;»«; aud if U,« |kh k- cvo» led into soil*.
+
+p«kiwe«tHU&gt; MMncss; to eNw* iH Wine
+
+«iuii« argitinfiil, the ixttwij iiuwl nt kail bo oraritinr with ttw
+
+ok t«w Hint wty wcure aid »,M foot for«n» lv»*lMtr«w&lt;&lt;* «f fiunilies; tu *ei?k in alt chl gmi eauw at »&gt;uWic B»w«Jhs; m kwp r«,»im«Ki!
+
+hi the «»M 0f aipjoniacy, in tlm ”ehitwmw of foreign
+
+«xe »t" tk» «.^S » !iWs M3. »'ov)&gt;&gt;« MM««»
+
+l»B&lt;y. *« can 区絞 yo« every hick vf the grrot Mh4 ihM
+
+JKMW.stid iulhumera; «uti t» wWlTreW from aocirty ,»&gt; p«mt
+
+"her enipirfsiure m疝big k&gt; level or t。rai毋 h there pcaw ?
+
+that il» liknitur&lt;&gt; e«» Iukv^» ar it, urt adorn, «&gt; lon» "the
+
+the dull i&lt;» arts, impiemsik, and xianusacturtai i« »pn«-r
+
+im&gt;it&gt;»: os that Hlemiu喏 imd the (pint of dial art, can be
+
+&gt;ipo&gt;i our PNM. The iitewrtutc—the nwl.nnx—the drws-naj-,
+
+Eryl“ &lt;»&gt;I&gt;&gt;&gt;» tin- n«ek and eoi»&#93;i.u* of iba Editori us ,Kr- JlkviktiuttD LoxMN jffEWK!
+
+•l&gt;* hl»tituiionii ami lix^iiie* i,f 3b«r hn% «hsli：i&gt;e l^cught gme in ymi h•汕*pMq wi»h ^Kvly, Mid, w« hope, with di«re- &lt;i»n and talc, 1» du'W w»t? ihet xhall iu $eatand avdoi»'
 
 &lt;)ESTKf：(TIOX OF TilE CITV OF HAMBURGH NV
 
-By the arrival «f the CoftC iK-E Stavipuiw Coiwpaiy% l»a« C*kdoi而，oik »ds To*% oil Tuesday even加* nt-w* hai 抬。"brought of un iumiouecMifbaralioii whicbUiuk rXh nu N&gt;mW»v inuraitw, the cttkiatunt,« E o'c^K, in tbnt eity； •Jk dirtriet in »1u°I. the Rre M« 收「碗*iz* ewirrty ^ usN N iwmenlo. ehirilyol five aid *x Morie I&gt;«t&gt;, M&gt;&lt;l over- 毎第餌 nresof xiwumtofsliwut thirty to forty KCW. The whole
+be laid naked before »«•概b, No &lt;*必"《-皿 fe^ftpb-no »teanvwin»e&lt;iT£iue&#93;—aoovt-rlaiiil »»il,!ili*)l briugintdiigeniic
 
-of t*e butMing* an lKK large space have been MtuJly cou- sumedto the ntimUr oi',,,Eck»v IE. l1&gt;» fire -a* by a&gt;m* thought to have vriginsteS in the«m*t known by ibo &gt;,uwv of the Mein Twite, ia lhew3Kh«uye&lt;^ a Je*l n*rae&lt;l Cohen, « t«»r mfthu&amp;eiuter, *ai ^¼ ttpmt 萨上 gtwmd#,皿 Uea t»»a up«n •ittiriwoiLwAeinceadtaiy. Ths srind «th« lime U»v « &lt;wut north-wefter^ewiiug-tho «»mr» rsxiiitx l»»I&gt;"^； A»d proceeding i» tbv&lt;i»ection：&lt;^:Roding*^»arl;et, aud frwn； rkenw to DekWreet, entirely coaMiniinx the whole of tM， solluwuiK Mrz", among vhkb i&gt; the Hoppcu-nuirfcH, u"d St. JireWw Churan, a K»« M&lt;m« Fa%* an巽hs bindwinwiit in Ifambursh. &lt;*uu Twite, Ctmirai (back aod «»d&gt;, &lt;hrowr BurOtb, hlubklt Uracke. Ake Bone. Uohnen Stnur. Mooke-
+By the arrival «f the CoftC iK-E Stavipuiw Coiwpaiy% l»a« C*kdoi而，oik »ds To*% oil Tuesday even加* nt-w* hai
 
-图9.07:《伦敦新闻画报》，第一期，1842年5月14日，星期六。
+w our »Wcs ttwt 4iuH »« be lifted with JnduMry* ««i iUa&lt;-
+
+抬。"brought of un iumiouecMifbaralioii whicbUiuk rXh nu
+
+traM with skill i» the columns “ thia jout.mi； and whether
+
+N&gt;mW»v inuraitw, the cttkiatunt,« E o'c^K, in tbnt eity；
+
+tho eovanUce of China or the ireachvo of AHglmnutan kihe
+
+•Jk dirtriet in »1u°I. the Rre M« 收「碗*iz* ewirrty ^
+
+theme us).&gt;ur al&gt;honniw &lt;&gt;r rewntiu«n&lt;, yet shall al lco«l
+
+usN N iwmenlo. ehirilyol five aid *x Morie I&gt;«t&gt;, M&gt;&lt;l over-
+
+luve u much liiM&lt;.iic；J det.iil of both “, while it gmtilira
+
+毎第餌 nresof xiwumtofsliwut thirty to forty KCW. The whole
+
+»™*ril cwriosiiy, "hai&#91; «ii«i«er tn thv iinturni xnrieHen at
+
+of t*e butMing* an lKK large space have been MtuJly cou- sumedto the ntimUr oi',,,Eck»v IE. l1&gt;» fire -a* by a&gt;m*
+
+lionie of tlwge wlw ixave friend* uid t«lation&gt; amid Ilie »cvu«i
+
+thought to have vriginsteS in the«m*t known by ibo &gt;,uwv of the Mein Twite, ia lhew3Kh«uye&lt;^ a Je*l n*rae&lt;l Cohen, «
+
+T»k* another K-qirkut d«i»kd »f illmtniiioo, ths pieuurM of
+
+t«»r mfthu&amp;eiuter, *ai ^¼ ttpmt 萨上 gtwmd#,皿 Uea
+
+the people !不痴深 die*怜";联hr cooceita, tlieir gda«, ihcir
+
+t»»a up«n •ittiriwoiLwAeinceadtaiy. Ths srind «th« lime
+
+mis . and that &amp;ir»! AgB* tb«iii»»»urM of tds onitvenu-x^
+
+U»v « &lt;wut north-wefter^ewiiug-tho «»mr» rsxiiitx l»»I&gt;"^；
+
+■—their court I««UvaK, t)«Ir W- uuuque, their levees. Umir
+
+A»d proceeding i» tbv&lt;i»ection：&lt;^:Roding*^»arl;et, aud frwn； rkenw to DekWreet, entirely coaMiniinx the whole of tM，
+
+6»»«i»8-r«»u!&gt;-7-tde eni«|Jexiœi of lli«r graudeur andthir ^r-：
+
+solluwuiK Mrz", among vhkb i&gt; the Hoppcu-nuirfcH, u"d St. JireWw Churan, a K»« M&lt;m« Fa%* an巽hs bindwinwiit in Ifambursh. &lt;*uu Twite, Ctmirai (back aod «»d&gt;, &lt;hrowr
+
+I” KtHoiurc, a Italy beautiful u«na will b« entemi upon; for w* 血巾 not «U7, in »&gt;v«l oulaaixi, Iu», v th* qiporlunity
+
+BurOtb, hlubklt Uracke. Ake Bone. Uohnen Stnur. Mooke-
+
+r%3 &lt;#而心哪碗砒必8*負浓«"，"/**
+
+![图 9.07](chapter-09-p016-f9-07-01.jpg)
+
+**图 9.07** · 原 PDF 第 16 页 · 跨栏
+
+*原书图注首行（文字层转写）：《伦敦新闻画报》，第一期，1842年5月14日，星期六。*
 
 版权信息：Library of Congress, LC-USZ62-115113
 
-第9章 博览会时代：英国(1830-1900) 242
+第9章 博览会时代：英国(1830-1900)
 
-### 页图 17–20
-
-<details>
-<summary>展开原书页图（PDF p. 17–20）</summary>
-
-[![原书扫描页 17–20](chapter-09-p017-020.jpg)](chapter-09-p017-020.jpg)
-
-</details>
+242
 
 ## PDF p. 17
-
-[查看此页原图](chapter-09-p017-020.jpg)
 
 的背景下，城市建筑的墙体成为新的公共展示空
 
@@ -1827,21 +1920,31 @@ LsmLs Arai4
 
 FfrstApfeanuieeesPROFESSOR DALEwilh hhTahlfuViyutg. 8«s»S week ®f Hr. GEO. W. 8INN8, es the NeweasUc Thealrr.
 
-图9.09:弗雷德里克♦沃克，《白衣女郎》，木刻雕版海报,
-
-1871 年。
-
-版权信息：akg-images/ Erich Lessing
-
-Ibis LvAMK. MONDAY, AngMt 2S, 1854, and during the Waeh, I l*favtaiB4, fc* *r *4 ,M» ■« lt&gt;»H&gt;W^, ^^S^«* ^,,^S^^» »MWM MMKL %#!&gt;+OitUMil」；.”...；;... .Hr. »上*歯 WvrMri L«»*4............ ,S1w «-LM»« nr., Tw&lt;v«le    Hr.. W. U, BHbKWt FIK» 曜*勘K . ” Mr. L»IM W- KIMMl* Witt 仁 6«H . h 'CtuUilltlEtf JflllBiJ J idw d w&gt;*lli»ildi 1kM^ M ^ Vfllktm ■** W Dinah.*1 »^. Criauaw     .，Ml” MMtTII MOV—.    .….Mia* JAMM'
+Ibis LvAMK. MONDAY, AngMt 2S, 1854, and during the Waeh, »MWM MMKL l*favtaiB4, fc* *r *4 ,M» ■« lt&gt;»H&gt;W^, ^^S^«* ^,,^S^^» I nr., Tw&lt;v«le    Hr.. W. U, BHbKWt %#!&gt;+OitUMil」；.”...；;... .Hr. »上*歯 ” Mr. L»IM W- KIMMl* FIK» 曜*勘K . WvrMri L«»*4............ ,S1w «-LM»« »^. Criauaw     .，Ml” MMtTII Witt 仁 6«H . h 'CtuUilltlEtf JflllBiJ J idw d w&gt;*lli»ildi 1kM^ M ^ Vfllktm ■** W Dinah.*1 MOV—.    .….Mia* JAMM'
 
 T* Z C&gt;n»aT 1» Hm TABLEAUX VIVANTS &lt;ac
 
 …Eg FEW VOW。UDIES T^NSTM^OANOJHO^
 
-图9.08:皇家木偶剧院，海报，1854年。
+![图 9.08](chapter-09-p017-f9-08-02.jpg)
+
+**图 9.08** · 原 PDF 第 17 页 · 左栏
+
+*原书图注首行（文字层转写）：皇家木偶剧院，海报，1854年。*
 
 版权信息：Victoria and Albert Museum, London
+
+243
+
+![图 9.09](chapter-09-p017-f9-09-01.jpg)
+
+**图 9.09** · 原 PDF 第 17 页 · 右栏
+
+*原书图注首行（文字层转写）：弗雷德里克♦沃克，《白衣女郎》，木刻雕版海报,*
+
+1871 年。
+
+版权信息：akg-images/ Erich Lessing
 
 克•沃克(Frederick Walker, 1840—1875 年)是
 
@@ -1869,11 +1972,9 @@ Woman in利"e)改编剧绘制的宣传画(图9.09 )o
 
 更多关注。
 
-243 世界设计史1
+世界设计史1
 
 ## PDF p. 18
-
-[查看此页原图](chapter-09-p017-020.jpg)
 
 在这幅海报中，图画与剧本标题共同营造
 
@@ -1904,36 +2005,6 @@ Everett Millais)那里购买了一幅内容感性的绘画
 英国广告商们由于没有意识到海报作为一
 
 种图形媒介所具有的美学价值，习惯更多依靠
-
-彩色形状并将其粘贴到平板上，创立了一种新型
-
-简约风格的海报。从1894年到1899年的合作期
-
-间，他们为剧场、博览会和商业产品制作各种海
-
-报，但是总量不大。他们的客户意识到了把兄弟
-
-二人的学院派艺术形式转化为商业设计的可行
-
-性，虽然贝格斯塔夫兄弟的设计并不是都能付诸
-
-印刷，但是那些被印刷出来的作品立即就能在海
-
-内外设计师圈子里产生巨大影响。传统意义上的
-
-叙事绘画风格与更简约图形之间的区别非常明
-
-显，后者的代表作是1895年贝格斯塔夫兄弟为
-
-朗特里可可公司(Rowntree Cocoa)设计的海报，
-
-它已经成为商业艺术的一个标志，其内容是一杯
-
-浓热的可可和三位具有上层阶级特征的人形简图
-
-(彩图28)。三个人形简图中的服饰代表了不
-
-同的历史时期，可可和人物之间的关系映射了三
 
 正宗可靠的学院派画作，因此设计出的海报形
 
@@ -1969,15 +2040,49 @@ Nicholson, 1872—1949年)和他的内弟詹姆斯•普
 
 莱德(James Pryde, 1866—1941年)翦裁岀各种
 
-图9.10:约翰•埃弗雷特•米莱斯，《皮尔斯公司的肥皂》，
+第9章 博览会时代：英国(1830-1900)
+
+彩色形状并将其粘贴到平板上，创立了一种新型
+
+简约风格的海报。从1894年到1899年的合作期
+
+间，他们为剧场、博览会和商业产品制作各种海
+
+报，但是总量不大。他们的客户意识到了把兄弟
+
+二人的学院派艺术形式转化为商业设计的可行
+
+性，虽然贝格斯塔夫兄弟的设计并不是都能付诸
+
+印刷，但是那些被印刷出来的作品立即就能在海
+
+内外设计师圈子里产生巨大影响。传统意义上的
+
+叙事绘画风格与更简约图形之间的区别非常明
+
+显，后者的代表作是1895年贝格斯塔夫兄弟为
+
+朗特里可可公司(Rowntree Cocoa)设计的海报，
+
+它已经成为商业艺术的一个标志，其内容是一杯
+
+浓热的可可和三位具有上层阶级特征的人形简图
+
+(彩图28)。三个人形简图中的服饰代表了不
+
+同的历史时期，可可和人物之间的关系映射了三
+
+![图 9.10](chapter-09-p018-f9-10-01.jpg)
+
+**图 9.10** · 原 PDF 第 18 页 · 右栏
+
+*原书图注首行（文字层转写）：约翰•埃弗雷特•米莱斯，《皮尔斯公司的肥皂》，*
 
 海报，1888 年。版权信息：Victoria and Albert Museum, London
 
-第9章 博览会时代：英国(1830-1900) 244
+244
 
 ## PDF p. 19
-
-[查看此页原图](chapter-09-p017-020.jpg)
 
 个人对于可可的价值取向，暗示了朗特里公司高
 
@@ -1992,20 +2097,6 @@ Nicholson, 1872—1949年)和他的内弟詹姆斯•普
 伦敦街头更为常见，但更为流行的是法国海报设
 
 计师朱尔斯•谢雷(Jules Cheret)的蹩脚设计。
-
-与贝格斯塔夫兄弟的海报一样，哈迪的设计特点
-
-是加工单个人物形象，使其具备图形展示效果。
-
-例如，一位热情洋溢的女性张开双臂的形象被用
-
-作《快活姑娘》(/Gai改Gik)戏剧的广告，
-
-或者用一名充满活力的男性形象来呈现戏剧《族
-
-长》(The Chieftan ) o除此之外，他对于海报
-
-的形式创新没有更多的贡献(彩图29)。
 
 •参考文献
 
@@ -2048,6 +2139,22 @@ s Walter Gropius )是一本叙述体文献，记叙了
 参考，其中包括《高质量的维多利亚时期设计：
 
 1851 年博览会研究》(High Victorian Design:
+
+245
+
+与贝格斯塔夫兄弟的海报一样，哈迪的设计特点
+
+是加工单个人物形象，使其具备图形展示效果。
+
+例如，一位热情洋溢的女性张开双臂的形象被用
+
+作《快活姑娘》(/Gai改Gik)戏剧的广告，
+
+或者用一名充满活力的男性形象来呈现戏剧《族
+
+长》(The Chieftan ) o除此之外，他对于海报
+
+的形式创新没有更多的贡献(彩图29)。
 
 A Study of the Exhibits of 185/ )以及《十九世纪
 
@@ -2093,11 +2200,9 @@ America )。在昆汀•贝尔(Quentin Bell )的《设
 
 Gid Pwsenf)这两本开创性的研究著作中，部分
 
-245 世界设计史1
+世界设计史1
 
 ## PDF p. 20
-
-[查看此页原图](chapter-09-p017-020.jpg)
 
 章节审视了早期英国设计教育情况。对于独立
 
@@ -2163,6 +2268,8 @@ Advertising and Spectacle, 1851—1914 ),它们提
 
 Typefaces)。其他涵盖19世纪英国印刷文化方
 
+第9章 博览会时代:英国(1830"--1900)
+
 面内容的书籍包括约翰，里维斯(John Lewis )
 
 的《快速印刷》(Printed Ephemera)，戈登•马
@@ -2225,20 +2332,9 @@ Design. Watkins Glen, NY: American Life
 
 Foundation, 1977 ( c. 1862 ).
 
-第9章 博览会时代:英国(1830"--1900) 246
-
-### 页图 21–22
-
-<details>
-<summary>展开原书页图（PDF p. 21–22）</summary>
-
-[![原书扫描页 21–22](chapter-09-p021-022.jpg)](chapter-09-p021-022.jpg)
-
-</details>
+246
 
 ## PDF p. 21
-
-[查看此页原图](chapter-09-p021-022.jpg)
 
 Durant, Stuart. Ornament: From the Industrial
 
@@ -2304,6 +2400,8 @@ Meggs, Philip. A History of Graphic Design,
 
 1983 ).
 
+247
+
 Muir, Percy. Victorian Illustrated Books. New
 
 York and Washington: Praeger, 1971.
@@ -2366,11 +2464,9 @@ Press, 1972. Weill, Alain, The Poster. Boston: G. K.
 
 Hall &amp; Co., 1985.
 
-247 世界设计史1
+世界设计史1
 
 ## PDF p. 22
-
-[查看此页原图](chapter-09-p021-022.jpg)
 
 著作章节
 
@@ -2390,6 +2486,8 @@ University Press, 1994.
 
 Chalmers, F. Graeme, **Fanny Mclan and
 
+第9章 博览会时代:英国(1830- 1900 )
+
 London's Female School of Design, 1842—1857:
 
 'My Lords and Gentlemen, Your Obedient and
@@ -2406,4 +2504,4 @@ Mid- Nineteenth- Century British Publishing,M
 
 Journal of Design History 6, no. 4 ( 1993 ).
 
-第9章 博览会时代:英国(1830- 1900 ) 248
+248

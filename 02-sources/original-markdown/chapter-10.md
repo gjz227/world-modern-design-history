@@ -1,21 +1,10 @@
 # 第10章手工艺理想与艺术运动：英国及其他地区
 
-原书文件：`第10章手工艺理想与艺术运动：英国及其他地区.pdf` · 34 个原 PDF 物理页 · [图文来源总目录](README.md)
+原书文件：`第10章手工艺理想与艺术运动：英国及其他地区.pdf` · 34 个原 PDF 物理页 · [原书图文总目录](README.md)
 
-这是原书的可搜索文字层和压缩页图，不是重新排版的校勘稿。每 4 页共用一张页图，点击可放大；页图保留原版插图和原始页序。原 PDF 页码从 1 起算，与书上印刷页码不同。OCR、分栏、特殊字符和断行都可能误识，引用请以扫描图或备份原件为准。
-
-### 页图 1–4
-
-<details>
-<summary>展开原书页图（PDF p. 1–4）</summary>
-
-[![原书扫描页 1–4](chapter-10-p001-004.jpg)](chapter-10-p001-004.jpg)
-
-</details>
+按原 PDF 物理页分节。同页以原书栏序组织，图版只截取插图、封面或图表本身，放回对应图注前；图下注明原图号、原页与栏位。Markdown 的单栏流不复刻扫描页的像素坐标。文字为底本的可搜索文字层，图注转写未逐条校勘，请勿当作核准引文。
 
 ## PDF p. 1
-
-[查看此页原图](chapter-10-p001-004.jpg)
 
 第10章手工艺理想与艺术运动：英国及其他地区
 
@@ -23,9 +12,7 @@
 
 ## PDF p. 2
 
-[查看此页原图](chapter-10-p001-004.jpg)
-
-227 •简介
+•简介 227
 
 在1851年的"水晶宫博览会" (Crystal
 
@@ -113,7 +100,7 @@ Turner)混沌而高度情感化的绘画，但最终他又
 
 转向了政治经济学。在他的《建筑的七盏灯》(7%e
 
-Seven Lamps of Architecture 9 1849 年)一■书中，
+9 1849 年)一■书中， Seven Lamps of Architecture
 
 拉斯金提出了许多后来成为指导艺术与手工艺实
 
@@ -139,13 +126,13 @@ Gothic)中，他越过风格而指向威尼斯建造者的
 
 劳动实践，赞扬手与眼之间错综复杂的关系，他
 
-第10章 手工艺理想与艺术运动：英国及其他地区(1861-1915) 250
+第10章 手工艺理想与艺术运动：英国及其他地区(1861-1915)
+
+250
 
 ## PDF p. 3
 
-[查看此页原图](chapter-10-p001-004.jpg)
-
-认为正是这些赋予他们的作品以个性。 2.永远不要为自身利益而追求一种精确的结
+认为正是这些赋予他们的作品以个性。
 
 在认同克莱尔对于机械批评的基础上，拉斯
 
@@ -209,6 +196,10 @@ ofGothic)中认为，劳动分工侵害了人类的自尊。
 
 物品，这类物品没有什么创造性值得分享。
 
+251
+
+2.永远不要为自身利益而追求一种精确的结
+
 果，除非为了一些实际或者崇高的结果。
 
 3.永远不要鼓励任何形式的模仿或复制，除
@@ -271,11 +262,9 @@ Socialist movement)中的杰出人物弗里德里克•丹
 
 史、科学和艺术方面的一系列课程来实现。拉
 
-251 世界设计史1
+世界设计史1
 
 ## PDF p. 4
-
-[查看此页原图](chapter-10-p001-004.jpg)
 
 斯金说服了罗塞蒂和马多克斯•布朗到学院里授
 
@@ -313,7 +302,7 @@ Heygate Mackmurdo激年之后成立了 "世纪行会"
 
 { Cornhill)杂志上的一系列政治经济学方面的
 
-229 文章。两年后，这些文章以《给未来者言》(Unto
+文章。两年后，这些文章以《给未来者言》(Unto 229
 
 逢is£asf)为名出版，该书后来被印度政治领袖
 
@@ -401,20 +390,11 @@ and Crafts Exhibition Society )中,这个社团是为
 
 的影响。莫里斯主张美术和装饰艺术之间的密切
 
-第10章 手工艺理想与艺术运动：英国及其他地区(1861—1915) 252
+第10章 手工艺理想与艺术运动：英国及其他地区(1861—1915)
 
-### 页图 5–8
-
-<details>
-<summary>展开原书页图（PDF p. 5–8）</summary>
-
-[![原书扫描页 5–8](chapter-10-p005-008.jpg)](chapter-10-p005-008.jpg)
-
-</details>
+252
 
 ## PDF p. 5
-
-[查看此页原图](chapter-10-p005-008.jpg)
 
 关系，令人满足的作品的重要性，以及在普通工
 
@@ -480,6 +460,8 @@ Chaucer)的中世纪故事以及晚近的作家如丁尼
 
 计事务所工作，但他很快为了艺术而放弃了建筑。
 
+253
+
 在斯特里特的事务所里，他认识了菲利普•韦伯
 
 (Philip Webb, 1831—1915 年)。韦伯后来成为
@@ -524,15 +506,17 @@ Marshall, Faulkner and Co.)的成立，这家公司一
 
 蒂和福特•马多克斯♦布朗不是着手自己的公司，
 
-图10.01:菲利普•韦伯，红屋，贝克斯利希斯，1859年。
+![图 10.01](chapter-10-p005-f10-01-01.jpg)
+
+**图 10.01** · 原 PDF 第 5 页 · 右栏
+
+*原书图注首行（文字层转写）：菲利普•韦伯，红屋，贝克斯利希斯，1859年。*
 
 版权信息：David Ball/Alamy
 
-253 世界设计史1
+世界设计史1
 
 ## PDF p. 6
-
-[查看此页原图](chapter-10-p005-008.jpg)
 
 而是加入莫里斯那里。"莫里斯-马歇尔-福
 
@@ -636,15 +620,23 @@ Taylor,生卒年不详)为商会经理，由此显著改
 
 善了公司的商业行为，这既表现在佣金的价格机
 
-图10.02:凯特•福克纳，手绘牡丹图案，1880年。
+![图 10.02](chapter-10-p006-f10-02-01.jpg)
+
+**图 10.02** · 原 PDF 第 6 页 · 右栏
+
+*原书图注首行（文字层转写）：凯特•福克纳，手绘牡丹图案，1880年。*
 
 版权信息：Victoria and Albert Museum, London
 
-第10章 手工艺理想与艺术运动：英国及其他地区(1861—1915) 254
+第10章 手工艺理想与艺术运动：英国及其他地区(1861—1915)
+
+254
 
 ## PDF p. 7
 
-[查看此页原图](chapter-10-p005-008.jpg)
+![原书图版（图号待核）](chapter-10-p007-funk-01.jpg)
+
+**原书图版（图号待核）** · 原 PDF 第 7 页 · 跨栏
 
 图1603:威廉•莫里斯房间，维多利亚与阿尔伯特博物馆，伦敦。
 
@@ -680,6 +672,8 @@ Taylor,生卒年不详)为商会经理，由此显著改
 
 于是商会被更名为"莫里斯公司"（Morris&amp;
 
+255
+
 Co.） o该公司依然维持单次性的彩绘玻璃和室
 
 内业务，并越来越多地为批量化生产而设计。莫
@@ -710,11 +704,9 @@ Co.） o该公司依然维持单次性的彩绘玻璃和室
 
 对于他的壁纸，莫里斯将雕版从图纸中分割
 
-255 世界设计史1
+世界设计史1
 
 ## PDF p. 8
-
-[查看此页原图](chapter-10-p005-008.jpg)
 
 出来外包给了杰弗里公司(Jeffrey and Co.)。
 
@@ -844,20 +836,11 @@ Henry Dearie, 1860—1932年)负责前景花卉和
 
 运动中一般还处于次要地位，但梅与其他女性，
 
-第10章 手工艺理想与艺术运动：英国及其他地区(1861—1915) 256
+第10章 手工艺理想与艺术运动：英国及其他地区(1861—1915)
 
-### 页图 9–12
-
-<details>
-<summary>展开原书页图（PDF p. 9–12）</summary>
-
-[![原书扫描页 9–12](chapter-10-p009-012.jpg)](chapter-10-p009-012.jpg)
-
-</details>
+256
 
 ## PDF p. 9
-
-[查看此页原图](chapter-10-p009-012.jpg)
 
 诸如乔治亚娜•伯恩-琼斯(Georgiana Burne-
 
@@ -897,7 +880,7 @@ Jones )以及福克纳的姊妹几个人一起，成为活
 
 由但丁 •迦百利，罗塞蒂(Dante Gabriel Rosetti,
 
-234 1828—1882年)构思的木制藤编扶手椅开始，
+1828—1882年)构思的木制藤编扶手椅开始， 234
 
 商行在这个原型基础上发展出一系列产品。被称
 
@@ -922,6 +905,8 @@ Jones )以及福克纳的姊妹几个人一起，成为活
 然给予这把椅子一种乡村特质。与商会生产的其
 
 他家具不同，即便藤条增加了一些额外的工作，
+
+257
 
 但这把椅子的简洁特质依然可以使它实现小批量
 
@@ -955,27 +940,29 @@ Jones )以及福克纳的姊妹几个人一起，成为活
 
 起来。商行销售的物品小的如瓷砖和刺绣，大的
 
+THE SUSSEX RUSH-SEATED CHAIRS
+
 MORRIS AND COMPANY
 
 449 OXFORD STREET, LONDON, W.
-
-THE SUSSEX RUSH-SEATED CHAIRS
 
 •'Of all ih« specihc minor iinpraranene in commen houichuld effects due- »&gt; Mnnit, th。nnh-borioroad Sussex chair perhagu takes the lira place. It wax nai Jiis own invcotion, but w” copied with eIh* impnivenunb： fmni 0n ~d chair “ village nuntifactare ^lc«1 up in Sumcx. With ar vichuuc niodLfkuri* i( has been taken up by sll ike modern fumitiin manutac- Zre叫 and i&lt; in dmnst univeiia1 ,1«, Birt the Morris &#93;»ticrn »f the later type (there were two) •till excels all or here in »i»&gt;^t&gt;ui«), *M elegance &lt;is proportion."
 
 '* Life W H'iHium Merrit" _■ Hy Pnf. /.販 MaefftH.
 
-图10.04;莫里斯公司，萨塞克斯椅，目录贡，19世纪。
+![图 10.04](chapter-10-p009-f10-04-01.jpg)
+
+**图 10.04** · 原 PDF 第 9 页 · 右栏
+
+*原书图注首行（文字层转写）：;莫里斯公司，萨塞克斯椅，目录贡，19世纪。*
 
 版 权 信.息：Private Collection/The Stapleton Collection/The
 
 Bridgeman Art Library
 
-257 世界设计史1
+世界设计史1
 
 ## PDF p. 10
-
-[查看此页原图](chapter-10-p009-012.jpg)
 
 如椅子，这些产品能够被高效地生产出来。至于
 
@@ -1101,11 +1088,11 @@ Moser)成立的"维也纳工作室"，以及理查德-雷
 
 克穆多(Arthur Heygate Mackmurdo, 1851—1942
 
-第10章 手工艺理想与艺术运动：英国及其他地区(1861—1915) 258
+第10章 手工艺理想与艺术运动：英国及其他地区(1861—1915)
+
+258
 
 ## PDF p. 11
-
-[查看此页原图](chapter-10-p009-012.jpg)
 
 年)，他同样渴望将手工艺技术用于美的物品的
 
@@ -1171,6 +1158,8 @@ Oxford),马克穆多进入牛津后主要是听他的讲
 
 俯就的一点工人住所外，公会并没有什么成果。
 
+259
+
 就像鼓励他创办了一个比其本人更为成功的
 
 世纪行会的拉斯金一样，马克穆多对于社会哲
@@ -1235,13 +1224,15 @@ Co.),纺织品是辛普森-古德里公司(Simpson
 
 的日本印刷品中飘逸的线条相联系更有意义。
 
-259 世界设计史1
+世界设计史1
 
 ## PDF p. 12
 
-[查看此页原图](chapter-10-p009-012.jpg)
+![图 10.05](chapter-10-p012-f10-05-01.jpg)
 
-图10.05:阿瑟•赫吉特•马克穆多，《雷恩市教堂》扉页，1883年。
+**图 10.05** · 原 PDF 第 12 页 · 左栏
+
+*原书图注首行（文字层转写）：阿瑟•赫吉特•马克穆多，《雷恩市教堂》扉页，1883年。*
 
 版权信息：The Art Gallery Collection/Alamy
 
@@ -1329,20 +1320,11 @@ Annesley Vbysey, 1857一1941 年)除外。其他设
 
 莫里斯公司和世纪行会将他们的业务划分
 
-第10章 手工艺理想与艺术运动：英国及其他地区(1861-1915) 260
+第10章 手工艺理想与艺术运动：英国及其他地区(1861-1915)
 
-### 页图 13–16
-
-<details>
-<summary>展开原书页图（PDF p. 13–16）</summary>
-
-[![原书扫描页 13–16](chapter-10-p013-016.jpg)](chapter-10-p013-016.jpg)
-
-</details>
+260
 
 ## PDF p. 13
-
-[查看此页原图](chapter-10-p013-016.jpg)
 
 为个人客户委托和批量化产品的设计。艺术运动
 
@@ -1381,6 +1363,16 @@ Annesley Vbysey, 1857一1941 年)除外。其他设
 产，这件家具典型体现了他对日本美学情感的运
 
 用(图10.06)。乌木材质的桌子有着较宽的桌
+
+![图 10.06](chapter-10-p013-f10-06-01.jpg)
+
+**图 10.06** · 原 PDF 第 13 页 · 左栏
+
+*原书图注首行（文字层转写）：爱德华•威廉•戈德温，红木(乌木)餐柜，1867年。*
+
+版权信息：Victoria and Albert Museum, London
+
+261
 
 面，下面是抽屉。桌面的上面是直线型框架，托
 
@@ -1422,10 +1414,6 @@ Battersea Bridge, 1872年)上表现得非常明显。
 
 绘画中所描绘的中世纪传说的解药。
 
-图10,06:爱德华•威廉•戈德温，红木(乌木)餐柜，1867年。
-
-版权信息：Victoria and Albert Museum, London
-
 惠斯勒将他对氛围的兴趣用于他为一位富
 
 有的利物浦商人弗里德里克•利兰(Frederick
@@ -1450,11 +1438,9 @@ Room),因为利兰对惠斯勒设计的不满所引发
 
 计和使室内的所有元素都服从于一种氛围或者感
 
-261 世界设计史1
+世界设计史1
 
 ## PDF p. 14
-
-[查看此页原图](chapter-10-p013-016.jpg)
 
 觉而成为19世纪70年代室内设计美学的主要
 
@@ -1462,7 +1448,7 @@ Room),因为利兰对惠斯勒设计的不满所引发
 
 惠斯勒的戏剧性个性将公众的注意带到了艺
 
-230 术运动和它的美学理想上，这一方面对于传统的
+术运动和它的美学理想上，这一方面对于传统的 230
 
 维多利亚式折中主义，另一方面对莫里斯公司的
 
@@ -1584,11 +1570,11 @@ Room ) o
 
 间墙上绘画跳舞的孩子以来，为世界所知的在颜
 
-第10章 手工艺理想与艺术运动：英国及其他地区(1861—1915) 262
+第10章 手工艺理想与艺术运动：英国及其他地区(1861—1915)
+
+262
 
 ## PDF p. 15
-
-[查看此页原图](chapter-10-p013-016.jpg)
 
 色和装饰艺术方面最好的"。
 
@@ -1620,7 +1606,7 @@ Room ) o
 
 许激起了他对自19世纪50年代起流入英国的
 
-240 色彩丰富的日本木版印刷品的兴趣。克兰为伊
+色彩丰富的日本木版印刷品的兴趣。克兰为伊 240
 
 文斯设计并绘制了大量玩具书，包括各种启蒙
 
@@ -1649,6 +1635,8 @@ Room ) o
 的要微妙，但在《凯特•格林纳威的生日书》(Kate
 
 Greenawayk Birthday Book)(彩图 34)中，从
+
+263
 
 她组织人物形象的方式、给其所描绘的小女孩们
 
@@ -1714,11 +1702,9 @@ Reading Gaol)。
 
 于之前的作品，他的纤弱女性形象反映出他对日
 
-263 世界设计史1
+世界设计史1
 
 ## PDF p. 16
-
-[查看此页原图](chapter-10-p013-016.jpg)
 
 本版画的兴趣以及他对惠斯勒艺术的密切关注。
 
@@ -1738,11 +1724,15 @@ Pope k The Rape of the Lock, 1896 年)，该书展
 
 the Hili') o他还是几份发行时间短暂的杂志的
 
-241 艺术指导，杂志的作者和艺术家们挑战了公共道
+艺术指导，杂志的作者和艺术家们挑战了公共道 241
 
 德--《黄书》(The Yellow Book), 一份大胆
 
-图10.07:奥博利•比亚兹莱，"荫乐美与施洗者约翰的头颅”，奥斯卡•王
+![图 10.07](chapter-10-p016-f10-07-01.jpg)
+
+**图 10.07** · 原 PDF 第 16 页 · 左栏
+
+*原书图注首行（文字层转写）：奥博利•比亚兹莱，"荫乐美与施洗者约翰的头颅”，奥斯卡•王*
 
 尔德，《莎乐美》，1894年。
 
@@ -1808,20 +1798,11 @@ British Architects ),提供另一种选择。一群被称
 
 了纺织品、壁纸和其他装饰艺术品。1883年，
 
-第10章 手工艺理想与艺术运动：英国及其他地区(1861-1915) 264
+第10章 手工艺理想与艺术运动：英国及其他地区(1861-1915)
 
-### 页图 17–20
-
-<details>
-<summary>展开原书页图（PDF p. 17–20）</summary>
-
-[![原书扫描页 17–20](chapter-10-p017-020.jpg)](chapter-10-p017-020.jpg)
-
-</details>
+264
 
 ## PDF p. 17
-
-[查看此页原图](chapter-10-p017-020.jpg)
 
 克兰加入到莫里斯那里，成为"社会主义者联盟”
 
@@ -1887,6 +1868,8 @@ Arts and Industries Association) o 该协会以慈善
 
 1905年，每一届都有超过1,000件展品。
 
+265
+
 在"艺术工作者协会"和"艺术与手工艺展
 
 览协会"的早期成员中，许多人在后来的英格
@@ -1951,11 +1934,9 @@ of Design)中呆板的正规课程的批评者。他坚信
 
 所知的产品是它的碗、杯子、刀具和银首饰(图
 
-265 世界设计史1
+世界设计史1
 
 ## PDF p. 18
-
-[查看此页原图](chapter-10-p017-020.jpg)
 
 10.08)。许多行会产品上面都有浮雕的树叶、
 
@@ -1996,6 +1977,10 @@ Campden)。在那里，他建立起了工作室，除生
 产用于销售的物品外，他还给当地的成人和孩子
 
 组建班级，传授远远超越了手工艺之外的生活技
+
+![原书图版（图号待核）](chapter-10-p018-funk-01.jpg)
+
+**原书图版（图号待核）** · 原 PDF 第 18 页 · 左栏
 
 图1CL08:查尔斯•罗伯特•阿什比，根碗和带玛瑙石头的黄油刀，1901。
 
@@ -2065,41 +2050,53 @@ Barnsley, 1865-1926年)以及他的哥哥恩斯特
 
 短缺而倒闭时，吉姆森和巴恩斯利兄弟搬到了科
 
-第10章 手工艺理想与艺术运动：英国及其他地区(1861-1915) 266
+第10章 手工艺理想与艺术运动：英国及其他地区(1861-1915)
+
+266
 
 ## PDF p. 19
-
-[查看此页原图](chapter-10-p017-020.jpg)
-
-「•Wooden.
-
-Bedsteads0
-
-I WHN numorowi I Photogram*
 
 CAL &amp; SON'S
 
 Productions for Bedrooms Designs in Furniture &amp; Fabrics
 
-** Three-Ply
-
-Carpets"
-
-WHK c«iour«i M"*.
+「•Wooden.
 
 •Metal
 
+Bedsteads0
+
 Bedsteads'
 
-W，tK Ulvktr^tion* g Colours
+I WHN numorowi
+
+W，tK Ulvktr^tion*
+
+I Photogram*
+
+g Colours
+
+** Three-Ply
 
 "Bedding'"：，'；
 
-WIHi fuB Pirtletdors. 8tL»«. &amp;n4 Prices
+Carpets"
+
+WIHi fuB Pirtletdors.
+
+WHK c«iour«i
+
+8tL»«. &amp;n4 Prices
+
+M"*.
 
 Any of the above Booklets can be had on application to HEAL &amp; SON. TOTTENHAM COURT ROAD, W.
 
-图10.09:希尔及其后代公司，卧室家具广告。
+![图 10.09](chapter-10-p019-f10-09-01.jpg)
+
+**图 10.09** · 原 PDF 第 19 页 · 左栏
+
+*原书图注首行（文字层转写）：希尔及其后代公司，卧室家具广告。*
 
 版权信息：Illustrated London News Ltd/Mary Evans
 
@@ -2140,6 +2137,8 @@ chair)中看到，就是这种风格，摒弃了莫里斯照
 做所有的生产工作。
 
 一种更为平民化的方式被安布罗斯•希尔
+
+267
 
 (Ambrose Heal, 1872—1959 年)采用 了，在做
 
@@ -2205,17 +2204,15 @@ chair)中看到，就是这种风格，摒弃了莫里斯照
 
 年，阿什比的艾塞克斯府印刷厂(Essex House
 
-267 世界设计史1
+世界设计史1
 
 ## PDF p. 20
-
-[查看此页原图](chapter-10-p017-020.jpg)
 
 Press)出版了他的《竞争性行业中的工艺》
 
 (Craftsmanship in Competitive Industry ) 一书，
 
-244 推动了艺术与手工艺运动中道德价值观的统一。
+推动了艺术与手工艺运动中道德价值观的统一。 244
 
 "艺术与手工艺运动起初的目标是制造有用的物
 
@@ -2335,20 +2332,11 @@ Studio),韦伯德很多年负责了利伯提大部分家
 
 模生产活动中又增加了银器和白铺器。他的
 
-第10章 手工艺理想与艺术运动：英国及其他地区(1861—1915) 268
+第10章 手工艺理想与艺术运动：英国及其他地区(1861—1915)
 
-### 页图 21–24
-
-<details>
-<summary>展开原书页图（PDF p. 21–24）</summary>
-
-[![原书扫描页 21–24](chapter-10-p021-024.jpg)](chapter-10-p021-024.jpg)
-
-</details>
+268
 
 ## PDF p. 21
-
-[查看此页原图](chapter-10-p021-024.jpg)
 
 "Cymric"和"Tudric”系列产品，包括茶具、
 
@@ -2394,6 +2382,16 @@ Knox, 1864—1933年)，那里受爱尔兰影响很大，
 
 瓦尔特-克兰(Walter Crane)、克里斯托弗•德
 
+![原书图版（图号待核）](chapter-10-p021-funk-01.jpg)
+
+**原书图版（图号待核）** · 原 PDF 第 21 页 · 左栏
+
+图1610:阿奇博•克诺斯，Tudric托盘与茶具(白飢),1903-1904 4,
+
+版权信息：Victoria and Albert Museum, London
+
+269
+
 赛(Christopher Dresser),戈德温(E.W.Godwin)
 
 以及沃塞(CEA.Voysey)。鲜为人知的设计
@@ -2436,10 +2434,6 @@ Marion King, 1875—1949年)来自苏格兰艺术学
 
 厂以及私人出版运动
 
-图1610:阿奇博•克诺斯，Tudric托盘与茶具(白飢),1903-1904 4,
-
-版权信息：Victoria and Albert Museum, London
-
 19世纪后期，服务于大众市场的英国印刷
 
 厂的印刷质量的改善不是来源于印刷行业，而是
@@ -2458,11 +2452,9 @@ Horse )。该杂志的编辑是马克穆多和赫伯特，霍
 
 升人们对世纪行会的兴趣，并出版优秀年轻作
 
-269 世界设计史1
+世界设计史1
 
 ## PDF p. 22
-
-[查看此页原图](chapter-10-p021-024.jpg)
 
 家和艺术家的作品。除了马克穆多和希尔文•伊
 
@@ -2492,6 +2484,14 @@ E卩刷厂(Chiswick Press)的印刷和字体排印大师，
 
 和雅致字体排印所形成的得体版面设计。马克穆
 
+![图 10.11](chapter-10-p022-f10-11-01.jpg)
+
+**图 10.11** · 原 PDF 第 22 页 · 左栏
+
+*原书图注首行（文字层转写）：塞尔文•伊米奇，木马行会，世纪行会，1884年，*
+
+版权信息：Courtesy The Newberry Library, Chicago, wing_zp_845_c43953_00
+
 多、赫伯特•豪恩(Herbert Horne )和希文•伊
 
 米奇为文章设计木版插图、首字母和相关配饰。
@@ -2519,10 +2519,6 @@ Sacrum )和德国的《潘》(Pan )和《青年》
 对于书籍设计和字体排印的思想，虽然莫里斯早
 
 在19世纪50年代在他对美术字的初次尝试中
-
-图10.11:塞尔文•伊米奇，木马行会，世纪行会，1884年，
-
-版权信息：Courtesy The Newberry Library, Chicago, wing_zp_845_c43953_00
 
 就已经涉足书籍设计的美学，当时莫里斯正在
 
@@ -2560,11 +2556,15 @@ Byfeld, 1795-1871年)，来自于一个刻字师家庭，
 
 马》首次问世。对于社会主义的共同兴趣将二
 
-第10章 手工艺理想与艺术运动：英•国及其他地区(1861—1915) 270
+第10章 手工艺理想与艺术运动：英•国及其他地区(1861—1915)
+
+270
 
 ## PDF p. 23
 
-[查看此页原图](chapter-10-p021-024.jpg)
+![原书图版（图号待核）](chapter-10-p023-funk-01.jpg)
+
+**原书图版（图号待核）** · 原 PDF 第 23 页 · 左栏
 
 图1612:威廉•莫里斯，凯尔姆斯哥特印刷厂，版本页，1892年。
 
@@ -2611,6 +2611,8 @@ Legend by Jacobus de Voragine ) o 这是一位意大
 与简森的字体非常相近的字体类型把这部书印刷
 
 出来。莫里斯获得金色的基本形式源自于描画照
+
+271
 
 相放大版的鲁伯斯字母，减少了粗体和细体之间
 
@@ -2676,11 +2678,9 @@ Geofrey Chaucer)的出版。因为该字体长度的原
 
 将跨页而不是许多现代印刷人所认为的单页视作
 
-271 世界设计史1
+世界设计史1
 
 ## PDF p. 24
-
-[查看此页原图](chapter-10-p021-024.jpg)
 
 设计的基本单元。莫里斯对于文本和插图在跨页
 
@@ -2730,7 +2730,7 @@ Geofrey Chaucer)的出版。因为该字体长度的原
 
 刻去奋斗的。"重要的是要注意到，尽管他有着
 
-251 强烈的政治观点，莫里斯并没有用凯尔姆斯哥特
+强烈的政治观点，莫里斯并没有用凯尔姆斯哥特 251
 
 印刷厂去印刷宣传性言论。他对政治的兴趣被他
 
@@ -2810,22 +2810,19 @@ Press)和丹弗印刷厂(Doves Press)。艾什德
 
 非出版新文学作品。霍恩斯倾向于古典--修
 
-第10章 手工艺理想与艺术运动：英国及其他地区(1861-1915) 272
+第10章 手工艺理想与艺术运动：英国及其他地区(1861-1915)
 
-### 页图 25–28
-
-<details>
-<summary>展开原书页图（PDF p. 25–28）</summary>
-
-[![原书扫描页 25–28](chapter-10-p025-028.jpg)](chapter-10-p025-028.jpg)
-
-</details>
+272
 
 ## PDF p. 25
 
-[查看此页原图](chapter-10-p025-028.jpg)
+THE STORY OF THE GLITTER* ING PLAIN OR THE LAND OF
 
-THE STORY OF THE GLITTER* ING PLAIN OR THE LAND OF LIVING MEN CHAPTER I. OF THOSE THREE WHO CAME TO THE HOUSE OFTHERAVEN
+LIVING MEN
+
+CHAPTER I. OF THOSE THREE WHO CAME TO THE HOUSE
+
+OFTHERAVEN
 
 IT HAS BBBN
 
@@ -2841,33 +2838,43 @@ Hal1b!ithe:hewas
 
 j fAir, strong, &amp; not 'untried in battle;
 
-hewas of&amp;House of the Raven of old time. &lt;L This man loved an exceeding Lur damsel called the Hostage? who was of the
+hewas of&amp;House of the Raven of old
+
+time. &lt;L This man loved an exceeding Lur damsel called the Hostage? who was of the
 
 House of the Rose, wherein it was right &amp; due 由at the men of the Raven should we&lt;L &lt;&#91;She loved him no less, &amp; no man of the kindred gainsaid their love, and they were to be wedded on Midsummer Night. C But one day of early spring, when the days were yet short and &amp; nights long,
 
 Hallblidic sat before the porch oi die house smoodung an ash stave sor his spear, and he heard me sound ofhorse^hoofs drawing nigh, and he foofced up and saw fblk riding
 
-图10.13:凯尔姆斯哥特印刷厂，《闪亮平原的故事》中的金色字体，1894年。
+![图 10.13](chapter-10-p025-f10-13-01.jpg)
+
+**图 10.13** · 原 PDF 第 25 页 · 跨栏
+
+*原书图注首行（文字层转写）：凯尔姆斯哥特印刷厂，《闪亮平原的故事》中的金色字体，1894年。*
 
 版权信息：The Art Archive/Alamy
 
-273 世界设计史1
+273
+
+世界设计史1
 
 ## PDF p. 26
 
-[查看此页原图](chapter-10-p025-028.jpg)
-
 --.............
 
-图10.14:凯尔姆斯哥特印刷厂，《杰弗雷•乔叟作品集》，封底标题页，1896年。
+![图 10.14](chapter-10-p026-f10-14-01.jpg)
+
+**图 10.14** · 原 PDF 第 26 页 · 跨栏
+
+*原书图注首行（文字层转写）：凯尔姆斯哥特印刷厂，《杰弗雷•乔叟作品集》，封底标题页，1896年。*
 
 版权信息：Beinecke Rare Book and Manuscript Library, Yale University
 
-第10章 手工艺理想与艺术运动：英国及其他地区(1861-1915) 274
+第10章 手工艺理想与艺术运动：英国及其他地区(1861-1915)
+
+274
 
 ## PDF p. 27
-
-[查看此页原图](chapter-10-p025-028.jpg)
 
 昔底德(Tucydides )、贺拉斯(Horace ),维
 
@@ -2933,6 +2940,8 @@ Pannartz )所设计字体的最初字样。
 
 书。其最大成果是五卷本《丹弗圣经》(Doves
 
+275
+
 Bible),发行于1903至1905年。因为其严格
 
 的布局和对字体的依赖而不是传达文本观念的装
@@ -2997,11 +3006,9 @@ Competitive Industry) c艾塞克斯大厦印刷厂所
 
 首赞美诗都设计了一种板面格式，它包括罗马数
 
-275 世界设计史1
+世界设计史1
 
 ## PDF p. 28
-
-[查看此页原图](chapter-10-p025-028.jpg)
 
 TN THE BEGINNING
 
@@ -3011,30 +3018,31 @@ DARKNESS WAS UPON THE FACE OF THE DEEP, &amp; THE SPIRIT OF GOD MOVED UPON THE F
 
 the light Day, and the darkness he called Night. And the caning and the morning were the first day. Q And God said, Lee there be a sirmament in the midst ot the waters. &amp; let it divide the waters from the waters. And God made the sirmamcnr, and divided the waters which were under die firmament from rhe waters which were above the firmament :&amp; it was so. And God Gilled the firmament Heaven. And the evening &amp; the morning were the second day. 虹 And God aid, Let the waters under the heaven be gathered together unto
 
-called the dry waters called he Seas: and God
+called the dry
 
-id God one place, and lee die dryland appear: and it was so. hna Earth: and the garnering t%«her of the saw that it was goocL And God said. Let rhe earth bring forth grass, the herb yielding seed, and the fruit tree yielding fruit after his kind, whose seed is in itsd£ upon the earth: &amp; ir was so. And the earth brought forth grass. &amp; herb yielding seed after hts kind. &amp; rhe me yielding fruit, whose seed was in itself, after his kind: and God S4\v that k was good. And the evening &amp; the morning were the third chy, (&#91;And God saiJ. Ixt there be h妙its in the fimumenc of the hoven to divide the day from the night: and let them be tor signs* and for seasons, and for days. &amp; years: and let them be for lights in the firnumenc of the heaven to give light upon the earth: &amp; it was so. And God made two great lights; the greater light co rule the day. and the ksser light to rule the night: he nude rhe stars also. And God sec them in the firmament of the heaven to give light upon the earth, and co rule over the day And over the nighr. &amp; to divide the light from the dnrkness: and God saw that it was good. And the evening aid 蟲 moving weft th ksurck day. (&#91; And Gdd 0託 Let die waters bnhg forth abundantly the moving creature chat hath life, and fowl that mayfly above the earth in the open firmament of heaven. And God created great whales, &amp; evety living creature that moveth. which rhe waters brought forth abundantly. After their kind, &amp; every winged fowl after his kind: &amp; God saw that it was good. And God blessed them, SAying, Be fhiirsoL &amp; multiply, and sill the waters in the seas, and kt fowl multiply in the earth. And rhe evening &amp; the morning were rhe fifth day.虹 And Gtxl aid, Let the earth bnng forth the living ercature after his land, oak, and creeping thing, and beast of the eurh after his kind: and it was so. And God made the beast of the earth after his kind, and cattle after their kind. And every thing that cretpcth upon the J 27
+id God
 
-图10.15:库伯登-桑健森和艾莫瑞•沃克（设计师），爱德华•约翰斯顿（美术字），英文版《圣经》，丹弗印刷厂，
+one place, and lee die dryland appear: and it was so.
+
+waters called he Seas: and God
+
+hna Earth: and the garnering t%«her of the saw that it was goocL And God said. Let rhe earth bring forth grass, the herb yielding seed, and the fruit tree yielding fruit after his kind, whose seed is in itsd£ upon the earth: &amp; ir was so. And the earth brought forth grass. &amp; herb yielding seed after hts kind. &amp; rhe me yielding fruit, whose seed was in itself, after his kind: and God S4\v that k was good. And the evening &amp; the morning were the third chy, (&#91;And God saiJ. Ixt there be h妙its in the fimumenc of the hoven to divide the day from the night: and let them be tor signs* and for seasons, and for days. &amp; years: and let them be for lights in the firnumenc of the heaven to give light upon the earth: &amp; it was so. And God made two great lights; the greater light co rule the day. and the ksser light to rule the night: he nude rhe stars also. And God sec them in the firmament of the heaven to give light upon the earth, and co rule over the day And over the nighr. &amp; to divide the light from the dnrkness: and God saw that it was good. And the evening aid 蟲 moving weft th ksurck day. (&#91; And Gdd 0託 Let die waters bnhg forth abundantly the moving creature chat hath life, and fowl that mayfly above the earth in the open firmament of heaven. And God created great whales, &amp; evety living creature that moveth. which rhe waters brought forth abundantly. After their kind, &amp; every winged fowl after his kind: &amp; God saw that it was good. And God blessed them, SAying, Be fhiirsoL &amp; multiply, and J 27 sill the waters in the seas, and kt fowl multiply in the earth. And rhe evening &amp; the morning were rhe fifth day.虹 And Gtxl aid, Let the earth bnng forth the living ercature after his land, oak, and creeping thing, and beast of the eurh after his kind: and it was so. And God made the beast of the earth after his kind, and cattle after their kind. And every thing that cretpcth upon the
+
+![图 10.15](chapter-10-p028-f10-15-01.jpg)
+
+**图 10.15** · 原 PDF 第 28 页 · 跨栏
+
+*原书图注首行（文字层转写）：库伯登-桑健森和艾莫瑞•沃克（设计师），爱德华•约翰斯顿（美术字），英文版《圣经》，丹弗印刷厂，*
 
 1903—1905 年。
 
 版权信息：Library of Congress
 
-第10章 手工艺理想与艺术运动：英国及其他地区（1861-1915） 276
+第10章 手工艺理想与艺术运动：英国及其他地区（1861-1915）
 
-### 页图 29–32
-
-<details>
-<summary>展开原书页图（PDF p. 29–32）</summary>
-
-[![原书扫描页 29–32](chapter-10-p029-032.jpg)](chapter-10-p029-032.jpg)
-
-</details>
+276
 
 ## PDF p. 29
-
-[查看此页原图](chapter-10-p029-032.jpg)
 
 字、独创的木刻首字母、以红黑颜色印刷的描述
 
@@ -3095,6 +3103,8 @@ id God one place, and lee die dryland appear: and it was so. hna Earth: and the 
 的方式是英国设计教育的重大改变，为欧洲大陆
 
 上艺术学校改革中类似的强调工艺技术的做法指
+
+277
 
 出了道路。莱斯比的明星学生有书法家爱德华■
 
@@ -3160,11 +3170,9 @@ of Design )面世。他在皇家艺术学院所引入课程
 
 木刻和书法方面的课程。
 
-277 世界设计史1
+世界设计史1
 
 ## PDF p. 30
-
-[查看此页原图](chapter-10-p029-032.jpg)
 
 莱斯比对于中央学校和皇家艺术学院的影响
 
@@ -3256,19 +3264,21 @@ Prussian Board of Trade)送穆特修斯到英国学习。
 
 254
 
-图10.16:奥博利•比亚兹莱，《工作室》封面，1895年。
+![图 10.16](chapter-10-p030-f10-16-01.jpg)
+
+**图 10.16** · 原 PDF 第 30 页 · 右栏
+
+*原书图注首行（文字层转写）：奥博利•比亚兹莱，《工作室》封面，1895年。*
 
 版权信息：V&amp;A Images/Alamy
 
-第10章 手工艺理想与艺术运动：英国及其他地区(1861-1915) 278
+第10章 手工艺理想与艺术运动：英国及其他地区(1861-1915)
+
+278
 
 ## PDF p. 31
 
-[查看此页原图](chapter-10-p029-032.jpg)
-
-他发挥了主要作用，这无疑是因为他在英国学习期间所受到的强烈影响。
-
-256
+他发挥了主要作用，这无疑是因为他在英国学习
 
 ■参考文献
 
@@ -3295,6 +3305,8 @@ Walter Gropius )一书中，呼吁关注作为现代欧洲
 的《艺术与手工艺运动：关于它的起源、理想
 
 和对于设计理论的影响的研究》(The Arts and
+
+256
 
 Crafts Movement: A Study of Its Sources, Ideals,
 
@@ -3323,6 +3335,10 @@ of the Arts &amp; Crafts Movement: 1870—1914 )。彼
 得■斯坦斯基(Peter Stansky)的《世界再设计：
 
 威廉•莫里斯，19世纪80年代，以及艺术与手
+
+279
+
+期间所受到的强烈影响。
 
 工艺》(Redesigning the World: William Morris,
 
@@ -3380,11 +3396,9 @@ The Life and Work of John Ruskin )、杰克•林
 
 里斯》(William Morris as Designer )、伊莎贝
 
-279 世界设计史1
+世界设计史1
 
 ## PDF p. 32
-
-[查看此页原图](chapter-10-p029-032.jpg)
 
 尔♦斯宾塞(Isabel Spencer)的《瓦尔特•克
 
@@ -3512,20 +3526,11 @@ Straus, and Giroux, 1990.
 
 Lambourne, Lionel. Utopian Craftsmen: The
 
-第10章 手工艺理想与艺.术运动：美国及其他地区(1861-1S15 ) 280
+第10章 手工艺理想与艺.术运动：美国及其他地区(1861-1S15 )
 
-### 页图 33–34
-
-<details>
-<summary>展开原书页图（PDF p. 33–34）</summary>
-
-[![原书扫描页 33–34](chapter-10-p033-034.jpg)](chapter-10-p033-034.jpg)
-
-</details>
+280
 
 ## PDF p. 33
-
-[查看此页原图](chapter-10-p033-034.jpg)
 
 257 Arts and Crafts Movement from the Cotswolds to
 
@@ -3591,6 +3596,8 @@ Ruskin: Selections from His Writings. Boston:
 
 Houghton Miffin, 1963.
 
+281
+
 Ruskin, John. Unto is Last and Other Writings.
 
 Edited with an introduction, commentary, and notes
@@ -3651,11 +3658,9 @@ in Arts and Crafts Essays. New York: Charles
 
 Scribner's Sons, 1893.
 
-281 世界设计史1
+世界设计史1
 
 ## PDF p. 34
-
-[查看此页原图](chapter-10-p033-034.jpg)
 
 论文
 
@@ -3683,4 +3688,6 @@ Artist, and Teacher. MA thesis, University of
 
 Reading, 2006.
 
-第10章 手工艺理想与艺术运动：英国及其他地区(1861-1915 ) 282
+第10章 手工艺理想与艺术运动：英国及其他地区(1861-1915 )
+
+282

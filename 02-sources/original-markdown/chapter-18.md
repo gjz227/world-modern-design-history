@@ -1,21 +1,10 @@
 # 第18章 先锋派的艺术与文学
 
-原书文件：`第18章 先锋派的艺术与文学.pdf` · 30 个原 PDF 物理页 · [图文来源总目录](README.md)
+原书文件：`第18章 先锋派的艺术与文学.pdf` · 30 个原 PDF 物理页 · [原书图文总目录](README.md)
 
-这是原书的可搜索文字层和压缩页图，不是重新排版的校勘稿。每 4 页共用一张页图，点击可放大；页图保留原版插图和原始页序。原 PDF 页码从 1 起算，与书上印刷页码不同。OCR、分栏、特殊字符和断行都可能误识，引用请以扫描图或备份原件为准。
-
-### 页图 1–4
-
-<details>
-<summary>展开原书页图（PDF p. 1–4）</summary>
-
-[![原书扫描页 1–4](chapter-18-p001-004.jpg)](chapter-18-p001-004.jpg)
-
-</details>
+按原 PDF 物理页分节。同页以原书栏序组织，图版只截取插图、封面或图表本身，放回对应图注前；图下注明原图号、原页与栏位。Markdown 的单栏流不复刻扫描页的像素坐标。文字为底本的可搜索文字层，图注转写未逐条校勘，请勿当作核准引文。
 
 ## PDF p. 1
-
-[查看此页原图](chapter-18-p001-004.jpg)
 
 第18章 先锋派的艺术与文学
 
@@ -23,9 +12,7 @@
 
 ## PDF p. 2
 
-[查看此页原图](chapter-18-p001-004.jpg)
-
-535 •简介
+•简介 535
 
 19世纪初，"先锋"(avant-garde )这一术
 
@@ -74,6 +61,8 @@ Renoir, 1841—1919年)用手势笔触描绘了法
 方式非常注意。克劳德•莫奈(Claude Monet,
 
 1840-1926年)探索了光线变化的特质，因为
+
+第18章 先锋派的艺术与文学(1897-1918 )
 
 白天和黑夜不同的时间段，照射在普通的干草堆
 
@@ -139,11 +128,9 @@ Verlaine, 1844—1896^ )的自由诗体挑战了传
 
 的感觉而不是平常的体验。在他于1897年首次
 
-第18章 先锋派的艺术与文学(1897-1918 ) 586
+586
 
 ## PDF p. 3
-
-[查看此页原图](chapter-18-p001-004.jpg)
 
 发表在英国杂志《国际都市》（Cosmop0加）的
 
@@ -161,13 +148,45 @@ never abolish chance ）中，马拉美拒绝像传统的
 
 不止背景这么简单，它传递了一种静谧感，页面
 
-536 上的文字就像其中的声音。因此，他设定了词与
+上的文字就像其中的声音。因此，他设定了词与 536
 
 空格（声音与视觉）间中等的空间大小，用直观
 
 感觉改变了文本的排版（图18.01 ）。马拉美信
 
 仰文本视觉的呈现改变了诗本身的内涵，这使他
+
+Z«zc 4H&lt;，r &amp;•『&lt;« urn
+
+^cn ,^^ tontine &lt;le fht'ro'iqUi
+
+trrfmMlf »*m» ♦”""" 阿r a MM ""W" r&lt;ril&lt;
+
+rn Ar«Jrr
+
+S3“r〃" cxpivlitlrt d /•»/» 修
+
+(I.a lucidt migiuitriale 4@»r"c rfr viriige
+
+nu 〃&lt;»“ tnvutbii a &lt;»tiU(
+
+M“0"痴"察
+
+unt stafHtt，“癖“on，" 〃”•，&lt;：" a d，60Mt
+
+tn “I IfiWH &lt;lf &gt;irinc
+
+距，•!"；£'
+
+d，7ift&amp;" 川,J，EM，ie/c ”m«&lt;mk, mIHm^ Hfunpu I-
+
+H“ myytt.iT
+
+faxx w &amp;“皿 en brume
+
+qui mm/&gt;«w
+
+“，，£ bt»Tie &amp; /',»/&gt;»«)
 
 在他的诗《骰子一掷，不会改变偶然》中采用了
 
@@ -193,14 +212,6 @@ never abolish chance ）中，马拉美拒绝像传统的
 
 锋派也产生重要的影响。跟马拉美对待文本的方
 
-Z«zc 4H&lt;，r &amp;•『&lt;« urn
-
-^cn ,^^ tontine &lt;le fht'ro'iqUi
-
-trrfmMlf »*m» ♦”""" 阿r a MM ""W" r&lt;ril&lt;
-
-rn Ar«Jrr
-
 e'etait
 
 ,g urlbrf-v
@@ -209,35 +220,13 @@ fe nombre
 
 EX1STAT-JL
 
-.uiircsSent q&gt;i i&gt;«liu^n-t!i»i- c|»Ww! d'嗑令“k： cxpivlitlrt d /•»/» 修 S3“r〃"
-
-(I.a lucidt migiuitriale 4@»r"c rfr viriige
-
-nu 〃&lt;»“ tnvutbii a &lt;»tiU(
-
-M“0"痴"察
-
-unt stafHtt，“癖“on，" 〃”•，&lt;：" a d，60Mt
-
-tn “I IfiWH &lt;lf &gt;irinc
-
-距，•!"；£'
-
-d，7ift&amp;" 川,J，EM，ie/c ”m«&lt;mk, mIHm^ Hfunpu I-
-
-H“ myytt.iT
-
-faxx w &amp;“皿 en brume
-
-qui mm/&gt;«w
-
-“，，£ bt»Tie &amp; /',»/&gt;»«)
+.uiircsSent q&gt;i i&gt;«liu^n-t!i»i- c|»Ww! d'嗑令“k：
 
 COMMEX^AT-il, ET CESsAT-IL
 
 Miunlam &lt;{uv »込《1〈 kw 屮i“"d appafh
 
-m( B，««&lt;u&gt;U 喻mMw・ e «*««** ,
+B，««&lt;u&gt;U 喻mMw・ e «*««** , m(
 
 SE CHIFFRAFlb
 
@@ -253,15 +242,19 @@ damnLigt IU HK&gt;"
 
 LE HASARD
 
+![原书图版（图号待核）](chapter-18-p003-funk-01.jpg)
+
+**原书图版（图号待核）** · 原 PDF 第 3 页 · 右栏
+
 图18Q1：史蒂芬•马拉美，"骰子一掷，不会改变偶然",《大都市》，1897年5月。
 
 版权信息：Beinecke Rare Book and Manuscript Library, Yale University
 
-587 世界设计史1
+587
+
+世界设计史1
 
 ## PDF p. 4
-
-[查看此页原图](chapter-18-p001-004.jpg)
 
 式相似，他们把文本当成是具有视觉体验和听觉
 
@@ -285,29 +278,7 @@ LE HASARD
 
 保罗•高更被这些文化深深吸引，尤其是与工业
 
-537 社会截然不同的早期文化。他离开法国前往塔希
-
-•表现主义
-
-在塔希提岛的时候，高更对木版画有了新的
-
-认识，在几个世纪以前大规模生产图像的重要方
-
-式就是采用木版画。托马斯•比维克(Thomas
-
-Bewick)发明的木版雕刻艺术，因为不能画出优
-
-美的线条而被弃用，后来又因为平版印刷术的出
-
-现.旧式木版画遭受进一步遗弃c但是对高更而
-
-言，版画正是表达强烈情感的最佳载体，他以这
-
-种方式粗略地刻了他的插画《香味》(NoaNoa)
-
-(Fragrant Scent),作品诠释了他在塔希提岛的
-
-生活，该作品于1896年首次出版(图18.02 )。
+社会截然不同的早期文化。他离开法国前往塔希 537
 
 提岛(Tahiti),在那里他创作了很多绘画和雕
 
@@ -345,24 +316,43 @@ Bewick)发明的木版雕刻艺术，因为不能画出优
 
 现而发生了改变。
 
-图18.02:保罗•高更，"令人愉悦的地方” (Nave Nave Fenua),香味，1893—1894 年。
+第18章 先锋派的艺术与文学( 1897-1918)
+
+•表现主义
+
+在塔希提岛的时候，高更对木版画有了新的
+
+认识，在几个世纪以前大规模生产图像的重要方
+
+式就是采用木版画。托马斯•比维克(Thomas
+
+Bewick)发明的木版雕刻艺术，因为不能画出优
+
+美的线条而被弃用，后来又因为平版印刷术的出
+
+现.旧式木版画遭受进一步遗弃c但是对高更而
+
+言，版画正是表达强烈情感的最佳载体，他以这
+
+种方式粗略地刻了他的插画《香味》(NoaNoa)
+
+(Fragrant Scent),作品诠释了他在塔希提岛的
+
+生活，该作品于1896年首次出版(图18.02 )。
+
+![图 18.02](chapter-18-p004-f18-02-01.jpg)
+
+**图 18.02** · 原 PDF 第 4 页 · 右栏
+
+*原书图注首行（文字层转写）：保罗•高更，"令人愉悦的地方” (Nave Nave*
+
+Fenua),香味，1893—1894 年。
 
 版权信息：© Fine Art Images/SuperStock
 
-第18章 先锋派的艺术与文学( 1897-1918) 588
-
-### 页图 5–8
-
-<details>
-<summary>展开原书页图（PDF p. 5–8）</summary>
-
-[![原书扫描页 5–8](chapter-18-p005-008.jpg)](chapter-18-p005-008.jpg)
-
-</details>
+588
 
 ## PDF p. 5
-
-[查看此页原图](chapter-18-p005-008.jpg)
 
 学者通常并不认为高更是德国表现派画家
 
@@ -382,6 +372,22 @@ Kirchner, 1880—1938年)、埃里希•黑克尔
 
 年)。1995年，他们组成了一个叫"桥" (Die
 
+Briicke ) ( The Bridge )的小组。这些艺术家以
+
+HnRUFEnWIKRLL€ll Kn&gt;2USRiniraiuni ms I%码* KW^ NMMI^IIVME Kn《出瀬〃 xn WGHIRIKiKfKlKnHU 闕献■ 織^耀 milKLKRR MWFFei MUKirar
+
+![图 18.03](chapter-18-p005-f18-03-01.jpg)
+
+**图 18.03** · 原 PDF 第 5 页 · 左栏
+
+*原书图注首行（文字层转写）：恩斯特•路德维希•基尔希纳，"'桥'派宣言"，*
+
+木版画，1906年。
+
+版权信息：INTERFOTO/AJamy
+
+589
+
 他们的绘画作品闻名，包括角线和强烈的表现色
 
 彩及印制品，主要是木版画。
@@ -399,16 +405,6 @@ Kirchner, 1880—1938年)、埃里希•黑克尔
 发，他们的非洲和海洋雕刻品依赖于又粗又直的
 
 线条。在展览中这些艺术家创作的木版画作品都 338
-
-Briicke ) ( The Bridge )的小组。这些艺术家以
-
-HnRUFEnWIKRLL€ll Kn&gt;2USRiniraiuni ms I%码* KW^ NMMI^IIVME Kn《出瀬〃 xn WGHIRIKiKfKlKnHU 闕献■ milKLKRR 織^耀 MWFFei MUKirar
-
-图18.03:恩斯特•路德维希•基尔希纳，"'桥'派宣言"，
-
-木版画，1906年。
-
-版权信息：INTERFOTO/AJamy
 
 成为了书本的插图、广告画和目录封面。柯克纳
 
@@ -456,11 +452,9 @@ Walden )编辑。
 
 Kokoshka, 1886—1980年)、马克斯•奥本海姆
 
-589 世界设计史1
+世界设计史1
 
 ## PDF p. 6
-
-[查看此页原图](chapter-18-p005-008.jpg)
 
 (Max Oppenheim, 1885—1954 年)和埃贡•席
 
@@ -526,6 +520,8 @@ Knaben ) ( Dreaming Boys ),并运用了 弗洛伊
 
 539 派”(Sachplakat)艺术家的图形。即使表现主
 
+第18章 先锋派的艺术与文学(1897—1918)
+
 义艺术家对商业艺术几乎没什么影响，但是他们
 
 的设计回归到了德国传统的书本插图和类似鲁道
@@ -586,11 +582,9 @@ Knaben ) ( Dreaming Boys ),并运用了 弗洛伊
 
 依赖线索提示或者物体的部分片段去代表一整个
 
-第18章 先锋派的艺术与文学(1897—1918) 590
+590
 
 ## PDF p. 7
-
-[查看此页原图](chapter-18-p005-008.jpg)
 
 物体，他们不需要遵从现实世界中所观察到的事
 
@@ -656,6 +650,8 @@ Portugaise )描绘的应该是一位音乐家的肖像，
 
 间错觉，并且时刻提醒着看画者这幅画是一个实
 
+591
+
 在的物体。通过强调画的物质性，粉碎了图片给
 
 人的错觉，把一个完整物体的一些部分用别的东
@@ -720,11 +716,9 @@ Tenora )(图18.04),这幅画中他结合了报纸
 
 子或是报纸的局部。这种新的描绘手法，突破了
 
-591 世界设计史1
+世界设计史1
 
 ## PDF p. 8
-
-[查看此页原图](chapter-18-p005-008.jpg)
 
 以往只依靠直观视觉描述物体或景色的局限，解
 
@@ -732,7 +726,7 @@ Tenora )(图18.04),这幅画中他结合了报纸
 
 采用图像片段作为现实物体的暗示和线索，创作
 
-541 新的描绘方式。
+新的描绘方式。 541
 
 立体主义画派的下一个阶段是综合立体画
 
@@ -763,6 +757,18 @@ Metzinger, 1883-1956 年)、费尔南德，莱热
 当代生活，所以他融合了现实主义的技艺，朝着
 
 更具解释性和装饰性的风格发展，这很快成为向
+
+![图 18.04](chapter-18-p008-f18-04-01.jpg)
+
+**图 18.04** · 原 PDF 第 8 页 · 左栏
+
+*原书图注首行（文字层转写）：乔治•布拉克，《单黄管》，1913年。*
+
+版 权 信 息：© Fine Art Images/SuperStock. © ADAGP, Paris and DACS,
+
+London 2014
+
+第18章 先锋派的艺术与文学(1897-1918)
 
 杂志插图和海报设计的过渡。莱热1919年的画
 
@@ -802,12 +808,6 @@ No"e Oame )作了插图。在这两本书中，费尔南
 
 德拉斯的用语融合进他自己的视觉构图中，像
 
-图18.04:乔治•布拉克，《单黄管》，1913年。
-
-版 权 信 息：© Fine Art Images/SuperStock. © ADAGP, Paris and DACS,
-
-London 2014
-
 “十二月三十一日”这样的词，在他立体主义派
 
 的插图中是一个正规的元素。同时，视觉上也强
@@ -834,22 +834,17 @@ London 2014
 
 斯芭蕾舞团的芭蕾舞《游行》(尸"。")设计的
 
-第18章 先锋派的艺术与文学(1897-1918) 592
-
-### 页图 9–12
-
-<details>
-<summary>展开原书页图（PDF p. 9–12）</summary>
-
-[![原书扫描页 9–12](chapter-18-p009-012.jpg)](chapter-18-p009-012.jpg)
-
-</details>
+592
 
 ## PDF p. 9
 
-[查看此页原图](chapter-18-p009-012.jpg)
+![图 18.05](chapter-18-p009-f18-05-01.jpg)
 
-图18.05:巴布罗•毕加索，《苏士酒的酒瓶》，1912年。 版权信息：© SuperStock/SuperStock.© Succession Picasso/
+**图 18.05** · 原 PDF 第 9 页 · 左栏
+
+*原书图注首行（文字层转写）：巴布罗•毕加索，《苏士酒的酒瓶》，1912年。*
+
+版权信息：© SuperStock/SuperStock.© Succession Picasso/
 
 DACS, London 2014
 
@@ -883,6 +878,8 @@ DACS, London 2014
 
 它们可以表达和谐的用色，而且它们大大地影响
 
+593
+
 了更具装饰性意义的用色技巧，这个实用意义的
 
 颜色是德劳内的妻子索尼娅•德拉奈-特克(Sonia
@@ -903,6 +900,10 @@ Delaunay-Terk, 1885—1979年)带到装饰艺术和
 
 petite Jehanne de France)(图 18.06 ),诗集于
 
+![原书图版（图号待核）](chapter-18-p009-funk-02.jpg)
+
+**原书图版（图号待核）** · 原 PDF 第 9 页 · 右栏
+
 图1806:索尼娅•德拉奈-特克和布莱斯•桑德粒尔，《跨
 
 西伯利亚和法国小珍妮的散文》，书内页，1913年。 版杈信 息：The Wolfsonian - Florida International University,
@@ -911,11 +912,9 @@ Miami Beach, Florida, The Mitchell Wolfson, Jr. Collection,
 
 87.799.2.1, Photo: David Almeida
 
-593 世界设计史1
+世界设计史1
 
 ## PDF p. 10
-
-[查看此页原图](chapter-18-p009-012.jpg)
 
 1913年出版。这首诗讲述了火车之旅的故事，
 
@@ -981,6 +980,8 @@ Drucker)所说，这首诗是一种拼贴画，语言的
 
 定好的顺序出现c而阿波利奈尔意欲让读者或多
 
+第18章 先锋派的艺术与文学(1897—1918)
+
 或少感觉到诗文的顺序性，他对文本有多重考虑,
 
 就像布拉克和毕加索的立体主义绘画那样，包含
@@ -1007,17 +1008,19 @@ Drucker)所说，这首诗是一种拼贴画，语言的
 
 路行驶的汽车；而在《心在淌血的鸽子与喷泉》
 
-图18.07:纪尧姆•阿波利奈尔，"雨"，《视觉诗》，1916年。
+![图 18.07](chapter-18-p010-f18-07-01.jpg)
+
+**图 18.07** · 原 PDF 第 10 页 · 右栏
+
+*原书图注首行（文字层转写）：纪尧姆•阿波利奈尔，"雨"，《视觉诗》，1916年。*
 
 版 权 信 息：Beinecke Rare Book and Manuscript Library, Yale
 
 University
 
-第18章 先锋派的艺术与文学(1897—1918) 594
+594
 
 ## PDF p. 11
-
-[查看此页原图](chapter-18-p009-012.jpg)
 
 (La Colombe Poignarde et le Jet d )中，诗人谴
 
@@ -1031,7 +1034,7 @@ University
 
 一种现代诗的形式，这种诗的形式与其他作品中
 
-544 的同步性体验一致。这种同步性体验在罗伯特•德
+的同步性体验一致。这种同步性体验在罗伯特•德 544
 
 劳内的绘画及"西伯利亚的散文" (La prose du
 
@@ -1083,21 +1086,27 @@ Villon )的梅森立体主义(Maison Cubiste )(见
 
 毕加索用木块或金属块创造了立体派的雕塑，
 
+595
+
 P O £ M E promEthEe
 
 LES MOTS QUI COURENT OU VONT-ILS
 
-Je vois Le POLe Sonori G e n l m passer au n&amp;L t e des a is &#93;'o u ri Fes et pas tres c 1（）c h r 8 g r 18 pleu rs dro it es d ar- es t J us
+Je vois G e n l m Le POLe Sonori t e des au n&amp;L passer a is &#93;'o u r 8 g r 18 c 1（）c h pas tres ri Fes et dro it es t J us pleu rs es d ar-
 
-Tac tac Reviens z sz s zs Verts c u tactaciac ne peux ZS Z S NS Is de bou tactactac me pas zsz sz &amp; teilles L tacUctac ser de z s z szs Fenvers
+Tac tac Verts c u z sz s zs Reviens ne peux Is de bou tactaciac ZS Z S NS teilles L zsz sz &amp; me pas tactactac ser de z s z szs Fenvers tacUctac
 
-Fil d a・ T u n'as Le globe De mots m o u r pas 1 6 est u st et moi his d'ar- p a s s o gros pe- ,j e s u i s g e n t u r a ou 】o t o n 】e c h a l
+Fil d a・ T u n'as De mots Le globe et moi m o u r pas 1 6 est u st his d'ar- ,j e s u i s p a s s o gros pe- g e n t 】e c h a l 】o t o n u r a ou
 
-S pa ti a Taciactac Tac tac Est mor lit® san tac tac ou est le te je sui s i n c o tac tac tac chatnotr s pris da n n u e 3 mademoi eJeanne nsieskls
+Tac tac S pa ti a Est mor Taciactac tac tac te je sui lit® san ou est le s i n c o s pris da tac tac tac chatnotr n n u e 3 nsieskls eJeanne mademoi
 
 PIERRE AL BERT-BIROT
 
-图18.08:皮埃尔•阿尔伯特•比罗特，海报诗，《月亮诗
+![图 18.08](chapter-18-p011-f18-08-01.jpg)
+
+**图 18.08** · 原 PDF 第 11 页 · 右栏
+
+*原书图注首行（文字层转写）：皮埃尔•阿尔伯特•比罗特，海报诗，《月亮诗*
 
 集》,1924年。 版权信 息：Charles Deering McCormick IJbrary of Special
 
@@ -1127,11 +1136,9 @@ Chochol, 1880—1956年)、瓦拉是提拉夫•霍
 
 建筑和家具。
 
-595 世界设计史1
+世界设计史1
 
 ## PDF p. 12
-
-[查看此页原图](chapter-18-p009-012.jpg)
 
 在1911到1913年间，布拉格建筑师设计了
 
@@ -1145,7 +1152,7 @@ Chochol, 1880—1956年)、瓦拉是提拉夫•霍
 
 缔造了线条与平面的基调。
 
-"5 正如贾尼亚克反对建筑学中功能主义占主
+正如贾尼亚克反对建筑学中功能主义占主 "5
 
 导地位那样，布拉格的艺术家把这一论断引入
 
@@ -1196,6 +1203,8 @@ ArtisticWorkshops) (PUD )。像对待建筑一样，
 Artists)的会员，在几个平面项目，梅尼协会展
 
 览的目录页以及一家酒吧的海报中采用了切面。
+
+第18章 先锋派的艺术与文学(1897-1918)
 
 布鲁纳也创作了一种棱角分明的字母，同期的其
 
@@ -1257,44 +1266,43 @@ Artists)的会员，在几个平面项目，梅尼协会展
 
 言”一个在散弹上呼啸的汽车似乎比胜利女神更
 
-第18章 先锋派的艺术与文学(1897-1918) 596
-
-### 页图 13–16
-
-<details>
-<summary>展开原书页图（PDF p. 13–16）</summary>
-
-[![原书扫描页 13–16](chapter-18-p013-016.jpg)](chapter-18-p013-016.jpg)
-
-</details>
+596
 
 ## PDF p. 13
 
-[查看此页原图](chapter-18-p013-016.jpg)
+s vs 学严gsAWT
 
 LE FIGARO
 
-« Lovo tai E«d UAm4 ptf Ct «4. w 90. bwa»t.k&gt;，BMub.K mr tow &amp; Hz * IcX...加 j™ setre » SE«n&lt;M4kM.'l
-
-s vs 学严gsAWT
-
 &amp;*D*CT1E — ADMINISTRATION %&gt;&lt;&gt;«»»&gt;«.»*(•&gt;«„&lt;&gt; ItS—KfWtM-nU-EM
+
+« Lovo tai E«d UAm4 ptf Ct «4. w \90. bwa»t.k&gt;，BMub.K mr tow &amp; Hz * IcX...加 j™ setre » SE«n&lt;M4kM.'l
 
 •器：#：*""•* 姉 j
 
 Jlonv^a 4 la Maia 1厶 erMUs &amp; U 0H"，. — On ®®»re qy，M. Mllkux el
 
-图18.09:菲利波•托马索•马里内蒂，《费加罗报》上的"未来主义宣言"，1909年2月20日。
+![图 18.09](chapter-18-p013-f18-09-01.jpg)
+
+**图 18.09** · 原 PDF 第 13 页 · 跨栏
+
+*原书图注首行（文字层转写）：菲利波•托马索•马里内蒂，《费加罗报》上的"未来主义宣言"，1909年2月20日。*
 
 版权信息：Biblio±eque nationals de France
 
-图18.10:阿尔贝托•马提尼，诗歌号，第4期，封面，
+![图 18.10](chapter-18-p013-f18-10-02.jpg)
+
+**图 18.10** · 原 PDF 第 13 页 · 左栏
+
+*原书图注首行（文字层转写）：阿尔贝托•马提尼，诗歌号，第4期，封面，*
 
 1905 年。
 
 版权信 息：Beinecke Rare Bookand Manuscript Library, Yale
 
 University
+
+597
 
 美丽"，这个雕塑代表了审美理想的古典理想。
 
@@ -1326,11 +1334,9 @@ Severini, 1883-1966年)，并鼓励他们创作油
 
 1912创作的《运动的皮带》(Leash in Motion )
 
-597 世界设计史1
+世界设计史1
 
 ## PDF p. 14
-
-[查看此页原图](chapter-18-p013-016.jpg)
 
 表现了一个女人与一只狗一同走路.同时显示多
 
@@ -1350,7 +1356,7 @@ Severini, 1883-1966年)，并鼓励他们创作油
 
 出的声音进行分类，并创造出不同的噪音组合。
 
-347 巴拉随后专注于服装和装饰艺术。在几个关
+巴拉随后专注于服装和装饰艺术。在几个关 347
 
 于未来主义服装的宣言中，他敦促使用"有力的
 
@@ -1367,14 +1373,6 @@ Severini, 1883-1966年)，并鼓励他们创作油
 开了所有历史风格以及自由风格，这是意大利版
 
 的新艺术。
-
-图18,11:安东尼奥•圣埃利亚，飞机和带有电梯的火车站， 约1914年
-
-版权信 息：The Wolfsonian - Florida International University,
-
-Miami Beach, Florida, The Mitchell Wolfson, Jr. Collection,
-
-83.2.480, Phoro: David Almeida
 
 巴拉的一个关于时尚的信念是风格应该经常
 
@@ -1404,6 +1402,22 @@ Miami Beach, Florida, The Mitchell Wolfson, Jr. Collection,
 
 Chiattone, 1891—1957年)的图纸补充,同时也
 
+第18章 先锋派的艺术与文学(1897-1918)
+
+![图 18.11](chapter-18-p014-f18-11-01.jpg)
+
+**图 18.11** · 原 PDF 第 14 页 · 右栏
+
+*原书图注首行（文字层转写）：安东尼奥•圣埃利亚，飞机和带有电梯的火车站，*
+
+约1914年
+
+版权信 息：The Wolfsonian - Florida International University,
+
+Miami Beach, Florida, The Mitchell Wolfson, Jr. Collection,
+
+83.2.480, Phoro: David Almeida
+
 在他死后(死于一战期间)，被弗吉尔奥•马奇
 
 (Virgilio Marchi, 1895—1960 年)短暂地继续。
@@ -1432,11 +1446,9 @@ Futurist Literature )中，马里内蒂呼吁破坏语
 
 称之为"语言的重新排序" (radical reordering
 
-第18章 先锋派的艺术与文学(1897-1918) 598
+598
 
 ## PDF p. 15
-
-[查看此页原图](chapter-18-p013-016.jpg)
 
 of language ) o在1913年的宣言中，"语法的
 
@@ -1452,7 +1464,7 @@ Strings—Words-in-Freedom )中，马里内蒂宣
 
 艺术形式的体验描述在一起，马里内蒂利用它
 
-548 来指代当代体验多种感觉的状态，这是由于过
+来指代当代体验多种感觉的状态，这是由于过 548
 
 多的新技术出现，如电报、电话、汽车和飞机。
 
@@ -1464,13 +1476,21 @@ Strings—Words-in-Freedom )中，马里内蒂宣
 
 "三种或四种颜色的油墨，甚至如果必要的话
 
-图18.12:菲利波♦托马索•马里内蒂，Zang Tumb Tumb, 封面，1914年。
+![图 18.12](chapter-18-p015-f18-12-01.jpg)
+
+**图 18.12** · 原 PDF 第 15 页 · 左栏
+
+*原书图注首行（文字层转写）：菲利波♦托马索•马里内蒂，Zang Tumb Tumb,*
+
+封面，1914年。
 
 版权信 息：The Wolfsonian - Florida International University,
 
 Miami Beach, Florida, The Mitchell Wolfson, Jr. Collection,
 
 83.2.475, Photo: David Almeida. © DACS 2014
+
+599
 
 用二十种不同字体"，他认为这两个元素会增
 
@@ -1536,13 +1556,15 @@ Artilleryman at the Front)的诗歌中，他扩展了
 
 活，也强调了她身上的冲突。马里内蒂彻底打碎
 
-599 世界设计史1
+世界设计史1
 
 ## PDF p. 16
 
-[查看此页原图](chapter-18-p013-016.jpg)
+![图 18.13](chapter-18-p016-f18-13-01.jpg)
 
-图18.13:菲利波•托马索•马里内蒂，"在晚上，躺在床上，
+**图 18.13** · 原 PDF 第 16 页 · 左栏
+
+*原书图注首行（文字层转写）：菲利波•托马索•马里内蒂，"在晚上，躺在床上，*
 
 她阅读着来自前方的她的炮兵的信” 1919年。
 
@@ -1576,7 +1598,17 @@ futuristes ) ( Words in Futurist Liberty)视觉诗诗
 
 1881—1956年)和阿尔登格•索菲奇(Ardeng。
 
-图18.14:乔凡尼帕皮尼和索菲奇，《拉谢巴》，封面，1914年。
+第18章 先锋派的艺术与文学(1397-1918 )
+
+![原书图版（图号待核）](chapter-18-p016-funk-03.jpg)
+
+**原书图版（图号待核）** · 原 PDF 第 16 页 · 右栏
+
+![图 18.14](chapter-18-p016-f18-14-02.jpg)
+
+**图 18.14** · 原 PDF 第 16 页 · 右栏
+
+*原书图注首行（文字层转写）：乔凡尼帕皮尼和索菲奇，《拉谢巴》，封面，1914年。*
 
 版权信 息：Beinecke Rare Book and Manuscript Library, Yale
 
@@ -1612,22 +1644,15 @@ word pictures )远离自由话语的文本作为起源，
 
 年出版的书《咖啡协奏曲：惊喜字母表》(C叨3
 
-第18章 先锋派的艺术与文学(1397-1918 ) 600
-
-### 页图 17–20
-
-<details>
-<summary>展开原书页图（PDF p. 17–20）</summary>
-
-[![原书扫描页 17–20](chapter-18-p017-020.jpg)](chapter-18-p017-020.jpg)
-
-</details>
+600
 
 ## PDF p. 17
 
-[查看此页原图](chapter-18-p017-020.jpg)
+![图 18.15](chapter-18-p017-f18-15-01.jpg)
 
-图18.15:弗朗切斯科•坎吉洛，《咖啡协奏曲：惊喜字母表》,
+**图 18.15** · 原 PDF 第 17 页 · 左栏
+
+*原书图注首行（文字层转写）：弗朗切斯科•坎吉洛，《咖啡协奏曲：惊喜字母表》,*
 
 第1919页。
 
@@ -1637,19 +1662,11 @@ Miami Beach, Florida, The Mitchell Wolfson, Jr. Collection,
 
 83.2.457, Photo: David Almeida. © DACS 2014
 
-图18.16:阿尔登格•索菲奇，在车站的自助餐，拉谢巴，
-
-1914 年。
-
-版 权信 息：Beinecke Rare Book and Manus criptLibrary, Yale
-
-University
-
 Concert: Alfabeto 〃 Sorpresa ）中，他创作 了更多
 
 的动画的自由文字式的图片。（图18.15）
 
-550 索菲奇为《拉谢巴》页面创作的词语组合，
+索菲奇为《拉谢巴》页面创作的词语组合， 550
 
 有点类似于马里内蒂的,尽管他的创作更为克制。
 
@@ -1670,6 +1687,20 @@ Concert: Alfabeto 〃 Sorpresa ）中，他创作 了更多
 茶杯、茶托和报纸。索菲奇提供的无文字照片在
 
 形式上与立体派拼贴是最接近的。主要的区别在
+
+601
+
+![图 18.16](chapter-18-p017-f18-16-02.jpg)
+
+**图 18.16** · 原 PDF 第 17 页 · 右栏
+
+*原书图注首行（文字层转写）：阿尔登格•索菲奇，在车站的自助餐，拉谢巴，*
+
+1914 年。
+
+版 权信 息：Beinecke Rare Book and Manus criptLibrary, Yale
+
+University
 
 于，他由自己的排版文本组成而不是依靠粘贴报
 
@@ -1699,11 +1730,9 @@ Concert: Alfabeto 〃 Sorpresa ）中，他创作 了更多
 
 修改后的图形是一只正伸向前方的紧握的拳头。
 
-601 世界设计史1
+世界设计史1
 
 ## PDF p. 18
-
-[查看此页原图](chapter-18-p017-020.jpg)
 
 图片的一侧是马里内蒂撰写的冗长的文本，另
 
@@ -1711,7 +1740,7 @@ Concert: Alfabeto 〃 Sorpresa ）中，他创作 了更多
 
 Don't Rot) 0
 
-531 与文具相对应，未来主义最激进阶段的结论，
+与文具相对应，未来主义最激进阶段的结论， 531
 
 发生在1918年第一次世界大战结束后。在这一
 
@@ -1764,6 +1793,8 @@ Benois, 1870—1960年)和经理谢尔盖•列夫
 亨利•马蒂斯野兽派绘画作品及毕加索的早期立
 
 体派作品的艺术收藏家。参观这些收藏家的住
+
+第18章 先锋派的艺术与文学(1897-1918)
 
 宅，发现年轻的俄罗斯艺术家能够了解野兽派、
 
@@ -1829,11 +1860,9 @@ Mayakovsky, 1893—1930 年)、韦利米尔•赫
 
 Kruchenykh, 1886—1970年)。尽管诗人最终采
 
-第18章 先锋派的艺术与文学(1897-1918) 602
+602
 
 ## PDF p. 19
-
-[查看此页原图](chapter-18-p017-020.jpg)
 
 用了俄罗斯名字未来派或未来主义者(fiituristy
 
@@ -1899,6 +1928,8 @@ He〃)。贡查诺娃画了《老式的爱》的插图，带
 
 同样的能见度。在《老式的爱》中，绘画和文字
 
+603
+
 的粗糙外观，与本书的象征主义思想作为一个美
 
 丽的对象形成了鲜明的对比。文本还包含故意印
@@ -1963,17 +1994,15 @@ He〃)。贡查诺娃画了《老式的爱》的插图，带
 
 赫都是特别排版,而不是文字所表现出来的风格，
 
-603 世界设计史1
+世界设计史1
 
 ## PDF p. 20
-
-[查看此页原图](chapter-18-p017-020.jpg)
 
 这将他的设计策略从他更早些时候的粗略设计和
 
 展示书籍转向更加有序的格式。
 
-553 克鲁乔内赫与艺术家合作的项目大部分发生
+克鲁乔内赫与艺术家合作的项目大部分发生 553
 
 在1912年和1913年，但是之后好几年他继续
 
@@ -1999,13 +2028,19 @@ He〃)。贡查诺娃画了《老式的爱》的插图，带
 
 欧洲之后。相反，该书由十二篇跨国语言诗组成，
 
-图18.17:纳塔莉亚•贡查诺娃和阿列克谢•克鲁乔内赫，《世
+![图 18.17](chapter-18-p020-f18-17-01.jpg)
+
+**图 18.17** · 原 PDF 第 20 页 · 左栏
+
+*原书图注首行（文字层转写）：纳塔莉亚•贡查诺娃和阿列克谢•克鲁乔内赫，《世*
 
 界各地》，封面，1912。 版权信 息：© 2014. Digital image. The Museum of Modern
 
 Art, New York/Scala, Florence. © ADAGP, Paris and DACS,
 
 London 2014
+
+第18章 先锋派的艺术与文学(1897-1918)
 
 都配有神秘的拼贴插图，克鲁乔内赫称其为跨国
 
@@ -2071,20 +2106,9 @@ Shchukin)以希丘金艺术收藏品中的许多绘画作品
 
 同部分一健身房、更衣室、淋浴间和桑拿浴室。
 
-第18章 先锋派的艺术与文学(1897-1918) 604
-
-### 页图 21–24
-
-<details>
-<summary>展开原书页图（PDF p. 21–24）</summary>
-
-[![原书扫描页 21–24](chapter-18-p021-024.jpg)](chapter-18-p021-024.jpg)
-
-</details>
+604
 
 ## PDF p. 21
-
-[查看此页原图](chapter-18-p021-024.jpg)
 
 从左上角移动，需注明入场费20戈比(kopeks),
 
@@ -2145,6 +2169,8 @@ C.R.W.内文森(C R. W. Nevinson, 1889—1946
 554 年)转变为未来主义者，其他的艺术家特别是美
 
 国外籍诗人埃兹拉•庞德(Ezra Pound)也充分
+
+605
 
 地运用他的想法形成了与之类似的自己的运动。
 
@@ -2210,11 +2236,9 @@ C.R.W.内文森(C R. W. Nevinson, 1889—1946
 
 哲学C他也不喜欢罗杰•弗莱的欧米茄工坊，虽
 
-605 世界设计史1
+世界设计史1
 
 ## PDF p. 22
-
-[查看此页原图](chapter-18-p021-024.jpg)
 
 BLAST
 
@@ -2222,7 +2246,11 @@ years 1837 to 1900 Curse abysmcd Inexcusable mMdie-Di&amp;M (abi ArMavuf * PraMa
 
 BLAST „ … Ma*・t by痴皿Boehm (―峨 一^ « BOURGEOIS VICTORIAN YISTASI
 
-图18.18:珀西•温德姆-刘易斯，《爆炸》的页面,1915年。
+![图 18.18](chapter-18-p022-f18-18-02.jpg)
+
+**图 18.18** · 原 PDF 第 22 页 · 左栏
+
+*原书图注首行（文字层转写）：珀西•温德姆-刘易斯，《爆炸》的页面,1915年。*
 
 版权信息：Private Collection/© The Wyndham Lewis Memorial
 
@@ -2260,7 +2288,13 @@ Tmst/The Bridgeman Art Library
 
 尖步枪的有角度的绘图为特征，暗指该杂志对英
 
-图18.19:珀西•温德姆•刘易斯，《爆炸》,第2期，封面，
+第18章 先锋派的艺术与文学（1897—1918）
+
+![图 18.19](chapter-18-p022-f18-19-01.jpg)
+
+**图 18.19** · 原 PDF 第 22 页 · 右栏
+
+*原书图注首行（文字层转写）：珀西•温德姆•刘易斯，《爆炸》,第2期，封面，*
 
 1915 年。
 
@@ -2294,11 +2328,9 @@ University © The Wyndham Lewis Memorial Trust
 
 和作家的避难所。其中有两个德国人，雨果•鲍
 
-第18章 先锋派的艺术与文学（1897—1918） 606
+606
 
 ## PDF p. 23
-
-[查看此页原图](chapter-18-p021-024.jpg)
 
 尔(Hugo Ball, 1886-1927年)和他的搭档艾美•亨
 
@@ -2364,6 +2396,8 @@ Huelsenbeck, 1892-1974年)，来自德国的汉斯•里
 
 性的贡献是其出版的理查德•胡森贝克、马塞
 
+607
+
 尔，简科和特里斯坦•扎拉的"同时诗”(po0me
 
 simultanee)。题为"海军上将寻找出租的房子"
@@ -2394,17 +2428,19 @@ simultanee)。题为"海军上将寻找出租的房子"
 
 《伏尔泰酒馆》出版的几个未来主义诗歌，
 
-图18.20:特里斯坦•扎拉，《达达》，第3期，封面，1918年。
+![图 18.20](chapter-18-p023-f18-20-01.jpg)
+
+**图 18.20** · 原 PDF 第 23 页 · 右栏
+
+*原书图注首行（文字层转写）：特里斯坦•扎拉，《达达》，第3期，封面，1918年。*
 
 版权信息:Charles Deering McCormickLibrary of Special Collections,
 
 Northwestern University
 
-607 世界设计史1
+世界设计史1
 
 ## PDF p. 24
-
-[查看此页原图](chapter-18-p021-024.jpg)
 
 LÆ?R£MUM EErcL
 
@@ -2443,6 +2479,8 @@ DACS, London 2014
 他吸引了一些法国的著名诗人，表达了他对法国
 
 文学的看法，并表达了自己的意图，希望在法国
+
+第18章 先锋派的艺术与文学(1897一1918)
 
 语境中找到达达计划，而不是一个德国的达达C
 
@@ -2504,20 +2542,9 @@ Exhibition of Modern Art),又称军械库展览,
 
 Staircase )引起了人们的一片哗然。类似于巴拉
 
-第18章 先锋派的艺术与文学(1897一1918) 608
-
-### 页图 25–28
-
-<details>
-<summary>展开原书页图（PDF p. 25–28）</summary>
-
-[![原书扫描页 25–28](chapter-18-p025-028.jpg)](chapter-18-p025-028.jpg)
-
-</details>
+608
 
 ## PDF p. 25
-
-[查看此页原图](chapter-18-p025-028.jpg)
 
 的《拴着皮带的狗》，这幅画描绘了不同运动阶
 
@@ -2583,9 +2610,15 @@ Independent Artists )组织的一个展览提交了一个
 
 小女孩在涂画着床暗示着她将参与抚摸诗人的性
 
+609
+
 L.U.QQQ
 
-图 18.22:马塞尔•杜尚，L.H.O.O.Q. 18.22, 1919 年。
+![图 18.22](chapter-18-p025-f18-22-01.jpg)
+
+**图 18.22** · 原 PDF 第 25 页 · 右栏
+
+*原书图注首行（文字层转写）：马塞尔•杜尚，L.H.O.O.Q. 18.22, 1919 年。*
 
 版权信息：akg-imagps. © Succession Marcel Duchamp/ADAGP,
 
@@ -2617,13 +2650,17 @@ Paris and DACS, London 2014
 
 现得尤为明显。他们将那些从杂志剪切过来的图
 
-609 世界设计史1
+世界设计史1
 
 ## PDF p. 26
 
-[查看此页原图](chapter-18-p025-028.jpg)
+![图 18.23](chapter-18-p026-f18-23-01.jpg)
 
-图18.23:弗朗西斯•皮比亚，《291》，第一期，封面，1915年。 版权信息：Charles Deering McCormick Library of Special
+**图 18.23** · 原 PDF 第 26 页 · 左栏
+
+*原书图注首行（文字层转写）：弗朗西斯•皮比亚，《291》，第一期，封面，1915年。*
+
+版权信息：Charles Deering McCormick Library of Special
 
 Collections, Northwestern University. © ADAGP, Paris and
 
@@ -2654,6 +2691,8 @@ DACS, London 2014
 (Francis Picabia, 1879—1953 年)。代.萨亚斯
 
 是阿波利奈尔的朋友，他第一个将新视觉诗歌介
+
+第18章 先锋派的艺术与文学(1897—1918)
 
 绍到美国。在《291》中，他曾与诗人阿格奈什•埃
 
@@ -2715,11 +2754,9 @@ Enameled" 一样，"机械化"的肖像是人的替代
 
 者。在苏黎世，简科和爱坡都受到了表现主义者
 
-第18章 先锋派的艺术与文学(1897—1918) 610
+610
 
 ## PDF p. 27
-
-[查看此页原图](chapter-18-p025-028.jpg)
 
 特别是康定斯基的影响，仍然将图像视为情感而
 
@@ -2734,18 +2771,6 @@ Enameled" 一样，"机械化"的肖像是人的替代
 随着第一次世界大战结束，达达主义在苏黎世开
 
 始消散。前一年，胡森贝克回到柏林，在那里他
-
-将达达主义介绍给一群艺术家，这群艺术家的活
-
-动比苏黎世的同行更具政治色彩。鲍尔在达达主
-
-义运动中不再活跃，而扎拉搬到巴黎后，几年来,
-
-他一直活跃在一个艺术小圈子里，他们的小杂志
-
-和戏剧晚会保持了前卫的存在，这很快成为新生
-
-的超现实主义运动的基础。
 
 -参考文献
 
@@ -2790,6 +2815,20 @@ Collage)讨论了立体主义和意大利未来主义都
 觉诗歌的美学，1914—1928)( The Aesthetics
 
 of Visual Poetry,1914—1928)、雅克♦达 玛斯
+
+611
+
+将达达主义介绍给一群艺术家，这群艺术家的活
+
+动比苏黎世的同行更具政治色彩。鲍尔在达达主
+
+义运动中不再活跃，而扎拉搬到巴黎后，几年来,
+
+他一直活跃在一个艺术小圈子里，他们的小杂志
+
+和戏剧晚会保持了前卫的存在，这很快成为新生
+
+的超现实主义运动的基础。
 
 (Jacques Damase )的《排版革命》(Revolution
 
@@ -2837,11 +2876,9 @@ Poetics in Movement, A Poetics of Movement),
 
 Cubism to Surrealism in French Literature )探讨 了
 
-611 世界设计史1
+世界设计史1
 
 ## PDF p. 28
-
-[查看此页原图](chapter-18-p025-028.jpg)
 
 立体主义与印刷字之间的关系。亚历山大♦冯•威 旋涡主义画派的研究也至关重要
 
@@ -2907,6 +2944,8 @@ Futurist Books, 1912—1916)记录 了这些出版物
 
 English Avant-Garde )出版于70年代初，但对
 
+第18章 先锋派的艺术与文学(1897-1918)
+
 达达主义文学继续发展。大多数运动是通
 
 过一个在巴黎发起，然后转向华盛顿特区和纽
@@ -2967,20 +3006,9 @@ Editions, 2002.
 
 Arnason, H. H. History of Modern Art:
 
-第18章 先锋派的艺术与文学(1897-1918) 612
-
-### 页图 29–30
-
-<details>
-<summary>展开原书页图（PDF p. 29–30）</summary>
-
-[![原书扫描页 29–30](chapter-18-p029-030.jpg)](chapter-18-p029-030.jpg)
-
-</details>
+612
 
 ## PDF p. 29
-
-[查看此页原图](chapter-18-p029-030.jpg)
 
 Painting, Sculpture, Architecture, Photography, 5th
 
@@ -3046,6 +3074,8 @@ From Fauvism to Postmodernism, 2nd ed. London:
 
 Thames and Hudson, 1981 (c. 1974 ).
 
+613
+
 立体主义和俄耳甫斯主义
 
 Apollinaire, Guillaume. The Cubist Painters:
@@ -3108,11 +3138,9 @@ Dickerman, Leah. Dada: Zurich, Berlin,
 
 Hannover, Cologne, New York, Paris. Washington
 
-613 世界设计史1
+世界设计史1
 
 ## PDF p. 30
-
-[查看此页原图](chapter-18-p029-030.jpg)
 
 DC: National Gallery of Art in association with
 
@@ -3176,6 +3204,8 @@ Editions Jean-Michel Place, 1979.
 
 au Poeme Tactile. Modena: Editions Panini, 1984.
 
+第18章 先绿派的艺术与文学(1897—1918 )
+
 Perloff, Maijorie. The Futurist Moment: Avant-
 
 Garde, Avant Guerre^ and the Language of Rupture.
@@ -3232,4 +3262,4 @@ Gunter Berghaus. Berlin and New York: Walter de
 
 Gruyter, 2000.
 
-第18章 先绿派的艺术与文学(1897—1918 ) 614
+614

@@ -5,7 +5,7 @@
 - 证据独立性组：`book_wdh`，章节间不算独立互证
 - 引用页码：对应拆分 PDF 的物理页，从 1 起算；不与书页码混用。
 
-[原书图文 Markdown 清单](original-markdown/README.md)。按底本物理页回查。知识卡中的 `sources[].evidence_ref.source_file` 已指向对应图文 Markdown。
+[原书图文 Markdown 清单](original-markdown/README.md)。按底本物理页回查；独立图版沿原书栏序嵌在对应位置。知识卡中的 `sources[].evidence_ref.source_file` 已指向对应图文 Markdown。
 
 ## 37 个编号章节
 

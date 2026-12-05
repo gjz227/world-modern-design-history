@@ -1,21 +1,10 @@
 # 下卷｜参考文献
 
-原书文件：`参考文献.pdf` · 11 个原 PDF 物理页 · [图文来源总目录](README.md)
+原书文件：`参考文献.pdf` · 11 个原 PDF 物理页 · [原书图文总目录](README.md)
 
-这是原书的可搜索文字层和压缩页图，不是重新排版的校勘稿。每 4 页共用一张页图，点击可放大；页图保留原版插图和原始页序。原 PDF 页码从 1 起算，与书上印刷页码不同。OCR、分栏、特殊字符和断行都可能误识，引用请以扫描图或备份原件为准。
-
-### 页图 1–4
-
-<details>
-<summary>展开原书页图（PDF p. 1–4）</summary>
-
-[![原书扫描页 1–4](volume-2-bibliography-p001-004.jpg)](volume-2-bibliography-p001-004.jpg)
-
-</details>
+按原 PDF 物理页分节。同页以原书栏序组织，图版只截取插图、封面或图表本身，放回对应图注前；图下注明原图号、原页与栏位。Markdown 的单栏流不复刻扫描页的像素坐标。文字为底本的可搜索文字层，图注转写未逐条校勘，请勿当作核准引文。
 
 ## PDF p. 1
-
-[查看此页原图](volume-2-bibliography-p001-004.jpg)
 
 •参考文献
 
@@ -78,6 +67,8 @@ American War Production )；以及埃尔伯顿史密
 克(Edwin Black)的《IBM和大屠杀：纳粹德
 
 国与美国最强大的公司之间的战略联盟》HBM
+
+1009
 
 and the Holocaust: The Strategic Alliance between
 
@@ -143,11 +134,9 @@ Program Concept, 1935—1945 )；斯图尔•特班
 
 《人与机之间：控制论之前的反馈，控制和计
 
-1009 世界设计史2
+世界设计史2
 
 ## PDF p. 2
-
-[查看此页原图](volume-2-bibliography-p001-004.jpg)
 
 算》(Between Human and Machine: Feedback,
 
@@ -213,6 +202,8 @@ Submarines to Suburbs: Selling a Better America,
 
 for Victory: Politics and American Culture during
 
+第37章 二战时期(1939—1945)
+
 World War II) o关于英国的公用事业计划部分
 
 参考了朱迪•阿特菲尔德(JudyAttfield)编辑
@@ -277,11 +268,9 @@ Two)；彼得•帕雷特(Peter Paret)、贝丝•欧
 
 胡佛机构档案馆的革命》(Persuasive Images:
 
-第37章 二战时期(1939—1945) 1010
+1010
 
 ## PDF p. 3
-
-[查看此页原图](volume-2-bibliography-p001-004.jpg)
 
 Posters of War and Revolution from the Hoover
 
@@ -347,6 +336,8 @@ Nazification of Art: Art, Design, Music, Architecture
 
 术》(Das Politische Plakat: Eine Psychologische
 
+1011
+
 Betrachtung)是纳粹党发表的宣传海报研究报告。
 
 英国海报展开具体讨论是在约翰•坎特维
@@ -411,11 +402,9 @@ Modernism as Method)中也提到了这个问题。
 
 雷伊冈本(Rei Okamoto )就约翰♦伦特
 
-1011 世界设计史2
+世界设计史2
 
 ## PDF p. 4
-
-[查看此页原图](volume-2-bibliography-p001-004.jpg)
 
 (John Lent)编辑的《战时漫画杂志》(1941—
 
@@ -439,7 +428,7 @@ Resistance in Modern China, 1937—1945 )详细介
 
 Winkler )的《战争信息办公室1942—1945》(The
 
-Office of War Information, 1942— —1945)描述了美
+—1945)描述了美 Office of War Information, 1942—
 
 国宣传机构的创立和运作，关于美国海报的讨论
 
@@ -478,6 +467,8 @@ Propaganda: Textiles on the Home Front in Japan,
 Britain, and the United States, 1931—1945. New
 
 Haven and London: Yale University Press, 2007.
+
+第37章 二战时期( 1939—1945)
 
 Published for the Bard Graduate Center for Studies
 
@@ -543,20 +534,9 @@ Guerra Mondiale. Milano: Fratelli Fabbri Edi tori,
 
 Eskilson, Stephen J. Graphic Design: A New
 
-第37章 二战时期( 1939—1945) 1012
-
-### 页图 5–8
-
-<details>
-<summary>展开原书页图（PDF p. 5–8）</summary>
-
-[![原书扫描页 5–8](volume-2-bibliography-p005-008.jpg)](volume-2-bibliography-p005-008.jpg)
-
-</details>
+1012
 
 ## PDF p. 5
-
-[查看此页原图](volume-2-bibliography-p005-008.jpg)
 
 History. London: Lawrence King Publishing, 2007.
 
@@ -622,6 +602,8 @@ Meister, David. The History of Human Factors
 
 and Ergonomics. Mahwah, NJ, and London:
 
+1013
+
 Lawrence Erlbaum Associates, 1999.
 
 Paret, Peter, Beth Irwin Lewis, and Paul Paret.
@@ -686,11 +668,9 @@ History of Propaganda Posters. Introduction by
 
 Peter Stanley. A selection from the Australian War
 
-1013 世界设计史2
+世界设计史2
 
 ## PDF p. 6
-
-[查看此页原图](volume-2-bibliography-p005-008.jpg)
 
 Memorial. Melbourne, Oxford, and New York:
 
@@ -754,6 +734,8 @@ Rutz, Rainer. Signal: Eine Deutsche
 
 Auslandsillustrierte als Propagandainstrument im
 
+第37章 二战时期(1939-1945)
+
 Zweiten Weltkrieg. Essen: Klartextverlag, 2007.
 
 Schockel, Erwin. Das Politische Plakat: Eine
@@ -816,11 +798,9 @@ Green, Oliver. Underground Art: London
 
 Transport Posters, 1908 to the Present, 2nd. ed.
 
-第37章 二战时期(1939-1945) 1014
+1014
 
 ## PDF p. 7
-
-[查看此页原图](volume-2-bibliography-p005-008.jpg)
 
 London: Laurence King, 2001.
 
@@ -881,6 +861,8 @@ University Press, 2011.
 日本
 
 Brandt, Kim. Kingdom of Beauty: Mingei and
+
+1015
 
 the Politics of Folk Art in Imperial Japan. Durham
 
@@ -946,11 +928,9 @@ Young, Louise. Japan's Total Empire:
 
 Manchuria and the Culture of Wartime Imperialism.
 
-1015 世界设计史2
+世界设计史2
 
 ## PDF p. 8
-
-[查看此页原图](volume-2-bibliography-p005-008.jpg)
 
 Berkeley, Los Angeles, and London: University of
 
@@ -1013,6 +993,8 @@ Cohen, Arthur A. Herbert Bayer: The Complete
 Work. Cambridge, MA, and London: MIT Press,
 
 1984.
+
+第37章 二战时期(1939—1945)
 
 Duis, Perry and Scott LaFrance. We ■ Got a
 
@@ -1078,20 +1060,9 @@ Development of Plastics. London: Royal Society of
 
 Chemistry, 1994.
 
-第37章 二战时期(1939—1945) 1016
-
-### 页图 9–11
-
-<details>
-<summary>展开原书页图（PDF p. 9–11）</summary>
-
-[![原书扫描页 9–11](volume-2-bibliography-p009-011.jpg)](volume-2-bibliography-p009-011.jpg)
-
-</details>
+1016
 
 ## PDF p. 9
-
-[查看此页原图](volume-2-bibliography-p009-011.jpg)
 
 Nash, Gerald D. World War // and the West:
 
@@ -1157,6 +1128,8 @@ Winkler, Alan M. The Politics of Propaganda:
 
 The Office of War Information, 1942—1945. New
 
+1017
+
 Haven and London: Yale University Press, 1978.
 
 —Home Front U.S.A.: America during World
@@ -1217,11 +1190,9 @@ Purvis, Alston W. Dutch Graphic Design,
 
 1918—1945. New York: Van Nostrand Reinhold,
 
-1017 世界设计史2
+世界设计史2
 
 ## PDF p. 10
-
-[查看此页原图](volume-2-bibliography-p009-011.jpg)
 
 1992.
 
@@ -1280,6 +1251,8 @@ Mo tor ama, in Brooke Kamin Rapaport and Kevin L.
 Stayton, Vital Forms: American Art and Design in
 
 the Atomic Age, 1940—1960. New York: Brooklyn
+
+第37章 二战时期(1939—1945)
 
 Museum of Art in association with Harry N. Abrams
 
@@ -1345,11 +1318,9 @@ in Agatha C.
 
 Hughes and omas P. Hughes, eds. Systems,
 
-第37章 二战时期(1939—1945) 1018
+1018
 
 ## PDF p. 11
-
-[查看此页原图](volume-2-bibliography-p009-011.jpg)
 
 Experts, and Computers: The Systems Approach in
 
@@ -1401,6 +1372,8 @@ II, Operations Research 35, no. 3 (May—June
 
 1987).
 
+1019
+
 —U.S. Operations Research in World War
 
 II, Operations Research 35, no. 6 (November—
@@ -1451,4 +1424,4 @@ Mobilization/ mobpam.htm (accessed July 27,
 
 20011).
 
-1019 世界设计史2
+世界设计史2

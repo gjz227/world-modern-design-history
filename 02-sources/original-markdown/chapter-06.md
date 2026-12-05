@@ -1,21 +1,10 @@
 # 第6章 欧洲文艺复兴与奥斯曼帝国
 
-原书文件：`第6章 欧洲文艺复兴与奥斯曼帝国.pdf` · 44 个原 PDF 物理页 · [图文来源总目录](README.md)
+原书文件：`第6章 欧洲文艺复兴与奥斯曼帝国.pdf` · 44 个原 PDF 物理页 · [原书图文总目录](README.md)
 
-这是原书的可搜索文字层和压缩页图，不是重新排版的校勘稿。每 4 页共用一张页图，点击可放大；页图保留原版插图和原始页序。原 PDF 页码从 1 起算，与书上印刷页码不同。OCR、分栏、特殊字符和断行都可能误识，引用请以扫描图或备份原件为准。
-
-### 页图 1–4
-
-<details>
-<summary>展开原书页图（PDF p. 1–4）</summary>
-
-[![原书扫描页 1–4](chapter-06-p001-004.jpg)](chapter-06-p001-004.jpg)
-
-</details>
+按原 PDF 物理页分节。同页以原书栏序组织，图版只截取插图、封面或图表本身，放回对应图注前；图下注明原图号、原页与栏位。Markdown 的单栏流不复刻扫描页的像素坐标。文字为底本的可搜索文字层，图注转写未逐条校勘，请勿当作核准引文。
 
 ## PDF p. 1
-
-[查看此页原图](chapter-06-p001-004.jpg)
 
 第6章 欧洲文艺复兴与奥斯曼帝国
 
@@ -23,9 +12,7 @@
 
 ## PDF p. 2
 
-[查看此页原图](chapter-06-p001-004.jpg)
-
-?! •简介
+•简介 ?!
 
 欧洲的文艺复兴带来了与前中世纪时期的急
 
@@ -74,6 +61,8 @@
 发明的武器亦是文艺复兴时期的重要科技进步。
 
 14世纪早期，加农炮开始投入使用，之后出现
+
+第6章 欧洲文艺复兴与奥斯曼帝国（ 1200-1750）
 
 了火枪、迫击炮和炸药地雷的应用。
 
@@ -139,11 +128,9 @@
 
 影响逐渐减弱，而科学思想的解放反之促使人们
 
-第6章 欧洲文艺复兴与奥斯曼帝国（ 1200-1750） 116
+116
 
 ## PDF p. 3
-
-[查看此页原图](chapter-06-p001-004.jpg)
 
 突破天主教的权威桎梏。同样，神学影响力的下
 
@@ -209,6 +196,8 @@
 
 机械工程和实践艺术上的著作而闻名于世。
 
+117
+
 针对1588年阿戈斯蒂诺•拉梅利(Agostino
 
 Ramelli)的《阿戈斯蒂诺・拉梅利上校的多
@@ -273,11 +262,9 @@ Machines of Captain Agostino Ramelli)和 1607 年
 
 部分由不同的工匠专门负责。
 
-117 世界设计史1
+世界设计史1
 
 ## PDF p. 4
-
-[查看此页原图](chapter-06-p001-004.jpg)
 
 在文艺复兴到18世纪末这-时期，随着工
 
@@ -341,6 +328,8 @@ Machines of Captain Agostino Ramelli)和 1607 年
 
 们缺乏形式和装饰上的原创性。
 
+第6章 欧洲文艺复兴与奥斯曼帝国( 1200-1750)
+
 •意大利
 
 工坊是意大利艺术生产的基础。艺术家们仍
@@ -403,20 +392,9 @@ Hollanda,约1517—1585年)走得更远。他认为，
 
 孤立的事件，也让人们更好地理解了文艺复兴时
 
-第6章 欧洲文艺复兴与奥斯曼帝国( 1200-1750) 118
-
-### 页图 5–8
-
-<details>
-<summary>展开原书页图（PDF p. 5–8）</summary>
-
-[![原书扫描页 5–8](chapter-06-p005-008.jpg)](chapter-06-p005-008.jpg)
-
-</details>
+118
 
 ## PDF p. 5
-
-[查看此页原图](chapter-06-p005-008.jpg)
 
 期的艺术家们如何成功完成了诸多作品。
 
@@ -482,6 +460,8 @@ Hollanda,约1517—1585年)走得更远。他认为，
 
 家一样，韦罗基奥最早在一家金匠铺做学徒，之
 
+119
+
 后才开始学习绘画，并兼做雕塑师。他身边有许
 
 多助手协助工作，他会在雕塑和绘画过程中给
@@ -546,13 +526,15 @@ Niccold Forteguerri )的浮雕，威尼斯政府委托的
 
 即之前提到的“科莱奥尼战争"中威尼斯军队皮
 
-119 世界设计史1
+世界设计史1
 
 ## PDF p. 6
 
-[查看此页原图](chapter-06-p005-008.jpg)
+![图 6.01](chapter-06-p006-f6-01-01.jpg)
 
-图6.01:安德烈亚，韦罗基奥，铜质灯台，意大利，
+**图 6.01** · 原 PDF 第 6 页 · 左栏
+
+*原书图注首行（文字层转写）：安德烈亚，韦罗基奥，铜质灯台，意大利，*
 
 1468—1469 年。
 
@@ -575,6 +557,8 @@ Niccold Forteguerri )的浮雕，威尼斯政府委托的
 他还在附近的安东尼奥•波拉约洛(Antonio
 
 Pollailuo,约1432—1498年)工坊当学徒，并
+
+第6章 欧洲文艺复兴与奥斯曼帝国(1200-1750)
 
 开始对解剖学产生了兴趣。1472年，达•芬奇
 
@@ -640,11 +624,9 @@ the duke ) 0
 
 构图过程，还是展示自己思考的一种机械，抑或
 
-第6章 欧洲文艺复兴与奥斯曼帝国(1200-1750) 120
+120
 
 ## PDF p. 7
-
-[查看此页原图](chapter-06-p005-008.jpg)
 
 是描绘新发明。即便当时还有其他人或之前已经
 
@@ -710,6 +692,8 @@ the duke ) 0
 
 现在威尼斯的一座小岛，曾是这个行业的中心。
 
+121
+
 到16世纪末，在慕拉诺的七千多人口中，几乎
 
 有半数人都参与到了玻璃品制作中。最初，阿拉
@@ -756,6 +740,8 @@ Arsenal)于1320年建成，比老厂更大、效率更高。
 
 个世纪。船只顺着水道移动，在建造的各个阶段
 
+108
+
 有补给源源不断地送到，方便工人的工作。在任
 
 何时候，这里都可能有一百多艘在建的桨帆船。
@@ -770,32 +756,23 @@ Arsenal)于1320年建成，比老厂更大、效率更高。
 
 综合体。
 
-108
-
-121 世界设计史1
+世界设计史1
 
 ## PDF p. 8
 
-[查看此页原图](chapter-06-p005-008.jpg)
+![原书图版（图号待核）](chapter-06-p008-funk-01.jpg)
+
+**原书图版（图号待核）** · 原 PDF 第 8 页 · 跨栏
 
 图6Q2:李奥纳多♦达•芬奇，飞机螺旋桨手绘草图，1489年。
 
 版权信息：Dennis Hallinan/Alamy
 
-第6章 欧洲文艺复兴与奥斯曼帝国(1200—1750) 122
+第6章 欧洲文艺复兴与奥斯曼帝国(1200—1750)
 
-### 页图 9–12
-
-<details>
-<summary>展开原书页图（PDF p. 9–12）</summary>
-
-[![原书扫描页 9–12](chapter-06-p009-012.jpg)](chapter-06-p009-012.jpg)
-
-</details>
+122
 
 ## PDF p. 9
-
-[查看此页原图](chapter-06-p009-012.jpg)
 
 -葡萄牙和西班牙
 
@@ -858,6 +835,8 @@ Arsenal)于1320年建成，比老厂更大、效率更高。
 计的变革就已经发生了，划桨船发展到了可以利
 
 用风力的桅杆船。虽然腓尼基人也建造了带有桅
+
+123
 
 杆的船只，但他们还是保留了划桨的设计。卡拉
 
@@ -923,13 +902,15 @@ Arsenal)于1320年建成，比老厂更大、效率更高。
 
 入探索了皮革的应用；特别是在一种典型的木质
 
-123 世界设计史1
+世界设计史1
 
 ## PDF p. 10
 
-[查看此页原图](chapter-06-p009-012.jpg)
+![图 6.03](chapter-06-p010-f6-03-01.jpg)
 
-图6.03:卡拉维尔轻帆船，约1893年。
+**图 6.03** · 原 PDF 第 10 页 · 左栏
+
+*原书图注首行（文字层转写）：卡拉维尔轻帆船，约1893年。*
 
 版权信息：Library of Congress, LC-D4-5516
 
@@ -954,6 +935,8 @@ Company)成立，由荷兰政府授权其垄断了亚洲
 明了快速平底船(fluitschip),这是15世纪后
 
 期到19世纪间船舶设计中最伟大的创新。这个
+
+第6章 欧洲文艺复兴与奥斯曼帝国(1200…1750)
 
 发明让荷兰这一小国成功在17世纪登上了海洋
 
@@ -981,11 +964,9 @@ Company)成立，由荷兰政府授权其垄断了亚洲
 
 船师可以合理地规划造船厂。高效的系统生产使
 
-第6章 欧洲文艺复兴与奥斯曼帝国(1200…1750) 124
+124
 
 ## PDF p. 11
-
-[查看此页原图](chapter-06-p009-012.jpg)
 
 得他们在16世纪初到17世纪中叶迅速将自己的
 
@@ -1044,6 +1025,8 @@ Company)成立，由荷兰政府授权其垄断了亚洲
 化的拥意，弗朗西斯和其继任者们招募了不少意
 
 大利工匠和艺术家，将他们安置在了顶尖的皇家
+
+125
 
 工厂，负责生产丝绸、挂毯、瓷器、新奇的玻璃
 
@@ -1109,11 +1092,9 @@ Company)成立，由荷兰政府授权其垄断了亚洲
 
 还有韦罗基奥和其他佛罗伦萨的艺术家。盐罐装
 
-125 世界设计史1
+世界设计史1
 
 ## PDF p. 12
-
-[查看此页原图](chapter-06-p009-012.jpg)
 
 饰中蕴含着丰富的故事元素，这也说明它的主要
 
@@ -1179,6 +1160,8 @@ Colbert, 1619—1683年)就任财政部长,负责管
 
 产品质量保持在较高的水准上。他和属下们还共
 
+第6章 欧洲文艺复兴与奥斯曼帝国( 1200—1750)
+
 同帮助扩大了行会体系，为的是进一步提高质量
 
 控制水平。科博特针对数百种产品发布了精确而
@@ -1243,20 +1226,9 @@ Fouquet, 1615—1680年)设立的挂毯工坊，将其
 
 1667年，哥白林厂的地位被提升为“皇家家具
 
-第6章 欧洲文艺复兴与奥斯曼帝国( 1200—1750) 126
-
-### 页图 13–16
-
-<details>
-<summary>展开原书页图（PDF p. 13–16）</summary>
-
-[![原书扫描页 13–16](chapter-06-p013-016.jpg)](chapter-06-p013-016.jpg)
-
-</details>
+126
 
 ## PDF p. 13
-
-[查看此页原图](chapter-06-p013-016.jpg)
 
 工厂之冠”(ManufactureRoyale des Meubles de
 
@@ -1282,11 +1254,17 @@ la Couronne )。
 
 厂的工作，勒•布朗继续自己的设计工作，如小
 
-图6.04：立式橱柜，安德烈•查尔斯•布勒风格，圆形图案来自简•瓦兰(Jean
+![图 6.04](chapter-06-p013-f6-04-01.jpg)
+
+**图 6.04** · 原 PDF 第 13 页 · 左栏
+
+*原书图注首行（文字层转写）：立式橱柜，安德烈•查尔斯•布勒风格，圆形图案来自简•瓦兰(Jean*
 
 Varin) , 1675—1680 年。
 
 版权信息：Digital image courtesy of the Getty's Open Content Program
+
+127
 
 圆桌(gueridons )、挂链(portieres,于门上或
 
@@ -1350,11 +1328,9 @@ Meubles et Ouvrages de Bronze et de Marqueterie )
 
 状大烛台。
 
-127 世界设计史1
+世界设计史1
 
 ## PDF p. 14
-
-[查看此页原图](chapter-06-p013-016.jpg)
 
 •英国
 
@@ -1417,6 +1393,8 @@ Meubles et Ouvrages de Bronze et de Marqueterie )
 东亚、东南亚和印度(1757年成为英国殖民地)
 
 建立贸易关系。东印度公司还与中国开展了贸易。
+
+第6章 欧洲文艺复兴与奥斯曼帝国(1200-1750)
 
 它靠自己的影响力在中国海岸设立海关和贸易中
 
@@ -1482,11 +1460,9 @@ Meubles et Ouvrages de Bronze et de Marqueterie )
 
 Palace)得名，其镶嵌形式模仿了建筑的风格，
 
-第6章 欧洲文艺复兴与奥斯曼帝国(1200-1750) 128
+128
 
 ## PDF p. 15
-
-[查看此页原图](chapter-06-p013-016.jpg)
 
 并引领了所有家具的镶嵌技巧。靠背椅变得比凳
 
@@ -1552,6 +1528,8 @@ Palace)得名，其镶嵌形式模仿了建筑的风格，
 
 勒以及法国哥白林厂其他设计师设计的刻工精细
 
+129
+
 的镀金家具。加瑞特•简森(Gerrit Jensen ),
 
 生于1680年之前，卒于1715年，为英国王室工
@@ -1610,11 +1588,9 @@ Gutenberg, 1398—1468年)在15世纪中期设计
 
 生产也由行会进行严格分类。一般来说，在纸张
 
-129 世界设计史1
+世界设计史1
 
 ## PDF p. 16
-
-[查看此页原图](chapter-06-p013-016.jpg)
 
 或刻板上绘图和文字的艺术家受一个行会管辖，
 
@@ -1680,6 +1656,8 @@ Jansroon Coster, 1370—1440 年)创造了 一种活
 
 助手和领班皮特•舍弗(Peter Schbffer, 1425—
 
+第6章 欧洲文艺复兴与奥斯曼帝国( 1200—1750)
+
 1503年)是一位有丰富经验的图书彩饰员和抄
 
 写员，他很可能也参与了字体的设计。
@@ -1744,20 +1722,9 @@ Fust)借了一大笔钱，并把自己的印刷设备抵押
 
 见证人，前雇员皮特•舍弗指证了他的前老板。
 
-第6章 欧洲文艺复兴与奥斯曼帝国( 1200—1750) 130
-
-### 页图 17–20
-
-<details>
-<summary>展开原书页图（PDF p. 17–20）</summary>
-
-[![原书扫描页 17–20](chapter-06-p017-020.jpg)](chapter-06-p017-020.jpg)
-
-</details>
+130
 
 ## PDF p. 17
-
-[查看此页原图](chapter-06-p017-020.jpg)
 
 之后，福斯特与皮特达成共同印刷《圣经》的协
 
@@ -1823,6 +1790,8 @@ Fust)借了一大笔钱，并把自己的印刷设备抵押
 
 制造工延伸出来的新技术。1400年前后，欧洲
 
+131
+
 的磨坊为纸张生产供应了充足的原料；工匠们在
 
 图形和文字的金属雕版技术上已经非常成熟，他
@@ -1887,11 +1856,9 @@ Cards"(译者注：纸牌大师)。
 
 仍需要手工完成。1460年左右，印刷匠阿伯特•皮
 
-131 世界设计史1
+世界设计史1
 
 ## PDF p. 18
-
-[查看此页原图](chapter-06-p017-020.jpg)
 
 菲斯特(Albert Pfister, 1416—1465 年)第一次尝
 
@@ -1957,6 +1924,8 @@ Pleydenwurff,约 1460—1494 年)来描绘插图、
 
 度上助推了宗教改革，即16世纪发源于欧洲北
 
+第6章 欧洲文艺复兴与奥斯曼帝国(1200—1750)
+
 部，挑战天主教堂权威的一次运动。改革中-个
 
 主要人物是德国牧师和学者马丁 •路德(Martin
@@ -2021,25 +1990,95 @@ Elder，1472—1553年)曾在维滕堡任职萨克森州
 
 的《新约全书》(New Testament)的木刻插图，
 
-第6章 欧洲文艺复兴与奥斯曼帝国(1200—1750) 132
+132
 
 ## PDF p. 19
 
-[查看此页原图](chapter-06-p017-020.jpg)
+右 ecundaet36 mlmdi
 
-右 ecundaet36 mlmdi folium xu y £ bomL^ Muaso? fowu? diLt 修以比谪, n •^.q.^taug.U.rw.tta.to.a.v^.fcSi
+folium xu
 
-awns £bi. lup.ca.ty. oka q stqumm m m 疝3. ^enocepbak bomMcs luntcsnms a^ita babe res œ locratu kt建血ur aucupw viuur. vr UW 011. aul omn 国 velawm- peUibus snrrnsbL. Ltwples M InLs vnu oculum bne m trome lug ns 伽 m bf| lb 痴 serorii carnes 83疝c. Jds ognofa/ glte vxamr liipu nalomonas stiftnd乞 libra bo； mines dfc vmusi® Mture mor se wbus coc&amp;tee. ^sllipbgncs gdct Srdtonlee 氷峰m «Mrm m 杀 mum qo vinkmkuiam multtbann efle quo bamc- irockessappLll»mis. fenmt am ad cmgasptc lminu dk dommes ime Ni»nbus:i«te plan» «Al tonus corets planlcte. Air os fh/ozc 賦％ mhos.疝os line lmgws t s^s cd amsflcflienKid^o 缶 MtnmecabmidSKnq po, 而 bauMrcs. jum bo mines babaites hb曲 mKcrws.lla magnu pt totam tsclcm Mmegam Ubio wrmleiuea. A«m Mime luiAMS mmi loqnresllve mow vt mo nackl. _ 令.nnotbi： in senbia aurcs cam magnss b5t. vtcon kegamtotumcoqWs. Ll-eabrltrm etbi叩白,pm ambuUt 机 pecora. i a 蚱 out vluSl R snnao.xl, que oulwo luxgreLtur. S2nn domuaones limt s^miccs narwuo wmua i ti-onndus bmi opw pcLbus similes qiu 贬'uj so UtudM£ fanctua Lmonm s abbas viLt. 翔 0bgpw oaukntah funtvmpedŒ vno pcd&lt; las nMmo cm vdoccs w bdhos mlcqusnwr. Att Scudra 3Popc皿 Nutt bum揣 R:口ggrtosi M&amp;baba^. Ln aHha ^mUtss 呼函 effstanZeL ZllAonus t rLemplxxIorus rrsam qua? hudlttane inter京 3, bata.^rdat Mtwres: emor»«ur mfantee. df2a^ dan geneno m mdsKs er 亜rps adqac 3Hb伊尸 @ 剤他 quo&lt;VcttsttrnLnc rrsns papueoaiks: quod 8 ru mam faalius sennre pudcres noubih* eKeq-pu pilbs dm so M ocu3 smZullo bJbant. Arem boles, v.cubiwy nvch Mlirmi vQ ad morre? L^coki scr命it 資 iL&amp;ig.宓.曲 cter口 ©pF f 回網 A lerLItt BI 向血 som 碑 bo Us lar man* bnrr». Ave boles nudi^pM m numtm morLes. 誕 botes man由,tpcm，期 呷tos babaurd. Zee gpsrbsnul Ms morames m&lt;^ botes 1 meLy ab疝. J ton multtreo ca baibta *^d pea9 S aptte ph? notinLLnnlbus. ynabspaoccMdsb伝 abRprJ^.odbfl bntes 咏 Enpls sent boles kormoK icoUo grume 0 n&gt; strtd afalfum b&lt;^mi)$ 遍^e# mMnler^s arcs epre miLues^nl mlmenum.图 mM adfbzmandactM oors Mi國価 ahndjd mobckuec »tzn«. Lnapo6esat cs.l. boles 0 prugte rerrevblloi gf qn oeddit nok Muafa pcib* nkrs ukarc 管泡骐 nulla roe atd&amp;B© vtaa 耳呷 M.n:dou.c.9少* ges tn 8 pug Iras R呻 础 l^.focj aftahmditer re boles vmilGcoocnliiP ftEr l^M* stare«slk^ fLmeecrtt'k'tM.AcllKmoexqcmvtziemLliSca^ L»i. £nrat n ccadatwref * 3 noe n mdat: na em repugnalc:^ quo cidJt nesdeet poflintsderc 力i候缈is sedeo碗E mftl眩汕*： a^M ndi IM孔 Ipuo nmin 腼加 core sr«oadvs coate mLmle tocusnoorL
+y £ bomL^ Muaso? fowu? diLt 修以比谪, n •^.q.^taug.U.rw.tta.to.a.v^.fcSi
 
-图6.05:哈特曼•斯科德，《纽伦堡纪亭》，1493年。
+awns £bi. lup.ca.ty. oka q stqumm m m 疝3. ^enocepbak bomMcs luntcsnms a^ita babe res œ locratu kt建血ur aucupw viuur. vr UW 011.
+
+aul omn 国 velawm- peUibus snrrnsbL.
+
+Ltwples M InLs vnu oculum bne m trome lug ns 伽 m bf| lb 痴 serorii carnes 83疝c. Jds ognofa/ glte vxamr liipu nalomonas stiftnd乞 libra bo； mines dfc vmusi® Mture mor se wbus coc&amp;tee. ^sllipbgncs gdct Srdtonlee 氷峰m «Mrm m 杀 mum qo vinkmkuiam multtbann efle quo bamc-
+
+irockessappLll»mis.
+
+fenmt am ad cmgasptc lminu dk dommes ime Ni»nbus:i«te plan» «Al tonus corets planlcte. Air os fh/ozc 賦％ mhos.疝os line lmgws t s^s cd amsflcflienKid^o 缶 MtnmecabmidSKnq po,
+
+而 bauMrcs.
+
+jum bo mines babaites hb曲 mKcrws.lla magnu
+
+pt totam tsclcm Mmegam Ubio wrmleiuea.
+
+A«m Mime luiAMS mmi loqnresllve mow vt mo
+
+nackl.
+
+_
+
+令.nnotbi： in senbia aurcs cam magnss b5t. vtcon
+
+kegamtotumcoqWs.
+
+Ll-eabrltrm etbi叩白,pm ambuUt 机 pecora. i a 蚱
+
+out vluSl R snnao.xl, que oulwo luxgreLtur.
+
+S2nn domuaones limt s^miccs narwuo wmua i ti-onndus bmi opw pcLbus similes qiu 贬'uj so
+
+UtudM£ fanctua Lmonm s abbas viLt.
+
+翔 0bgpw oaukntah funtvmpedŒ vno pcd&lt; las
+
+nMmo cm vdoccs w bdhos mlcqusnwr.
+
+Att Scudra 3Popc皿 Nutt bum揣 R:口ggrtosi
+
+M&amp;baba^.
+
+Ln aHha ^mUtss 呼函 effstanZeL ZllAonus t rLemplxxIorus rrsam qua? hudlttane inter京 3, bata.^rdat Mtwres: emor»«ur mfantee. df2a^ dan geneno m mdsKs er 亜rps adqac 3Hb伊尸 @ 剤他 quo&lt;VcttsttrnLnc rrsns papueoaiks: quod 8 ru mam faalius sennre pudcres noubih* eKeq-pu
+
+pilbs dm so M ocu3 smZullo bJbant.
+
+Arem boles, v.cubiwy nvch Mlirmi vQ ad morre? L^coki scr命it 資 iL&amp;ig.宓.曲 cter口 ©pF f 回網 A lerLItt BI 向血 som 碑 bo Us lar man* bnrr».
+
+Ave boles nudi^pM m numtm morLes.
+
+誕 botes man由,tpcm，期 呷tos babaurd. Zee gpsrbsnul Ms morames m&lt;^ botes 1 meLy
+
+ab疝.
+
+J ton multtreo ca baibta *^d pea9 S aptte ph?
+
+notinLLnnlbus.
+
+ynabspaoccMdsb伝 abRprJ^.odbfl bntes 咏 Enpls sent boles kormoK icoUo grume 0 n&gt; strtd afalfum b&lt;^mi)$ 遍^e# mMnler^s arcs epre miLues^nl mlmenum.图 mM adfbzmandactM
+
+oors Mi國価 ahndjd mobckuec »tzn«.
+
+Lnapo6esat cs.l. boles 0 prugte rerrevblloi gf qn oeddit nok Muafa pcib* nkrs ukarc 管泡骐 nulla roe atd&amp;B© vtaa 耳呷 M.n:dou.c.9少* ges tn 8 pug Iras R呻 础 l^.focj aftahmditer re boles vmilGcoocnliiP ftEr l^M* stare«slk^ fLmeecrtt'k'tM.AcllKmoexqcmvtziemLliSca^ L»i. £nrat n ccadatwref * 3 noe n mdat: na em repugnalc:^ quo cidJt nesdeet poflintsderc 力i候缈is sedeo碗E mftl眩汕*： a^M ndi IM孔 Ipuo nmin 腼加 core sr«oadvs coate mLmle
+
+tocusnoorL
+
+![图 6.05](chapter-06-p019-f6-05-01.jpg)
+
+**图 6.05** · 原 PDF 第 19 页 · 左栏
+
+*原书图注首行（文字层转写）：哈特曼•斯科德，《纽伦堡纪亭》，1493年。*
 
 版权信息：Beinecke Rare Book and Manuscript Library, Yaie University
 
-133 世界设计史1
+133
+
+世界设计史1
 
 ## PDF p. 20
-
-[查看此页原图](chapter-06-p017-020.jpg)
 
 后由梅尔吉奥•鲁特(Melchior Letter )出版。
 
@@ -2061,6 +2100,18 @@ Younger,约1497—1543年)等德国艺术家也都
 
 技术，然后才开始练习金属制版技艺。
 
+除了书籍插图师的工作，丢勒还尝试过为
+
+![图 6.06](chapter-06-p020-f6-06-01.jpg)
+
+**图 6.06** · 原 PDF 第 20 页 · 左栏
+
+*原书图注首行（文字层转写）：阿尔布雷特•丢勒，纽伦堡市盾形纹章，1521年。*
+
+版权信息：Courtesy National Gallery of Art, Washington, Ros en waid Collection
+
+第6章 欧洲文艺复兴与奧斯曼帝国( 1200-1750)
+
 富贵家族设计盾形纹章的商业工作。此外，他
 
 还为纽伦堡市设计了一枚市徽来展示城市的财
@@ -2081,11 +2132,7 @@ der Messung mit dem Zirckel und Richtscheyt)中,
 
 Textura字体的模型体系。
 
-汉斯■霍尔拜因是丢勒和克拉纳赫的后辈。 120 除了书籍插图师的工作，丢勒还尝试过为
-
-图6.06:阿尔布雷特•丢勒，纽伦堡市盾形纹章，1521年。
-
-版权信息：Courtesy National Gallery of Art, Washington, Ros en waid Collection
+汉斯■霍尔拜因是丢勒和克拉纳赫的后辈。 120
 
 在职业生涯早期，他曾在巴塞尔学习肖像绘画，
 
@@ -2129,20 +2176,9 @@ Textura字体的模型体系。
 
 样，通过在里面加入一些各种形状的图形.有时
 
-第6章 欧洲文艺复兴与奧斯曼帝国( 1200-1750) 134
-
-### 页图 21–24
-
-<details>
-<summary>展开原书页图（PDF p. 21–24）</summary>
-
-[![原书扫描页 21–24](chapter-06-p021-024.jpg)](chapter-06-p021-024.jpg)
-
-</details>
+134
 
 ## PDF p. 21
-
-[查看此页原图](chapter-06-p021-024.jpg)
 
 能呈现出一种活泼有趣的联系。与早期首字母缩
 
@@ -2201,6 +2237,8 @@ CivitateDei),斯温海姆和帕纳茨没有用突出的
 且错认为卡洛林小草书体是在古典罗马文本中所
 
 发现的字母副本。他们两人将罗马碑文里的大写
+
+135
 
 字母和意大利作家发现的圆形小草书体结合起
 
@@ -2266,11 +2304,9 @@ Jenson, 1420-1480年)用自己的凸模制作出
 
 翰•古腾堡有过合作。简森在1470年为尤西比
 
-135 世界设计史1
+世界设计史1
 
 ## PDF p. 22
-
-[查看此页原图](chapter-06-p021-024.jpg)
 
 wuretn pttuni* cupidifate uicti manifista 4edetflt suppEdajCum, ^ fxfpLi ctfi quowiieuwienuistuou wtnen ex pnfas refetre opctspreciii durunus-DiomC tgiwr qui soendos iacnim bellum cofcripsenlt^ kxeflecautpt^apig ㈢疝° d&lt;iia：3Utf niAre submetwj：auc i^e ar mm Cicnlegos：qnun呼 Philomel us Onomardiusflt Pnaylus g 病 Delphicum (pohaueiun ŒmpkjmisecUilu legem diuinituj 仙用人 d«Me. Aloni 图 mquum perasperascandercr I oca pratap tirdwidisfe 2cia expirasl%Ak*mm quum «}u« pct httera fetreturin prefund I-pLum UNL cum equo fuifle »quv dœicisum.Pba^umautalu 0®) morbo confumptumialuquu tmplil Inabis incrderet unLcacravim juiste tndi&lt;ierur-Nemo prof ecto h«c adu nisi ames aradistepua 尻 OmN«cmm hos ties «tdem tempon bus propter idem delidum nM alns fuppliais a lex uolebaciute punitos noil a fortuna de afu &amp; &amp; uintnu crederearb«nu4：Quo&lt;i ijiidnulh tapaces &amp; factufi hoauna qui non aJienos (ohimnwdo populos Ial 呼山$ ecum 5u« s^H^ rutimpune id sea俵 uwlrturrmicinduni non est.Pnmum enimnon siintliurcicusatqt homines ludicuu 由。mines enim de numftctu na- ttjmodo rognofeuntideus uem in sium igrdlus ipsu nud。* uoliiatii perfpiac moms.Quare nunahumana iudicia diuino ting md ton 4 tuihora pcxponendaf unr.Mukii eim hoies failuntfensibua erpotii a呼 turQnd山us nmmi.ludco Lvrcrn tuhil est quod 以llatded siinu iulatu un* cum ueriste cuncta gtnintur-Deinde recteillud impnmu fert 14』e apu4 populii ryrannos quod sunt in lege (uppliai-Quido i^iwr in auiaiitws adeo abundant ucnuUa L^um itucretusictunc deus ut uicu rtpellar &amp; ad uirnwrm hemines coucrratftudelibus 叫 ryrannv，uins non in unam potentu.pc*l&gt;tr：uiaoruin cnim oimulut sine ou4dirace mundin na poteA：&amp; quradmodu uindice* pubba| return id homicidal prodirons &amp; (aculegos inrerfioendos pufalw» 1umur:iwn quu tak hommis exeranum Uudenir： sed quia populo neeeflanum elbexsdaii profecto pacto buics tniindi gubematorquasi edmunes uiices Cyranos in auitares odusciranut imumWa呼 ipwad aha屮 hutufmoJi ui L cradehcatc iYlonimpuniac:qui quonum non vw^to LIMI ^pposiro fed cru^chfate comondiuino' uoluari subnusev tuncut ignis consumpn matena demum extiguittir：sic &amp; ipG ^Ei ciuinter prams janes homtnum feceric；tunc demu tn ^nineicraunk Qi«l autem miramur G qeno 隼 inurdutn mim steric effu 住 hdm imuius deuscdpd'acquiim eaL sopius no di。炉 o产 fed ^ le 哪由 fame renMivmpeste aIii^j buuifmcxii gbu$ multu urbiid雨km uiJnnus id factirctiSatis dictumeflepuco neminem qui "Lie ujum
 
@@ -2282,7 +2318,11 @@ u«m ranus hum3nl genens d«&gt; est.Vt ergo in editione lujonim atq； ortamit 
 
 ad unlitttem tonus cffecu： quis nonnulli hac【Epoem i^qualge magna dim paciantur-Elemcnconi igirur inter le rransin utanona e« qsbus mGdus cdHat "quibus cosetva^tan^ neceflanas ipseinfltcuir: pttjtnxluc k mukL cx^raq； huiufmodi adfngidittteaens cifHuunt' Gaia adcicustioncm nubium fulgura &amp; rflnicrua :^uo»L nihil torfin Kprouidenua sit.Pluuix uao acurnn quum uiteslimenn cremfti屮 aufa plantarum aujt anitnnliuin sinrprouidrnaatrefiunt&amp;mslis ij&gt;Lcol«^u unnir： ur si edtrons muncn&gt;m libcrahtatearq； nugnisintu magna unguerorum copra preponatununde gums quit usda tn rerri ^«u luaricus utlde locus rflcctus litmemo non hl2n“$ prouiH&gt;'tia eJitoris munemm lubnaratem f*He 儼 UtcndcmGW ad m 咿 i〃c" umabuntlinniq； unguentow confccuiam conoedr-rsr. ln&amp; kimilirerL alia hutuCmodt no sujn nacurxopa pnneipa Ester Mnubibus na*unh ,u&amp;m iLNonc accidentia： 4£ tanicn aiam hxc prudenonbus c6frn； t: Enquilhtacem elm aeiis mcrus uerotu h)v?nCTcss&lt;twi£atc his sis ms poJiute folft： f cm sen porticu巧:ml uuks quoy phmmiad mend止 rdpiaunc ut dr ibuUn^s tn hyemecilrsiat &amp; in sstare 叫然。frige re uMnrurfquirtm dhidconlequitur n&amp;n abædiGci»)ns fenRaa facti g umbns qur a baG cxcidunt Kowlizni^citur.Ignis similiter narura epusestnece{fanum:quefn 中费 si aeddens^uadaam fumusc^sequit. Q«t ramen est quando non paruam artulituulnarcmJntcrdm enim non tgneUfumo aduenoim hcstium sign, firamus. Tails tano enam in Edipfibus dm pared aux foktn .ttque lunam conscquticur:&amp; ant fnortit regum aut utbiG dHobnoncs pnjd&amp;ikus signa (b,«it afiene- Lctrus ucto circulus ftelku habetnus fubscannx cuiusaeterz.Cuiuj m Qulam &#91;uts ciiflsiahs fnno tamrn nrghgiitfeddihgenKrquHnrit phtlofophin rex :pu rant enim ^kr^te mcundillimam rempftTeipf 如 efte fcifflciam, Sicur igicur fol &amp; lima crte»&lt;|j(Wl® per prout&lt;i«nim &amp;ct&lt; funnsic profc&amp;o cdesha om fa Quis nos nauiram arq； uirtur«n
 
-图6.07:尼古拉斯•简森，为尤西比乌斯创作的字型，《福音护教论》，1470年,
+![图 6.07](chapter-06-p022-f6-07-01.jpg)
+
+**图 6.07** · 原 PDF 第 22 页 · 跨栏
+
+*原书图注首行（文字层转写）：尼古拉斯•简森，为尤西比乌斯创作的字型，《福音护教论》，1470年,*
 
 版权信息：The Art Archive/Alamy
 
@@ -2304,11 +2344,13 @@ Praeparatione )制作了被一些学者认为是有史以
 
 白后变得简洁干净，不似之前充斥着装饰元素。
 
-122 成功应用印刷手段推广经典文学读物的威
+成功应用印刷手段推广经典文学读物的威 122
 
 尼斯印刷大亨阿尔都斯•马努蒂乌斯(Aldus
 
 Manutius, 1450-1515年)在将罗马字体作为出
+
+第6章 欧洲文艺复兴与奥斯曼帝国(1200—1750 )
 
 版业规范推广到德国之外地区的工作中投入了很
 
@@ -2334,11 +2376,9 @@ Manutius, 1450-1515年)在将罗马字体作为出
 
 著名诗人但丁 •阿利吉耶里(Dante Alghieri)的
 
-第6章 欧洲文艺复兴与奥斯曼帝国(1200—1750 ) 136
+136
 
 ## PDF p. 23
-
-[查看此页原图](chapter-06-p021-024.jpg)
 
 《神曲》(Divina Commedia )。
 
@@ -2376,6 +2416,16 @@ roCunenichwh
 
 *
 
+![图 6.08](chapter-06-p023-f6-08-01.jpg)
+
+**图 6.08** · 原 PDF 第 23 页 · 左栏
+
+*原书图注首行（文字层转写）：阿尔都斯•马努蒂乌斯，《寻爱绮梦》，1499年。*
+
+版权信息：Beinecke Rare Book and Manuscript Library, Yale University
+
+137
+
 款罗马字体，其中一种用于阿尔丁出版社的重
 
 要图书，如文艺复兴时期作家弗兰西斯科•克
@@ -2402,11 +2452,11 @@ roCunenichwh
 
 Augustus )的一句格言"愈急愈缓"(semper
 
-吁vs 、 W
+W 吁vs 、
 
-EL $^3yENTE EAg。nomæomiraucgkoso 出曲吸Sw^akqtrouolu齢totco^&amp;gtindi^&amp;ilnMiditt^loddiK ； D fcoadui^cjdMeuctileuagaineœuancato.NeQ)eceraunfcg^|oeM PyirboeaicnoaeMuseac ApolE嵯奪&amp;沁 pu 條edaJhmtg 乎雖*. ( Lusk&amp;Usenrutkid^o^c^Lpnmo.maicabellecTiodicyuieo ^•PoF0 &lt;®«»tak#«nMo4etanti®ikdoro,函 am^agEad^nw, &amp;Lngow«jKiffiiga8pi击 nen由 afiniftranuHo. § KMh vjxjl- dcxttamiratt^tl^ouna tn^ne M«i&amp;t.d»; .' .dui oui tuua pututitojKunoaibdc regie coHock ■; a/it uno mii^bik ^r!!r«o,Lumot)&lt;^a«rKit | pc&amp;ctc,&amp;multc litre matronc 8c astantc
+EL $^3yENTE EAg。nomæomiraucgkoso 出 ； D 曲吸Sw^akqtrouolu齢totco^&amp;gtindi^&amp;ilnMiditt^loddiK fcoadui^cjdMeuctileuagaineœuancato.NeQ)eceraunfcg^|oeM PyirboeaicnoaeMuseac ApolE嵯奪&amp;沁 pu 條edaJhmtg 乎雖*. ( Lusk&amp;Usenrutkid^o^c^Lpnmo.maicabellecTiodicyuieo ^•PoF0 &lt;®«»tak#«nMo4etanti®ikdoro,函 am^agEad^nw, &amp;Lngow«jKiffiiga8pi击 nen由 afiniftranuHo. § KMh vjxjl- dcxttamiratt^tl^ouna tn^ne M«i&amp;t.d»; .' .dui oui tuua pututitojKunoaibdc regie coHock ■; a/it uno mii^bik ^r!!r«o,Lumot)&lt;^a«rKit | pc&amp;ctc,&amp;multc litre matronc 8c astantc
 
-NympheD^b quail utntude luoum 仙tnunub,&amp;dc!M， '：
+'： NympheD^b quail utntude luoum 仙tnunub,&amp;dc!M，
 
 \* *
 
@@ -2414,52 +2464,53 @@ NympheD^b quail utntude luoum 仙tnunub,&amp;dc!M， '：
 
 ISM
 
-图6.08:阿尔都斯•马努蒂乌斯，《寻爱绮梦》，1499年。
-
-版权信息：Beinecke Rare Book and Manuscript Library, Yale University
-
-137 世界设计史1
+世界设计史1
 
 ## PDF p. 24
 
-[查看此页原图](chapter-06-p021-024.jpg)
+Oc pnncipij^ p sc nonsir pmo vc vittmi/
 
-Oc pnncipij^ p sc nonsir pmo vc vittmi/ tiottldvscamncjcm.
+Liircms dkuius rg 116 dl.C Lurca est
 
-Orisonios ortdosonius omt"onhi6
+tiottldvscamncjcm.
 
-IdsrnomLlor
-
-图6.09:艾哈德•拉特多特，为欧几里得《几何原理》设计，1482年。
-
-版权信息：Beinecke Rare Book and Manuscript Library, Yale University
-
-Liircms dkuius rg 116 dl.C Lurca est Idgirndo line launniinccui^ quidc cy/ trciH^.ucs fr onopucta. Guinea rccra c ab vno pucto ad aim brcullUina cxrc/ ho i crircuncarcc Inas vmiqzco^rcct
-
-「tcii6.CL£&gt;i】血心 t q lSglmclinL 2 Ei niduGnii b^xnr'rcrmi qu^esurUnce. LDu^ticics plana c ab vim lined ad。/ I 心 CvElio i c&#93;«rcMistc§ Inns rcapits S2^l§ultts pl^nusc vuLru lmc^ru 址/ fcrnut?9rjau6^nar expilio c liip tup/ tivie applkatioq5 no oirccra. C^nodoaut airgnlum pcmcc rue hnec recce nrttiliii。gngnliis 12ms. L L2n recta Unca !uj)rata Ikrcrit&amp;uoq^an^uli 直mbiq5 fiicrir cjlcGE。乎 Mpqzrcct^crir LLmcaqz lincc hipRas cicmiiipthu ppaidicuians voaf.G2ln 守山16 to qni recto maior c 0bmiUs vrclk.LAttZnI^o mrnor re ^coacu^ppcllak.CTcrlrnl^cqvvniuicumlqzttinsc.LHKtt'a e q nnino vltanne ^tinrf.CCircuit tigura plana ynq qdan li. nea puts: 6 circilsercntHUioianin cur'mcdio piict 冊：a quo'ocs lmccrccrc ad arc自fergt毎 excurcs ribliuiccz lur cquglcs. Lr t)ic qii!求 pGcFGtrii efrdili 比.CQigniercr araih t hnca recta que 饵 ci^cairr Aliens exrrciin^rc^zluas c»rcutcrenc appticans cRi而 i oho media vmlcilr.CDelmclrculus Mi§nra plana “q/ niccro circuit q mcdicrare clrcutercirttcotcncg.L Morno circa/ U c si511rq plana recti linca -r parte em u serene pterg： kmiarav I。qmc!c out n^ior guc iiiinm. Ll^ccnllttcc figure Int q i ccns li， ncis corttlcnk quIrS quedj mlkircrc q rrtb*rcQis hncis： quedA quadnlaccrcq qmor rcmslulcis. qd.i inkiHrcrc que plunbns ^quamsr rcctiGlmdacoimnenr.飘 ^l^nr^ru ml；nci-aru:aha ell cna»suluLbns tna krera cqiulta^ha mgHgulrrsvnodns cqka htau Alla trianWlns ran iiicqnoliuni larcru.豊)3^ mmi aha fslonhosontuzvnnJ.rctriiinangnlum t?abcttS.Dllac2m b【总 3】叩】疝6口々】| obniliiin jn^nhiin babews，知】3 dt 5150111 nnnru qua trcsansnli !unr.icutt.L^lAiraru ante qiudnhtcrar Allacst ^clramm quod dl cquil^ra'u arq;rccMttZutu. Almelt rm■婚m『ion夕：6 dt fignra『久【加由1仞 Ned cquilaraa non eft
-
-LU?a tit bdnnrayin： que cilcqinkircrj :化d ren911Km 3 non M.
+Idgirndo line launniinccui^ quidc cy/ trciH^.ucs fr onopucta. Guinea rccra c ab vno pucto ad aim brcullUina cxrc/ ho i crircuncarcc Inas vmiqzco^rcct
 
 0tmM$
 
+「tcii6.CL£&gt;i】血心 t q lSglmclinL 2 Ei niduGnii b^xnr'rcrmi qu^esurUnce. LDu^ticics plana c ab vim lined ad。/ I 心 CvElio i c&#93;«rcMistc§ Inns rcapits S2^l§ultts pl^nusc vuLru lmc^ru 址/ fcrnut?9rjau6^nar expilio c liip tup/ tivie applkatioq5 no oirccra. C^nodoaut airgnlum pcmcc rue hnec recce nrttiliii。gngnliis 12ms. L L2n recta Unca !uj)rata Ikrcrit&amp;uoq^an^uli 直mbiq5 fiicrir cjlcGE。乎 Mpqzrcct^crir
+
 ©rSue
+
+LLmcaqz lincc hipRas cicmiiipthu ppaidicuians voaf.G2ln 守山16 to qni recto maior c 0bmiUs vrclk.LAttZnI^o mrnor re ^coacu^ppcllak.CTcrlrnl^cqvvniuicumlqzttinsc.LHKtt'a e q nnino vltanne ^tinrf.CCircuit tigura plana ynq qdan li. nea puts: 6 circilsercntHUioianin cur'mcdio piict 冊：a quo'ocs lmccrccrc ad arc自fergt毎 excurcs ribliuiccz lur cquglcs. Lr t)ic qii!求 pGcFGtrii efrdili 比.CQigniercr araih t hnca recta que 饵 ci^cairr Aliens exrrciin^rc^zluas c»rcutcrenc appticans cRi而 i oho media vmlcilr.CDelmclrculus Mi§nra plana “q/
+
+IdsrnomLlor
+
+niccro circuit q mcdicrare clrcutercirttcotcncg.L Morno circa/ U c si511rq plana recti linca -r parte em u serene pterg： kmiarav I。qmc!c out n^ior guc iiiinm. Ll^ccnllttcc figure Int q i ccns li， ncis corttlcnk quIrS quedj mlkircrc q rrtb*rcQis hncis： quedA
 
 ElcHiu latter
 
-第6章 欧洲文艺复兴与奥斯曼帝国(1200-1750) 138
+quadnlaccrcq qmor rcmslulcis. qd.i inkiHrcrc que plunbns ^quamsr rcctiGlmdacoimnenr.飘 ^l^nr^ru ml；nci-aru:aha ell cna»suluLbns tna krera cqiulta^ha mgHgulrrsvnodns
 
-### 页图 25–28
+Orisonios ortdosonius omt"onhi6
 
-<details>
-<summary>展开原书页图（PDF p. 25–28）</summary>
+cqka htau Alla trianWlns ran iiicqnoliuni larcru.豊)3^ mmi aha fslonhosontuzvnnJ.rctriiinangnlum t?abcttS.Dllac2m b【总 3】叩】疝6口々】| obniliiin jn^nhiin babews，知】3 dt 5150111 nnnru qua trcsansnli !unr.icutt.L^lAiraru ante qiudnhtcrar Allacst ^clramm quod dl cquil^ra'u arq;rccMttZutu. Almelt rm■婚m『ion夕：6 dt fignra『久【加由1仞 Ned cquilaraa non eft
 
-[![原书扫描页 25–28](chapter-06-p025-028.jpg)](chapter-06-p025-028.jpg)
+LU?a tit bdnnrayin： que cilcqinkircrj :化d ren911Km 3 non M.
 
-</details>
+![图 6.09](chapter-06-p024-f6-09-01.jpg)
+
+**图 6.09** · 原 PDF 第 24 页 · 跨栏
+
+*原书图注首行（文字层转写）：艾哈德•拉特多特，为欧几里得《几何原理》设计，1482年。*
+
+版权信息：Beinecke Rare Book and Manuscript Library, Yale University
+
+第6章 欧洲文艺复兴与奥斯曼帝国(1200-1750)
+
+138
 
 ## PDF p. 25
-
-[查看此页原图](chapter-06-p025-028.jpg)
 
 festina lente),并用一个圆形来表示永恒，用海
 
@@ -2523,6 +2574,8 @@ festina lente),并用一个圆形来表示永恒，用海
 
 Geometria ) 一书中(图6.09 )。他还创作了第
 
+139
+
 一份已知的字体样表，并于1486年回到奥格斯
 
 堡后公开发行。表中列举了圆形字体的十种字号、
@@ -2583,23 +2636,11 @@ Estienne,约 1470—1520 年)。1503 年，他在
 
 个目的：第一，他提出了一些形象符号，如重音、
 
-139 世界设计史1
+世界设计史1
 
 ## PDF p. 26
 
-[查看此页原图](chapter-06-p025-028.jpg)
-
 S TIERS 11VR"
-
-titceJxquint pi
-
-,-c requierta c mesqtieiay 电___ du C5npMelf estw ufts.
-
-d£nta,ilzse&gt;nb&lt;au&lt;
-
-Eire Is
-
-gnat nusnoi'a «p» namitwlaw» wy pout K»tMnur^« i1 y oi sSqai,
 
 pai8i»n»QJKVJ&lt;lon Qk tfpaee irqiu/e c syihbt,妬 &amp;ctnm eO ^ciltstirinMcntbKn drrtpin&gt;&lt;M a txe tfa » Qji』 it.Etn»tez&lt;nciM«xsu&gt;
 
@@ -2609,12 +2650,6 @@ Ubenedidicn,
 
 pfnsjBotez
 
-que&amp;t M»rtiaran Capd *iii ru lingua ml pAtc eon
-
-I pronunc« de k langue fusant sttui^&gt;t&amp; son rt&gt;nflam ipetie： meat, Quit les duent&amp;ddpurt luog coutre laulne, auant qmR fawr«nx&gt;r=
-
-Rlror gall” Art
-
 &amp;««軍中 Jtttre Q.eftl«E3tinefai&amp;&amp; …宣承司法爲驚
 
 O^^tAc^wlx qai p&lt;»ic^-&gt;-
@@ -2623,31 +2658,11 @@ iv«V&gt;«,!^i^^.c. d««^*3 dobiensp*
 
 teat ^trt»u,e &#91;c V ^&lt;u
 
-FEvrj L 也
+![图 6.10](chapter-06-p026-f6-10-01.jpg)
 
-nnœictt tatlbi" - tnaks IC sLkr btenprooruccr.
+**图 6.10** · 原 PDF 第 26 页 · 左栏
 
-工E TIERS tlVRE,
-
-Atonic
-
-《8 : I
-
-tera camtia,l.cEtrc -E«c,Lctllcq hsduais ptoiwncWk, quauiila dtt ； m £a premiere Saryrt. +川 ,,Sons hie de n»o can ma, Liam. XT' L«A a dire. M l«i« tmme, tcsoitecn •+ . ctft endroict cy, du吵 coste du nez.寻一，^)*^______X. Qnat vng homie eft &lt;n ir&lt;^ ou redu - i .________________ &#93; pie,ou couiuwc,^ Lr quildl&lt;lcqlq M ，瓦 &lt;rr&gt;&gt;-^&gt;i itnre. CeS»die, exasp««. T\W ： «t«, pourcc ^uil ne (caanxi dJtt vne T I * doukc pifollCjinaaroarealpte, gnc« + 十 g &amp; plain，d“ Icttrea &amp;tiu ftnduu —^-H^P-, | , I id^wdlrslett：es&lt;untRR.i*pet8&lt; &amp; 1 ' 1 ^pranent pronunrees. Et peur outer «Ke ruleafpcritr, 1c* A nrient Lstuu dcripuoicnr &amp; pronun«ousnt bicn louuant S, pout R.cn rd: »amr e&lt;mk K. 痴t Valerius,&amp; Finius;dtC*nci ValentKtfC FuIw.QtiuKiltanfli di tdrnoiitg Qptoiilij 0 g Pronin lutrcdcle*iast&amp;utiGsda"Dsotaire,au#cild%Sed&amp;qoftTS&amp;s
-
-cafib*««« ttSlwat.Navt V^cSj at Pain m Valerias； Furfofq ： venw
-
-；3 Arbo-sLabo^VapoSjaiJ Clamasfr^sfitnuiu. Festusci M »uK ng diftnEaiafi.S-&lt;?ioa&lt;praR..fepe»tttiipipoluei»it.wMMfib*, Me
-
-•&gt; iioHbus, Lastinn,¥esiis.p&gt;« Maionb^jMdiMtbSl-Mbui, ycH|«Xa&lt;yidle Menfiin
-
-pnunctreft amoutdhuy en nbuitant en Bourges, &lt;i®i ie Ba* rue
-
-：nobk CitedePJn^quarpoajR.bienSmnxyestproaunccS. .C" e k &amp; &amp;«】ES VS, MARJ/L 函门口“ 1 ER VS. M m lieu de dir&lt; «o rSmZ«m&lt;« du PtcmsliufedeEncuift'leViigat, Vngfl*. it caiiiianifeSaidquomiMuictcl。，IkpjonuntCTt aba(mcmeH-
-
-Efreuue dauanrace 1« aukrts NaliotM qoi ptoaaicait le R. Ie*1, Maflon l4s ManseaiiU, l« Htcto "' ” 5&gt;auecR.cSifi vouloteni &lt;tir
-
-图6.10:杰弗里•托里，《鲜花遍野》，1529年。
+*原书图注首行（文字层转写）：杰弗里•托里，《鲜花遍野》，1529年。*
 
 版权信息：Beinecke Rare Book and Manuscript Library, Yale University
 
@@ -2677,6 +2692,54 @@ Efreuue dauanrace 1« aukrts NaliotM qoi ptoaaicait le R. Ie*1, Maflon l4s Manse
 
 计师和雕刻师中，克劳德•加拉蒙蒂(Claude
 
+第6章 欧洲文艺复兴与奥斯曼帝国(1200—1750)
+
+工E TIERS tlVRE,
+
+FEvrj L 也
+
+,-c requierta c mesqtieiay 电___ du C5npMelf estw ufts.
+
+que&amp;t M»rtiaran Capd
+
+Atonic
+
+*iii ru lingua ml pAtc eon
+
+I pronunc« de k langue fusant sttui^&gt;t&amp; son rt&gt;nflam ipetie： meat, Quit les duent&amp;ddpurt luog coutre laulne, auant qmR fawr«nx&gt;r=
+
+Rlror gall” Art
+
+d£nta,ilzse&gt;nb&lt;au&lt;
+
+《8 : I
+
+Eire Is
+
+tera camtia,l.cEtrc -E«c,Lctllcq hsduais ptoiwncWk, quauiila dtt ； +川 m £a premiere Saryrt. ,,Sons hie de n»o can ma, Liam. L«A a dire. M l«i« tmme, tcsoitecn •+ . XT' ctft endroict cy, du吵 coste du nez.寻一，^)*^______X. Qnat vng homie eft &lt;n ir&lt;^ ou redu - i .________________ &#93; ，瓦 M &lt;rr&gt;&gt;-^&gt;i itnre. CeS»die, exasp««. T\W ： pie,ou couiuwc,^ Lr quildl&lt;lcqlq «t«, pourcc ^uil ne (caanxi dJtt vne T * I | , I doukc pifollCjinaaroarealpte, gnc« + 十 g &amp; plain，d“ Icttrea &amp;tiu ftnduu —^-H^P-, id^wdlrslett：es&lt;untRR.i*pet8&lt; &amp; 1 ' 1 ^pranent pronunrees. Et peur outer «Ke ruleafpcritr, 1c* A nrient Lstuu dcripuoicnr &amp; pronun«ousnt bicn louuant S, pout R.cn rd: »amr e&lt;mk K. 痴t Valerius,&amp; Finius;dtC*nci ValentKtfC FuIw.QtiuKiltanfli di tdrnoiitg Qptoiilij 0 g Pronin lutrcdcle*iast&amp;utiGsda"Dsotaire,au#cild%Sed&amp;qoftTS&amp;s
+
+cafib*««« ttSlwat.Navt V^cSj at Pain m Valerias； Furfofq ： venw
+
+；3 Arbo-sLabo^VapoSjaiJ Clamasfr^sfitnuiu. Festusci M »uK ng diftnEaiafi.S-&lt;?ioa&lt;praR..fepe»tttiipipoluei»it.wMMfib*, Me
+
+•&gt; iioHbus, Lastinn,¥esiis.p&gt;« Maionb^jMdiMtbSl-Mbui, ycH|«Xa&lt;yidle Menfiin
+
+pnunctreft amoutdhuy en nbuitant en Bourges, &lt;i®i ie Ba* rue
+
+：nobk CitedePJn^quarpoajR.bienSmnxyestproaunccS. .C" e k &amp; &amp;«】ES VS, MARJ/L 函门口“ 1 ER VS. M m lieu de dir&lt; «o rSmZ«m&lt;« du PtcmsliufedeEncuift'leViigat, Vngfl*. it caiiiianifeSaidquomiMuictcl。，IkpjonuntCTt aba(mcmeH-
+
+gnat nusnoi'a «p» namitwlaw»
+
+nnœictt tatlbi" - tnaks IC
+
+wy pout K»tMnur^« i1 y oi sSqai,
+
+sLkr btenprooruccr.
+
+titceJxquint pi
+
+Efreuue dauanrace 1« aukrts NaliotM qoi ptoaaicait le R. Ie*1, Maflon l4s ManseaiiU, l« Htcto "' ” 5&gt;auecR.cSifi vouloteni &lt;tir
+
 Garamond,约1490—1561年)是一位师从杰弗
 
 里・托里的独立印刷匠。加拉蒙蒂的第一份委托
@@ -2703,17 +2766,21 @@ Garamond,约1490—1561年)是一位师从杰弗
 
 称的法国图书设计风格做出了贡献(图6.11 ) o
 
-第6章 欧洲文艺复兴与奥斯曼帝国(1200—1750) 140
+140
 
 ## PDF p. 27
-
-[查看此页原图](chapter-06-p025-028.jpg)
 
 OPPIANI DE VENATIONE
 
 LIBER 5 E CVNDVS.
 
-朗 141。痴 prolespedibus nitidipimd Ph— 齒 V"“ CUm P，% “4$ mijja〃A duraSy 期 fdjcia cuicin^t ftauos aurata capillos: D" mihi 渺 primus per inbo^ita tef^uafirarum H eroumue hominumue i“〃 exercuit dries ? C entauri^criidelegenu^^rolefijue bifbrmis^ V entofa Pholoes^cli^is 〃rr爲夕〃c 丫ec协y林龙、 P omntofi homines ad，〃加Aos ufque^fed ultra C ornipedumformas immania terga figurant, V enandi ingenue artes reperipeferuntar. I nter monales prim以m auricomo Io〃e cretin P erfet^^uigladio ceruicem Gorgonis haujit. P rapetibusfq优ide9npennis abreptu^ 加〃〃加$,
+朗
+
+141。痴 prolespedibus nitidipimd Ph—
+
+齒
+
+V"“ CUm P，% “4$ mijja〃A duraSy 期 fdjcia cuicin^t ftauos aurata capillos: D" mihi 渺 primus per inbo^ita tef^uafirarum H eroumue hominumue i“〃 exercuit dries ? C entauri^criidelegenu^^rolefijue bifbrmis^ V entofa Pholoes^cli^is 〃rr爲夕〃c 丫ec协y林龙、 P omntofi homines ad，〃加Aos ufque^fed ultra C ornipedumformas immania terga figurant, V enandi ingenue artes reperipeferuntar. I nter monales prim以m auricomo Io〃e cretin P erfet^^uigladio ceruicem Gorgonis haujit. P rapetibusfq优ide9npennis abreptu^ 加〃〃加$,
 
 A Idtispedihus capras capiebat agrefhs》 E t thods3 cevuosy oiryge^ damafque&gt; lupofque,
 
@@ -2725,15 +2792,17 @@ Sana canumgenera in mawortia bellaferarum Armanis cradaqaeferox certandopaUflra,
 
 D»
 
-图6.11:加拉蒙蒂字体，《欧帕尼的书之四》(Oppiani De venatione libri IHI) , 1555年。
+![图 6.11](chapter-06-p027-f6-11-01.jpg)
+
+**图 6.11** · 原 PDF 第 27 页 · 跨栏
+
+*原书图注首行（文字层转写）：加拉蒙蒂字体，《欧帕尼的书之四》(Oppiani De venatione libri IHI) , 1555年。*
 
 版权信息：Courtesy The Newberry Library, Chicago, Call Number: Case Y 642 .0635
 
 141
 
 ## PDF p. 28
-
-[查看此页原图](chapter-06-p025-028.jpg)
 
 即便路易十四在艺术领域的主要工程在于规
 
@@ -2787,48 +2856,63 @@ Caxton,约1422—1491年)在比利时布鲁日
 
 爱好文学的商人，在比利时成立出版社之前曾
 
-图6.12:路易斯•西蒙纽(LouisSimonneau),皇家罗马字体字母，1695年。
+![图 6.12](chapter-06-p028-f6-12-01.jpg)
+
+**图 6.12** · 原 PDF 第 28 页 · 跨栏
+
+*原书图注首行（文字层转写）：路易斯•西蒙纽(LouisSimonneau),皇家罗马字体字母，1695年。*
 
 版权信息：Courtesy The Newberry Library, Chicago, wing_2w_14_s598_02
 
-第6章 欧洲文艺复兴与奥斯曼帝国(1200—1750) 142
+第6章 欧洲文艺复兴与奥斯曼帝国(1200—1750)
 
-### 页图 29–32
-
-<details>
-<summary>展开原书页图（PDF p. 29–32）</summary>
-
-[![原书扫描页 29–32](chapter-06-p029-032.jpg)](chapter-06-p029-032.jpg)
-
-</details>
+142
 
 ## PDF p. 29
-
-[查看此页原图](chapter-06-p029-032.jpg)
-
-拉 os trope 岬6洒外
-
-图6.13:威廉•卡克斯顿，《国际象棋游戏》(Thegame andplaye of tke chesse) , 1474年。
-
-版权信息：Courtesy The Newberry Library, Chicago, inc_9323_00
 
 5”睚 nk0 A4,
 
 )兴。延咽母4 Bgff^pid哽0吗b/曰
 
-缉或snap艮蛆I m#斗鯉¢動任&lt;m、伊杀n代代 &lt; V期碗欢碎遇noi/ni bufte爲由* "味
+缉或snap艮蛆I m#斗鯉¢動任&lt;m、伊杀n代代 V期碗欢碎遇noi/ni bufte爲由* "味
+
+&lt;
 
 4^vm% W«^ goi^f Bp 批画/&amp;礁倏. •T, w^ 6p、*«*血户乖力纳》库/»断 庵還) FkJ H0/ «t«r «»KeH 狼&amp; wHp ch«n)①"veptw 乡?, 遍啮t. vwe^JBui f^tti^ 筍《叨拥向可《A?辰 albite ty&lt; «mp«v«e QCtto/Xb^ic^e bits do (T« §G m«fi«r 代m;qw 产&amp; as mo毋&lt; as He nnZM not 而伊* ty &amp; vepvmidr ant &lt;°吗限 of §片拥 t^ W^fi abc，fowftpmt a 角pc 丐 Vabildnir H«,trvos natmbg d-mCmttobac^a &#91;。加 may 1*H^ 3m ■向ea•践用 cnwff^atOcbpbe tv 联M^ia 向tr・ &amp;冊期 H«H&gt;»derty vieaeo / 右&amp; gas hit tv 血 «^dem&gt;artvch«tzc&gt;-derr?6lrde»chaLni«i cnikBulftc* 2k«t-Lv« of「晔 amdiaoq as Was Qtg/N唸 ri^f N»«T «^emSkbra«r? rvas kM vnto His fnter 皿痴血》 t»nosi&gt;r/rvHteH&lt; oy a txme 如o电 3 例 Me Hr shoe 4»' 妬好 »n«y of CoS豳冊&lt;/ ^k« as moc^c 吨吸t
 
-crate not 修依 飢府 胸 bwm« Hat 电 Hat? vremrdx oy a «^奥 ante &amp; fvrgvteq yit 年^« ae it is 比掘砲苗吸- AE m&gt; 母* 8s»K 0f Mnpeæ /Xh»t*r chis K^Kr 帙叫 EnEm«vdacH rvas thisgameant? pQ/of ”/ 巧如^ fvU«deq/W«rvc^isHaL(bm«rn«yrv«nr/ttzat It»&lt;X» fv««-ey »y H« txm&lt; of «h&lt; va«r»^ll&lt;s a f»«A 二 ： ^fttt^aiienotfoo #rt•歩epQyc auytv gqQjSof 纷€ia^e&lt;0 wbvotnttxet^tgtet^ sa^ &lt;m&amp;te^artg.
+crate not 修依 飢府 胸 bwm« Hat 电 Hat? vremrdx oy a «^奥 ante &amp; fvrgvteq yit 年^« ae it is 比掘砲苗吸- AE m&gt; 母* 8s»K 0f Mnpeæ /Xh»t*r chis K^Kr 帙叫 EnEm«vdacH rvas thisgameant? pQ/of ”/ 巧如^
 
-TH»Law«»Ar H« - - 一加 Fvas the most vettomLtzx V/ 2(nbi after Mat/arm «Sis &#93;rf»catt29咏誕 Q
+岬6洒外
 
-143 世界设计史1
+fvU«deq/W«rvc^isHaL(bm«rn«yrv«nr/ttzat It»&lt;X» fv««-ey »y H« txm&lt; of «h&lt; va«r»^ll&lt;s a f»«A 二 ：
+
+拉 os trope
+
+^fttt^aiienotfoo #rt•歩epQyc auytv gqQjSof
+
+TH»Law«»Ar H« -
+
+\- 一
+
+纷€ia^e&lt;0 wbvotnttxet^tgtet^ sa^ &lt;m&amp;te^artg.
+
+&#93;rf»catt29咏誕 Q
+
+加 Fvas the most vettomLtzx V/ 2(nbi after Mat/arm «Sis
+
+![图 6.13](chapter-06-p029-f6-13-01.jpg)
+
+**图 6.13** · 原 PDF 第 29 页 · 跨栏
+
+*原书图注首行（文字层转写）：威廉•卡克斯顿，《国际象棋游戏》(Thegame andplaye of tke chesse) , 1474年。*
+
+版权信息：Courtesy The Newberry Library, Chicago, inc_9323_00
+
+143
+
+世界设计史1
 
 ## PDF p. 30
-
-[查看此页原图](chapter-06-p029-032.jpg)
 
 在德国学习印刷技术。为了这本书，他与一位
 
@@ -2856,7 +2940,7 @@ TH»Law«»Ar H« - - 一加 Fvas the most vettomLtzx V/ 2(nbi after Mat/arm «S
 
 近一百本图书包括英国中世纪文学中最优秀的作
 
-品— -乔叟的《坎特伯雷故事集》(Canterbury
+-乔叟的《坎特伯雷故事集》(Canterbury 品—
 
 Q/es)和《特洛伊罗斯与克丽西达》(Troilus
 
@@ -2889,6 +2973,8 @@ dfArthur) o 在威廉・卡斯隆(William Caslon )
 经典文献与其他作品也都完美出版。普拉丁展现
 
 了在宏伟的工程目标中，学者印刷匠是如何应用
+
+第6章 欧洲文艺复兴与奥斯曼帝国( 1200—1750)
 
 高标准印刷技术来实现自己传播知识的愿望，
 
@@ -2954,11 +3040,9 @@ van Dyck, 1601—1672年),他的设计帮助荷兰
 
 森(Anton Janson)手中。
 
-第6章 欧洲文艺复兴与奥斯曼帝国( 1200—1750) 144
+144
 
 ## PDF p. 31
-
-[查看此页原图](chapter-06-p029-032.jpg)
 
 13« 西班牙
 
@@ -3017,6 +3101,8 @@ Garton,生卒年不详）据说移居到了意大利的卡
 的评论，嘉顿在书中运用了一种西班牙系犹太人
 
 的行书字体，看起来较德系犹太人的方形字体更
+
+145
 
 为流畅。在之后出版的图书中，若一页上出现了
 
@@ -3082,11 +3168,9 @@ Cusi,生卒年不详）、从德国迁到那不勒斯的约
 
 来文字体，字面意思为"为妇女提供可理解的一
 
-145 世界设计史1
+世界设计史1
 
 ## PDF p. 32
-
-[查看此页原图](chapter-06-p029-032.jpg)
 
 些东西":人们用它来印制一些为妇女提供的意
 
@@ -3108,7 +3192,7 @@ Cusi,生卒年不详）、从德国迁到那不勒斯的约
 
 典文学以及16世纪早期宗教改革中宣传挑战教
 
-131 义的观念都至关重要。对于能够阅读识字的人来
+义的观念都至关重要。对于能够阅读识字的人来 131
 
 说，书籍越来越多了。
 
@@ -3147,6 +3231,8 @@ Cusi,生卒年不详）、从德国迁到那不勒斯的约
 模，并用于牛津大学出版社的出版工作，随后英
 
 国印刷标准提升到了相当高的程度。铸模雕刻师
+
+第6章 欧洲文艺复兴与奥斯曼帝国(1200-1750)
 
 德克,沃斯肯斯(Dirk Vbskens,生卒年不详)
 
@@ -3208,20 +3294,9 @@ Relation oder Zeitung)在德国的沃尔芬比特尔
 
 最强大的国家之一，部分原因是因统治者在战争
 
-第6章 欧洲文艺复兴与奥斯曼帝国(1200-1750) 146
-
-### 页图 33–36
-
-<details>
-<summary>展开原书页图（PDF p. 33–36）</summary>
-
-[![原书扫描页 33–36](chapter-06-p033-036.jpg)](chapter-06-p033-036.jpg)
-
-</details>
+146
 
 ## PDF p. 33
-
-[查看此页原图](chapter-06-p033-036.jpg)
 
 和武力征服中投入了大量资源。在其巅峰时期，
 
@@ -3287,6 +3362,8 @@ n）成了穆斯林世界最强大的君主。他的野心不
 
 部持续遭受迫害的犹太人。由于供养军队的庞大
 
+147
+
 开支，穆罕默德在国家经济基础建设上的成就有
 
 限。不幸的是，他身边没有一位像科博特一样的
@@ -3351,11 +3428,9 @@ n）成了穆斯林世界最强大的君主。他的野心不
 
 1520-1566年，又称苏莱曼大帝）漫长的统治
 
-147 世界设计史1
+世界设计史1
 
 ## PDF p. 34
-
-[查看此页原图](chapter-06-p033-036.jpg)
 
 时期内，帝国达到了规模的顶峰。在此期间，奥
 
@@ -3421,6 +3496,8 @@ n）成了穆斯林世界最强大的君主。他的野心不
 
 位名叫沙阿-库鲁(Sah Kulu,生卒年不详)的
 
+第6章 欧洲文艺复兴与奥斯曼帝国(1200-1750)
+
 画家创造。1520年左右，他进入了画室，1545
 
 年成为首席画师，并在那里工作到了 1555年左
@@ -3455,15 +3532,17 @@ n）成了穆斯林世界最强大的君主。他的野心不
 
 陶瓷竞争。在沙阿♦库鲁时代，尽管伊兹尼克陶
 
-图6.14：伊兹尼克瓷碗，土耳其，16世纪。
+![图 6.14](chapter-06-p034-f6-14-01.jpg)
+
+**图 6.14** · 原 PDF 第 34 页 · 右栏
+
+*原书图注首行（文字层转写）：伊兹尼克瓷碗，土耳其，16世纪。*
 
 版权信息：De Agostini/Getty Images
 
-第6章 欧洲文艺复兴与奥斯曼帝国(1200-1750) 148
+148
 
 ## PDF p. 35
-
-[查看此页原图](chapter-06-p033-036.jpg)
 
 工创造出了 一种与皇家装饰工完全不同的风格，
 
@@ -3507,6 +3586,26 @@ Rococo ）风格取代了 16和17世纪中经典的奥斯
 
 金属工艺
 
+奥斯曼帝国在巴尔干半岛上的武力征服为其
+
+带来了丰富的珍稀金属资源和精通金属加工的工
+
+匠。击败马木路克所得的战利品与之类似，特别
+
+是六角油灯上面的压模装饰和凹雕技术。到了
+
+16世纪中期，奥斯曼帝国的金工们形成了自己
+
+的风格。一种叫作“murassa"（珍贵宝石装饰）
+
+的物件代表了这种风格。工匠运用镶嵌技术将价
+
+值连城的宝石嵌在宝剑、匕首、书籍以及陶器和
+
+水晶的表面上。
+
+149
+
 火盆是普通百姓和贵族都要使用的一件金属
 
 制品，它是由铜、黄铜或其他金属材质制成的小
@@ -3547,33 +3646,19 @@ Rococo ）风格取代了 16和17世纪中经典的奥斯
 
 6.15）o这种刀剑的经典外形在巴耶济德和苏莱
 
-奥斯曼帝国在巴尔干半岛上的武力征服为其
+![图 6.15](chapter-06-p035-f6-15-01.jpg)
 
-带来了丰富的珍稀金属资源和精通金属加工的工
+**图 6.15** · 原 PDF 第 35 页 · 右栏
 
-匠。击败马木路克所得的战利品与之类似，特别
+*原书图注首行（文字层转写）：亚塔安弯刀(Yatagan),出自苏莱曼大帝宫廷。*
 
-是六角油灯上面的压模装饰和凹雕技术。到了
-
-16世纪中期，奥斯曼帝国的金工们形成了自己
-
-的风格。一种叫作“murassa"（珍贵宝石装饰）
-
-的物件代表了这种风格。工匠运用镶嵌技术将价
-
-值连城的宝石嵌在宝剑、匕首、书籍以及陶器和
-
-水晶的表面上。
-
-图6.15:亚塔安弯刀(Yatagan),出自苏莱曼大帝宫廷。 版权信 息：ITie Metropolitan Museum of Art, Purchase, Lih
+版权信 息：ITie Metropolitan Museum of Art, Purchase, Lih
 
 Acheson Wallace Gift, 1993 (1993.14)
 
-149 世界设计史1
+世界设计史1
 
 ## PDF p. 36
-
-[查看此页原图](chapter-06-p033-036.jpg)
 
 曼一世统治时期形成，并且变得更短、更直。工
 
@@ -3603,6 +3688,16 @@ Acheson Wallace Gift, 1993 (1993.14)
 
 匈牙利加农炮工匠奥班（Orban,出生年不详一
 
+![图 6.16](chapter-06-p036-f6-16-01.jpg)
+
+**图 6.16** · 原 PDF 第 36 页 · 左栏
+
+*原书图注首行（文字层转写）：地中海轻帆船，君士坦丁堡，1877。*
+
+版权信息：Alamy
+
+第6章 欧洲文艺复兴与奥斯曼帝国（1200—1750）
+
 1453年）铸造了这门大炮，他效忠于穆罕默德
 
 -世。奥班制造的这门炮和其他较小的大炮帮助
@@ -3631,24 +3726,9 @@ Acheson Wallace Gift, 1993 (1993.14)
 
 地中海轻帆船是一种在伊斯坦布尔最常见的船
 
-图6.16:地中海轻帆船，君士坦丁堡，1877。
-
-版权信息：Alamy
-
-第6章 欧洲文艺复兴与奥斯曼帝国（1200—1750） 150
-
-### 页图 37–40
-
-<details>
-<summary>展开原书页图（PDF p. 37–40）</summary>
-
-[![原书扫描页 37–40](chapter-06-p037-040.jpg)](chapter-06-p037-040.jpg)
-
-</details>
+150
 
 ## PDF p. 37
-
-[查看此页原图](chapter-06-p037-040.jpg)
 
 只，它载着人们穿越金角湾(Golden Hom)和
 
@@ -3714,6 +3794,8 @@ Acheson Wallace Gift, 1993 (1993.14)
 
 般只在船体大小、桅杆数量、甲板层数以及其
 
+151
+
 他影响航行速度、灵活性和火力等因素上各不相
 
 同。苏丹•穆斯塔法三世(Sultan MustafaH )
@@ -3774,13 +3856,15 @@ Mustasimi)的作品继承和发扬了书法传统，从
 
 或其他受封徽章官员的权威。在硬币、建筑和官
 
-151 世界设计史1
+世界设计史1
 
 ## PDF p. 38
 
-[查看此页原图](chapter-06-p037-040.jpg)
+![图 6.17](chapter-06-p038-f6-17-01.jpg)
 
-图6.17:苏莱曼大帝的图格拉。
+**图 6.17** · 原 PDF 第 38 页 · 左栏
+
+*原书图注首行（文字层转写）：苏莱曼大帝的图格拉。*
 
 版权信息：The Metropolitan Museum of Art, Rogers Fund, 1938 (38.149.1)
 
@@ -3800,7 +3884,7 @@ Mustasimi)的作品继承和发扬了书法传统，从
 
 的美学倾向，即他们宁愿装饰而非简化文字。
 
-137 经过装饰绘有插画的书籍由之前提到的皇家
+经过装饰绘有插画的书籍由之前提到的皇家 137
 
 画室或穆罕默德二世期间成立的皇家画坊生产。
 
@@ -3821,6 +3905,8 @@ Mustasimi)的作品继承和发扬了书法传统，从
 风格，其代表是沙阿•库鲁引入的“saz”风格
 
 以及卡拉•梅米的花形装饰。在之后欧洲艺术形
+
+第6章 欧洲文艺复兴与奥斯曼帝国(1200…1750)
 
 式的影响下，装饰师运用阴影效果来增强画面的
 
@@ -3854,7 +3940,7 @@ Osman,生卒年不详)在任首席微型画画师期间
 
 卷史书中大部分插画的作者不可考证，他们描述
 
-了苏莱曼生平的各个方面— -加冕仪式、迎接外
+-加冕仪式、迎接外了苏莱曼生平的各个方面—
 
 国使节、围攻城池和战役。这位无名艺术家把皇
 
@@ -3886,11 +3972,9 @@ Muteferrika, 1674—1745年)设立于伊斯坦布尔
 
 只能出版非宗教内容的书籍。
 
-第6章 欧洲文艺复兴与奥斯曼帝国(1200…1750) 152
+152
 
 ## PDF p. 39
-
-[查看此页原图](chapter-06-p037-040.jpg)
 
 在穆特菲卡呈给苏丹的请愿书中，一篇标题
 
@@ -3938,7 +4022,7 @@ Muteferrika, 1674—1745年)设立于伊斯坦布尔
 
 还包括了穆特菲卡自己的一本书《国家的秩序》
 
-14() (Nizam al-Umam )。他在书中敦促苏丹和皇室
+(Nizam al-Umam )。他在书中敦促苏丹和皇室 14()
 
 借鉴欧洲的组织方式和方法改革奥斯曼军队。
 
@@ -3955,6 +4039,8 @@ Bmhe)观点的书籍。在穆特菲卡逝世后，出版
 印刷事务。
 
 奥斯曼的文件显示，穆特菲卡花费了很长时
+
+153
 
 间学习印刷技术，之后设计制作了自己的阿拉伯
 
@@ -4020,52 +4106,55 @@ Raimondi,约1536—1614年)的书法设计基础
 
 古语字母表。1592年，梅蒂奇出版社发行了一
 
-153 世界设计史1
+世界设计史1
 
 ## PDF p. 40
 
-[查看此页原图](chapter-06-p037-040.jpg)
-
-A *J &amp;匚电止1,» 加F切口吁-JlJ«a* 2*小3妬%js，4^卡口；,户上夕七- k^^^^^^^^^^^'^^V^^^H^'^f
+A *J &amp;匚电止1,» 加F切口吁-JlJ«a* 2*小3妬%js，4^卡口；,户上夕七-
 
 . *""*»^^» •*«*«■＞、 • ■
 
-图6.18:易卜技欣"穆特菲卡，《美洲大陆发现史》(Thrih-i Hind-Lgarbi) , 1732年。
+k^^^^^^^^^^^'^^V^^^H^'^f
+
+![图 6.18](chapter-06-p040-f6-18-01.jpg)
+
+**图 6.18** · 原 PDF 第 40 页 · 跨栏
+
+*原书图注首行（文字层转写）：易卜技欣"穆特菲卡，《美洲大陆发现史》(Thrih-i Hind-Lgarbi) , 1732年。*
 
 版权信息：Library of Congress
 
-第6章 欧洲文艺复兴与奥斯曼帝国(1200-1750) 154
+第6章 欧洲文艺复兴与奥斯曼帝国(1200-1750)
 
-### 页图 41–44
-
-<details>
-<summary>展开原书页图（PDF p. 41–44）</summary>
-
-[![原书扫描页 41–44](chapter-06-p041-044.jpg)](chapter-06-p041-044.jpg)
-
-</details>
+154
 
 ## PDF p. 41
 
-[查看此页原图](chapter-06-p041-044.jpg)
+A L P H A B E T V M
 
-A R A B I C V M A L P H A B E T V M
+^'?^
 
-^'?^ 吵/更上/^^3 /
+![图 6.19](chapter-06-p041-f6-19-01.jpg)
 
-Cum iicentia fupcriorum. -~— " R O M A E. In T^y^o^r^hta Aledicea.
+**图 6.19** · 原 PDF 第 41 页 · 左栏
+
+*原书图注首行（文字层转写）：《阿拉伯语字母表》，1591年。*
+
+A R A B I C V M
+
+吵/更上/^^3 /
+
+-~— " Cum iicentia fupcriorum. R O M A E. In T^y^o^r^hta Aledicea.
 
 M. D.XCh.
 
-图6.19:《阿拉伯语字母表》，1591年。
-
 版权信息：By permission of the Hill Museum &amp; Manuscript Library, Saint John3s University, Collegeville, Minnesota
 
-155 世界设计史1
+155
+
+世界设计史1
 
 ## PDF p. 42
-
-[查看此页原图](chapter-06-p041-044.jpg)
 
 份阿拉伯字模的使用说明《阿拉伯语字母表》
 
@@ -4086,26 +4175,6 @@ M. D.XCh.
 社，印制阿拉伯语礼拜仪式书籍。其所用的字模
 
 由一位希腊东正教僧侣阿布德♦阿拉*扎克希尔
-
-(Abd Allah Zakhir,生卒年不详)制作，他是一
-
-位金匠学徒。即便从没见过出版社印刷是如何运
-
-行的，他还是完成了母版的雕刻.制作了相关工
-
-具并完成了字模的雕铸。其第一份字模的字母相
-
-对粗糙，被用来印刷了 1706年的一份基督教赞
-
-美诗。之后，他放弃了最初的字模，又制作了两
-
-种新字模，两者都比最初的更吸引人，且更接近
-
-易卜拉欣•穆特菲卡之后设计的阿拉伯书法“纳
-
-什基字体"。在1706到1711年间，这个出版社
-
-印制了大概九种书。
 
 ■参考文献
 
@@ -4142,6 +4211,28 @@ da Vinci: Engineer and Architect )—书提供了关
 传》(The Autobiography of Benvenuto Cellini)
 
 提供了塞里尼在法国期间的资料；玛丽琳•斯托
+
+第6章 欧洲文艺复兴与奥斯曼帝国(1200-1750)
+
+(Abd Allah Zakhir,生卒年不详)制作，他是一
+
+位金匠学徒。即便从没见过出版社印刷是如何运
+
+行的，他还是完成了母版的雕刻.制作了相关工
+
+具并完成了字模的雕铸。其第一份字模的字母相
+
+对粗糙，被用来印刷了 1706年的一份基督教赞
+
+美诗。之后，他放弃了最初的字模，又制作了两
+
+种新字模，两者都比最初的更吸引人，且更接近
+
+易卜拉欣•穆特菲卡之后设计的阿拉伯书法“纳
+
+什基字体"。在1706到1711年间，这个出版社
+
+印制了大概九种书。
 
 克斯塔德(Marilyn Stokstad)的《艺术史》(Art
 
@@ -4181,11 +4272,9 @@ Jr.)的《西方文明中的科技，第一卷：现代工业
 
 in Western Civilization, Vol. 1: The Emergence
 
-第6章 欧洲文艺复兴与奥斯曼帝国(1200-1750) 156
+156
 
 ## PDF p. 43
-
-[查看此页原图](chapter-06-p041-044.jpg)
 
 of Modern Industrial Society, Earliest Times to
 
@@ -4248,6 +4337,8 @@ Chappell, Warren. A Short History of the
 Printed Word. New York: Knopf, 1970.
 
 Cole, Bruce. Italian Art 1250—/55。： The
+
+157
 
 Relation of Renaissance Art to Life and Society.
 
@@ -4313,11 +4404,9 @@ University Press, 1997.
 
 Yardeni, Ada. The Book of Hebrew Script:
 
-157 世界设计史1
+世界设计史1
 
 ## PDF p. 44
-
-[查看此页原图](chapter-06-p041-044.jpg)
 
 History, Palaeography, Script Styles, Calligraphy &amp;
 
@@ -4339,6 +4428,8 @@ Modem Industrial Society, Earliest Times to 1900.
 
 New York, London, Toronto: Oxford University
 
+第6章 欧洲文艺复兴与奥斯曼帝国(1200-1750)
+
 Press, 1967.
 
 论文
@@ -4357,4 +4448,4 @@ Articles/articles%206.htm ( accessed November 1,
 
 2011 ).
 
-第6章 欧洲文艺复兴与奥斯曼帝国(1200-1750) 158
+158

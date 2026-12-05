@@ -1,23 +1,10 @@
 # 第13章美国
 
-原书文件：`第13章美国.pdf` · 63 个原 PDF 物理页 · [图文来源总目录](README.md)
+原书文件：`第13章美国.pdf` · 63 个原 PDF 物理页 · [原书图文总目录](README.md)
 
-这是原书的可搜索文字层和压缩页图，不是重新排版的校勘稿。每 4 页共用一张页图，点击可放大；页图保留原版插图和原始页序。原 PDF 页码从 1 起算，与书上印刷页码不同。OCR、分栏、特殊字符和断行都可能误识，引用请以扫描图或备份原件为准。
-
-### 页图 1–4
-
-<details>
-<summary>展开原书页图（PDF p. 1–4）</summary>
-
-[![原书扫描页 1–4](chapter-13-p001-004.jpg)](chapter-13-p001-004.jpg)
-
-</details>
+按原 PDF 物理页分节。同页以原书栏序组织，图版只截取插图、封面或图表本身，放回对应图注前；图下注明原图号、原页与栏位。Markdown 的单栏流不复刻扫描页的像素坐标。文字为底本的可搜索文字层，图注转写未逐条校勘，请勿当作核准引文。
 
 ## PDF p. 1
-
-[查看此页原图](chapter-13-p001-004.jpg)
-
-> 本页无可用连续文字层（如题图页），请以原页图为准。
 
 第13章美国
 
@@ -25,9 +12,7 @@
 
 ## PDF p. 2
 
-[查看此页原图](chapter-13-p001-004.jpg)
-
-337 -简介
+-简介 337
 
 时至1850年，除夏威夷和阿拉斯加外，美
 
@@ -76,6 +61,8 @@
 通过又鼓励了大量的开拓者向西迁移，在以微薄
 
 的资金从政府购得的大片土地上耕作。除了农耕
+
+第 13 章 美国(1840—190。)
 
 的吸引外，对黄金以及矿石、木材等其他自然资
 
@@ -141,11 +128,9 @@ Fulton),但极少有人像英国人那样注重通过建
 
 断地吸取国外的风格。雕塑家霍拉肖•格里诺
 
-第 13 章 美国(1840—190。) 372
+372
 
 ## PDF p. 3
-
-[查看此页原图](chapter-13-p001-004.jpg)
 
 (Horatio Greenough, 1805—1852 年)提出了一
 
@@ -206,6 +191,8 @@ Stonecutter)的文集中，格里诺充分地表达了他
 各式各样的工具和机械，包括常见的晒衣夹、水
 
 能驱动的冷却风扇、豌豆脱壳机、肥料撒施机、
+
+373
 
 金属笔、苹果削皮器和挖核器。男人和女人被分
 
@@ -271,11 +258,9 @@ Stonecutter)的文集中，格里诺充分地表达了他
 
 小范围内接受工业并采用机器，只要这些东西能
 
-373 世界设计史1
+世界设计史1
 
 ## PDF p. 4
-
-[查看此页原图](chapter-13-p001-004.jpg)
 
 够提高他们的工作效率。
 
@@ -305,9 +290,15 @@ Stonecutter)的文集中，格里诺充分地表达了他
 
 落是家具制作的中心，而那里首要的家具制作者
 
-图13.01:佚名，震颤派座椅。
+![图 13.01](chapter-13-p004-f13-01-01.jpg)
+
+**图 13.01** · 原 PDF 第 4 页 · 左栏
+
+*原书图注首行（文字层转写）：佚名，震颤派座椅。*
 
 版权信息：Alfred Eisenstaedt/Time &amp; Use Pictures/Getty Images
+
+第 13 章 美国(1840—1900)
 
 是大卫•罗利(David Rowley, 1779—1855 年)，
 
@@ -369,20 +360,9 @@ Whitworth ) 英国一流的机床制造家；另一
 
 位是乔治•瓦利斯(GeorgeWallis )........伯明翰
 
-第 13 章 美国(1840—1900) 374
-
-### 页图 5–8
-
-<details>
-<summary>展开原书页图（PDF p. 5–8）</summary>
-
-[![原书扫描页 5–8](chapter-13-p005-008.jpg)](chapter-13-p005-008.jpg)
-
-</details>
+374
 
 ## PDF p. 5
-
-[查看此页原图](chapter-13-p005-008.jpg)
 
 公立艺术和设计学校的校长。惠特沃斯负责技术
 
@@ -448,6 +428,8 @@ T,不但要向其他国家出口，还要向英国出口。"
 
 设计。人们在问道求新时往往容易犯这样的错误。
 
+375
+
 瓦利斯将美国品位的进步描述为对欧洲时尚
 
 与欧洲风格的青睐，使人们注意到那种“近乎东
@@ -512,11 +494,9 @@ Reports of 1836)发布以来就一直为亨利*科尔
 
 在战争开始之前，美国在世界工业国中排名第四。
 
-375 世界设计史1
+世界设计史1
 
 ## PDF p. 6
-
-[查看此页原图](chapter-13-p005-008.jpg)
 
 而到了 1894年，它已成为世界领先的工业国，
 
@@ -582,6 +562,8 @@ Reports of 1836)发布以来就一直为亨利*科尔
 
 庞大的科利斯蒸汽机，由乔治•科利斯(George
 
+第 13 章 美国(1840—1900)
+
 Corliss, 1817—1888年)设计，他曾经为改进
 
 詹姆斯•瓦特(James Watt)的早期发明(图
@@ -610,17 +592,17 @@ Corliss, 1817—1888年)设计，他曾经为改进
 
 印象最深的是美国的展品，尤其是用来加工木材
 
-图13.02:乔治•科利斯，蒸汽机，费城百年博览会，1876年。
+![图 13.02](chapter-13-p006-f13-02-01.jpg)
+
+**图 13.02** · 原 PDF 第 6 页 · 右栏
+
+*原书图注首行（文字层转写）：乔治•科利斯，蒸汽机，费城百年博览会，1876年。*
 
 版权信息：Library of Congress, LC-USZ62-50697
 
-第 13 章 美国(1840—1900) 376
+376
 
 ## PDF p. 7
-
-[查看此页原图](chapter-13-p005-008.jpg)
-
-U2
 
 与金属的机器，它们是在机械厅展出的，没有混
 
@@ -647,6 +629,8 @@ Fay and Co.),展示了足以完成任何可以想见的
 判者们还是在普拉特惠特尼的机器中注意到”一
 
 种思维和修复的能力"。他们对这些机器津津乐
+
+U2
 
 道，把它们当作人类来评述，说它们"时刻准备
 
@@ -685,6 +669,8 @@ Fay and Co.),展示了足以完成任何可以想见的
 物件的做工和抛光都近于完美，但也指出其缺
 
 少原创性，并且有些附庸欧洲品位e到处都有
+
+377
 
 法国风格的痕迹，其他还有哥特复兴和文艺复
 
@@ -732,15 +718,17 @@ Company of Indianapolis )所生产的秘书办公桌(图
 
 及改良型截肢锯。假肢展品中，费城的B.弗兰
 
-图13.03：伍顿秘书办公桌，1876年。
+![图 13.03](chapter-13-p007-f13-03-01.jpg)
+
+**图 13.03** · 原 PDF 第 7 页 · 右栏
+
+*原书图注首行（文字层转写）：伍顿秘书办公桌，1876年。*
 
 版权信息：Smithsonian Libraries
 
-377 世界设计史1
+世界设计史1
 
 ## PDF p. 8
-
-[查看此页原图](chapter-13-p005-008.jpg)
 
 克•帕尔默（B. FrankPalmer,生年不详—1870年）
 
@@ -771,6 +759,18 @@ Manufacturing Company ）,厂址也在费城。怀
 特的公司号称世界最大牙科设备生产商。在百年
 
 博览会上，怀特公司展示了假牙、牙科器械、牙
+
+Internal view.
+
+![图 13.04](chapter-13-p008-f13-04-01.jpg)
+
+**图 13.04** · 原 PDF 第 8 页 · 左栏
+
+*原书图注首行（文字层转写）：弗兰克•帕尔默，假腿专利，1846年。*
+
+版权信息：Smithsonian Libraries
+
+第 13 章 美国(1840—1900)
 
 科手术椅以及被称为“口腔科电动机"的设备，
 
@@ -804,26 +804,15 @@ Manufacturing Company ）,厂址也在费城。怀
 
 PALMER'S PATENT
 
-Internal view. Internal view, Somi-flexed.
+![原书图版（图号待核）](chapter-13-p008-funk-02.jpg)
 
-图13"04:弗兰克•帕尔默，假腿专利，1846年。
+**原书图版（图号待核）** · 原 PDF 第 8 页 · 右栏
 
-版权信息：Smithsonian Libraries
+Internal view, Somi-flexed.
 
-第 13 章 美国(1840—1900) 378
-
-### 页图 9–12
-
-<details>
-<summary>展开原书页图（PDF p. 9–12）</summary>
-
-[![原书扫描页 9–12](chapter-13-p009-012.jpg)](chapter-13-p009-012.jpg)
-
-</details>
+378
 
 ## PDF p. 9
-
-[查看此页原图](chapter-13-p009-012.jpg)
 
 了初步的规模化生产的方法。他们简化了轻型车
 
@@ -887,6 +876,8 @@ Works)制造的火车机车。火车头在规格上增大了，
 
 他不断地对它们进行改进，增加新的特色，创造
 
+379
+
 新的类型。随后，一列名为"先锋号"的车厢破
 
 茧而出，它有着华贵的车垫、枝状吊灯、落地镜
@@ -915,15 +906,17 @@ Works)制造的火车机车。火车头在规格上增大了，
 
 厢了：卧铺、起居、餐车以及豪华酒店式车厢。
 
-图13.05:钧尔曼餐车车厢，招贴。
+![图 13.05](chapter-13-p009-f13-05-01.jpg)
+
+**图 13.05** · 原 PDF 第 9 页 · 右栏
+
+*原书图注首行（文字层转写）：钧尔曼餐车车厢，招贴。*
 
 版权信息：© Huntington Library/Super Stock
 
-379 世界设计史1
+世界设计史1
 
 ## PDF p. 10
-
-[查看此页原图](chapter-13-p009-012.jpg)
 
 10年之后，钳尔曼响应铁路旅行的民主化潮流，
 
@@ -989,6 +982,8 @@ Works)制造的火车机车。火车头在规格上增大了，
 
 装有可拆卸木质手柄，手柄过热时可以自动冷
 
+第 13 章美国( 1840—1900)
+
 却；简•威尔斯（Jane Wells,生卒年不详）为
 
 一种婴儿床申请了专利，而西方制造公司也正在
@@ -1053,11 +1048,9 @@ Shields,生卒年不详）发明了一种糖块切割测量
 
 一种发明创造的文化，由此任何有想法的人都能
 
-第 13 章美国( 1840—1900) 380
+380
 
 ## PDF p. 11
-
-[查看此页原图](chapter-13-p009-012.jpg)
 
 够继续下去，并将自己的想法开发成为一种可出
 
@@ -1115,9 +1108,11 @@ Shields,生卒年不详）发明了一种糖块切割测量
 
 是她们义不容辞的工作。
 
-347 世界上第一所专门为女性建立的设计学校可
+世界上第一所专门为女性建立的设计学校可 347
 
 能就是伦敦女子设计学校了(见第9章)。无独
+
+381
 
 有偶，建立该校的美国版学校的冲动缘自驻费城
 
@@ -1183,11 +1178,9 @@ Whittaker,生卒年不详)担任学校的校长，他曾
 
 校都还没有能够教化出"对于设计艺术的最高形
 
-381 世界设计史1
+世界设计史1
 
 ## PDF p. 12
-
-[查看此页原图](chapter-13-p009-012.jpg)
 
 式的恒持”。
 
@@ -1253,6 +1246,8 @@ Whittaker,生卒年不详)担任学校的校长，他曾
 
 萨斯城艺术学院。早期学校的教学大纲受到英国
 
+第 13 章 美国(1840—1900)
+
 设计学校的影响，但到了后来，更为实践性的元
 
 素还是进入教学大纲，包括木材和金属的回纹切
@@ -1317,20 +1312,9 @@ Education ),该书出版于1882年，对后世意义
 
 学校中都已设立了绘画必修分级课程，尽管此时
 
-第 13 章 美国(1840—1900) 382
-
-### 页图 13–16
-
-<details>
-<summary>展开原书页图（PDF p. 13–16）</summary>
-
-[![原书扫描页 13–16](chapter-13-p013-016.jpg)](chapter-13-p013-016.jpg)
-
-</details>
+382
 
 ## PDF p. 13
-
-[查看此页原图](chapter-13-p013-016.jpg)
 
 人们对史密斯体制的兴趣已不似从前了，而是更
 
@@ -1386,7 +1370,7 @@ Proclamation )的发布以及两年后内战的结束而
 
 业和手工业的根脉。1881年，他在亚拉巴马州
 
-349 的塔斯基吉建立了塔斯基吉师范与工业学院。该
+的塔斯基吉建立了塔斯基吉师范与工业学院。该 349
 
 校是依照汉普顿学院的模式建立起来的，他本人
 
@@ -1395,6 +1379,8 @@ Proclamation )的发布以及两年后内战的结束而
 塔斯基吉，华盛顿教授学生掌握农业技术和手工
 
 艺，授之以渔，树立起自力更生的教学宗旨。时
+
+383
 
 至《黑人工匠》出版，塔斯基吉已在提供各种技
 
@@ -1460,11 +1446,9 @@ WEB.杜波依斯产生了矛盾。杜的信条是，黑
 
 20世纪20年代的大迁徙，黑人还是没有能够逾
 
-383 世界设计史1
+世界设计史1
 
 ## PDF p. 14
-
-[查看此页原图](chapter-13-p013-016.jpg)
 
 越肤色的屏障。由此，本可以成为成功设计师的
 
@@ -1524,7 +1508,13 @@ WEB.杜波依斯产生了矛盾。杜的信条是，黑
 
 法国的木刻师傅和细木工大举移民美国，这其中
 
-图13.06:亚历山大♦杰克逊•戴维斯，为"林德赫斯特”
+第 13章 美国(1840—1900)
+
+![图 13.06](chapter-13-p014-f13-06-01.jpg)
+
+**图 13.06** · 原 PDF 第 14 页 · 右栏
+
+*原书图注首行（文字层转写）：亚历山大♦杰克逊•戴维斯，为"林德赫斯特”*
 
 别墅设计的无扶手单人椅，纽约，塔里敦，1838年左右。
 
@@ -1556,11 +1546,9 @@ Henry Belter, 1804—1863 年)，他是在 1844 年
 
 饰这些家具，他雇用了大批的德国雕刻师，他们
 
-第 13章 美国(1840—1900) 384
+384
 
 ## PDF p. 15
-
-[查看此页原图](chapter-13-p013-016.jpg)
 
 那精致的装饰感在欧洲时就已经被洛可可风格所
 
@@ -1590,10 +1578,6 @@ Day,约1801—1861年)。他是一位获得自由
 
 现(图 13.08) o
 
-图13"08:托马斯•戴，摇椅，1855 -I860年左右。
-
-版杈信息：Courtesy North Carolina Museum of History
-
 贝尔特和其他为奢侈品市场生产家具的制造
 
 商采用劳动密集型生产，几乎没有受到始自19
@@ -1606,9 +1590,23 @@ Day,约1801—1861年)。他是一位获得自由
 
 克尔•艾特玛(MichaelEttema)指出，家具的
 
-图13.07:釣翰•亨利•贝尔特，钱花层叠红木沙发，1856年左右。
+![图 13.07](chapter-13-p015-f13-07-02.jpg)
+
+**图 13.07** · 原 PDF 第 15 页 · 左栏
+
+*原书图注首行（文字层转写）：釣翰•亨利•贝尔特，钱花层叠红木沙发，1856年左右。*
 
 版权信息：©Victoria and Albert Museum, London
+
+385
+
+![图 13.08](chapter-13-p015-f13-08-01.jpg)
+
+**图 13.08** · 原 PDF 第 15 页 · 右栏
+
+*原书图注首行（文字层转写）：托马斯•戴，摇椅，1855 -I860年左右。*
+
+版杈信息：Courtesy North Carolina Museum of History
 
 质量有明显的下降，但这是由于那些囊中羞涩的
 
@@ -1644,11 +1642,9 @@ Fay)等木工机械生产商发明了一些机器，可以
 
 mwe) 一书就是早期的求新求变的呼吁，该书
 
-385 世界设计史1
+世界设计史1
 
 ## PDF p. 16
-
-[查看此页原图](chapter-13-p013-016.jpg)
 
 于1872年在美国首次出版，五年之后在英国再
 
@@ -1682,7 +1678,7 @@ Jean Smith Madigan )看到，受到伊斯特莱克影
 
 Yorkdecorating firm of Herter Brothers)。他们在
 
-354 70年代专门生产这种风格的家具。古斯塔夫•
+70年代专门生产这种风格的家具。古斯塔夫• 354
 
 赫特(Gustave Herter, 1830—1898 年)与他的同
 
@@ -1713,6 +1709,8 @@ E.W.葛德文(E. W. Godwin )的英日风格设计以
 斯•塔尔伯特(Bruce Talbert)。当然，赫特版
 
 的葛德文英日设计风格是针对富有的客户群的，
+
+第 13 章 美国(1840—1900)
 
 有着镂花嵌板和其他样式的装饰物，这弥补了葛
 
@@ -1778,20 +1776,9 @@ Chair Company)。大急流城的这些公司生产了
 
 低成本。卧室组件是大急流城厂家的主打产品，
 
-第 13 章 美国(1840—1900) 386
-
-### 页图 17–20
-
-<details>
-<summary>展开原书页图（PDF p. 17–20）</summary>
-
-[![原书扫描页 17–20](chapter-13-p017-020.jpg)](chapter-13-p017-020.jpg)
-
-</details>
+386
 
 ## PDF p. 17
-
-[查看此页原图](chapter-13-p017-020.jpg)
 
 但是他们也生产全套的起居室和餐厅的家具，以
 
@@ -1857,6 +1844,8 @@ Furniture Company ),并成为其首席设计师。肯
 
 心是芝加哥。芝加哥的家具公司生产民用家具，
 
+387
+
 就像在大急流城的同类公司一样.但有些公司也
 
 专门做学校和办公家具。随着美国制造业的扩张,
@@ -1921,11 +1910,9 @@ Furniture Company )的销售员。安德鲁公司涉足
 
 用得上。
 
-387 世界设计史1
+世界设计史1
 
 ## PDF p. 18
-
-[查看此页原图](chapter-13-p017-020.jpg)
 
 A.H.安德鲁有限公司分为几个特定的部门，
 
@@ -1986,6 +1973,8 @@ Wilde)指责美国人，说他们没有品位，他在周
 城市之前，我没有想到过这么多拙劣的东西已经
 
 做出。我无论走到哪里，都能够看到设计拙劣的
+
+第 13 章 美国(1840—1900)
 
 壁纸，还有那些彩色的地毯，以及看起来像一名
 
@@ -2051,11 +2040,9 @@ Wilde)指责美国人，说他们没有品位，他在周
 
 and Brewer )生产的瓷瓶的形状和装饰中显而易
 
-第 13 章 美国(1840—1900) 388
+388
 
 ## PDF p. 19
-
-[查看此页原图](chapter-13-p017-020.jpg)
 
 见，该公司位于新泽西州的特伦顿，在博览会时
 
@@ -2115,11 +2102,13 @@ McClellan)对设计表示出鲜有的开明的官方支
 
 之间，尼克尔斯的程式化的设计演进成为更为自
 
-355 然主义的植物和动物的描绘，这比不得那种釉彩
+然主义的植物和动物的描绘，这比不得那种釉彩 355
 
 形成的微妙的色调那样动人。尼克尔斯醉心于企
 
 业的艺术层面,她将商务事宜交托给经理威廉•沃
+
+389
 
 茨•泰勒(William Watts Taylor),此人使得陶
 
@@ -2185,11 +2174,9 @@ Smith)对该校的美国版本兴致勃勃，因为他认
 
 陶瓷、针织和织锦。第一年年终，约有2,000名
 
-389 世界设计史1
+世界设计史1
 
 ## PDF p. 20
-
-[查看此页原图](chapter-13-p017-020.jpg)
 
 妇女寄来了作品。这些作品得以在协会经营的门
 
@@ -2255,6 +2242,8 @@ Smith)对该校的美国版本兴致勃勃，因为他认
 
 1883年，惠勒与蒂芙尼分道扬镰，并建立
 
+第 13 章 美国(1840—1900)
+
 了艺术家联盟，而这正是蒂芙尼从他的公司名称
 
 中去掉的一个称谓。她在1883年至1907年期间
@@ -2315,20 +2304,9 @@ Smith)对该校的美国版本兴致勃勃，因为他认
 
 1859年在美国出版，这一年到1892年之间，又
 
-第 13 章 美国(1840—1900) 390
-
-### 页图 21–24
-
-<details>
-<summary>展开原书页图（PDF p. 21–24）</summary>
-
-[![原书扫描页 21–24](chapter-13-p021-024.jpg)](chapter-13-p021-024.jpg)
-
-</details>
+390
 
 ## PDF p. 21
-
-[查看此页原图](chapter-13-p021-024.jpg)
 
 再版了 19次。奥斯卡•王尔德在1882年那次巡
 
@@ -2394,6 +2372,8 @@ Robert Ashbee )对美国的造访又将这些思想带到
 
 建树，并且在新装修过的霍尔馆向公众出售这
 
+391
+
 些产品了。艾伦•盖茨•斯塔尔去了一次英国，
 
 向工艺美术装订商TJ科布登，桑德森(T.J.
@@ -2458,11 +2438,9 @@ the History of the Arts and Crafts Movement)。他
 
 古斯塔夫，斯蒂克利(Gustav Stickley,
 
-391 世界设计史1
+世界设计史1
 
 ## PDF p. 22
-
-[查看此页原图](chapter-13-p021-024.jpg)
 
 1857—1942年)不像特里格斯那样激进，但他
 
@@ -2528,6 +2506,8 @@ Workshops) o按他的话说，他想要“推广莫里
 
 斯蒂克利在1901年创办了自己的杂志《手
 
+第 13 章 美国(1840--1900)
+
 工艺者》(TheCyqftsmaQ,以刊登他的家具并
 
 发表对于生活方式的观点。该杂志提供了他思想
@@ -2592,39 +2572,71 @@ Workshops) o按他的话说，他想要“推广莫里
 
 布法罗附近。他开始学着凯姆斯科特印刷所的方
 
-第 13 章 美国(1840--1900) 392
+392
 
 ## PDF p. 23
 
-[查看此页原图](chapter-13-p021-024.jpg)
+![原书图版（图号待核）](chapter-13-p023-funk-01.jpg)
 
-No. 317 No. 318 ARM ROCKER, SPRING SEAT CUSH ION, SHWEFSKIN, VELOUR OR cotton VELVET $16.50 CRAFTSMA隸 CANVAS 13.50 HEIGHT OF BACK FROM FLOOR 3s in. height of seat from floor 15 in. size of SEAT 21 in. wide. 19 in. deep
+**原书图版（图号待核）** · 原 PDF 第 23 页 · 跨栏
 
-ARM CHAIR, SPRING S&amp;AT CUSH ION, SHEEPSKIN, VELQUR OR COTTON VELVET $16.50 CRAFTS'IAN CAKVAS 13.50 HEIGHT OF BACK FROM FLOOR 38 in. HEIGHT OF SEAT FROM FLOOR 18 in. SIZE OF SEAT 21 ill. WIDE, 19 in. DEEP
+No. 317 ARM ROCKER, SPRING SEAT CUSH ION, SHWEFSKIN, VELOUR OR cotton VELVET CRAFTSMA隸 CANVAS HEIGHT OF BACK FROM FLOOR 3s in. height of seat from floor 15 in. size of SEAT 21 in. wide. 19 in. deep
+
+No. 318
+
+ARM CHAIR, SPRING S&amp;AT CUSH ION, SHEEPSKIN, VELQUR OR COTTON VELVET
+
+$16.50
+
+$16.50 CRAFTS'IAN CAKVAS
+
+13.50
+
+13.50 HEIGHT OF BACK FROM FLOOR 38 in. HEIGHT OF SEAT FROM FLOOR 18 in. SIZE OF SEAT 21 ill. WIDE, 19 in. DEEP
+
+![原书图版（图号待核）](chapter-13-p023-funk-02.jpg)
+
+**原书图版（图号待核）** · 原 PDF 第 23 页 · 跨栏
 
 No. 219 SETTLE, SPRING SEAT CUSHION
-
-341.50
-
-37.50 32.00 39 in. 18 in.
 
 SOFT LEATHER VELOUR OR COTTON VELVET CRAFTSMAN CANVAS HEIGHT OF BACK FROM FLOOR
 
 HEIGHT OF SEAT FROM FLOOR LENGTH 72 in. DEPTH 23 in,
 
-No. 218 (design same as No 219) settle, spring seat cushion SOFT LEATHER §35.00 VELOUR OR COTTON VELVET 32.00 CRAFTSMAN CANVAS 29.00 height of back from floor 39 in. HEIGHT OF SEAT FROM FLOOR 18 in. LENGTH 48 in. deptb 23 i如
+图1399:古斯塔夫•斯蒂克利，目录页，1909年左右。
+
+No. 218 (design same as No 219) settle, spring seat cushion VELOUR OR COTTON VELVET 32.00 SOFT LEATHER
+
+341.50
+
+§35.00
+
+37.50
+
+CRAFTSMAN CANVAS
+
+32.00
+
+29.00 height of back from floor 39 in.
+
+39 in.
+
+HEIGHT OF SEAT FROM FLOOR 18 in.
+
+18 in.
+
+LENGTH 48 in. deptb 23 i如
 
 IS
 
-图1399:古斯塔夫•斯蒂克利，目录页，1909年左右。
-
 版权信息：Courtesy The Winterthur Library, Printed Book and Periodical Collection
 
-393 世界设计史1
+393
+
+世界设计史1
 
 ## PDF p. 24
-
-[查看此页原图](chapter-13-p021-024.jpg)
 
 式进行手工印刷。在1895年，他创办了《非利
 
@@ -2655,12 +2667,6 @@ IS
 的才能良莠不齐，但达得•亨特(Da&#91;d Hunter,
 
 1883-1966年)的设计却十分出众。哈伯德派
-
-图13.10:达得•亨特，台灯。
-
-版权信息：Rago Arts and Auction Center, LambertviDe, NJ.
-
-ragoarts.com
 
 亨特去纽约学习铅条镶嵌玻璃的制作。回来以后，
 
@@ -2696,6 +2702,18 @@ Beautiful)和《淑女之家杂志》(Ladies，Home
 
 36.1. Journal) o 后者由爱德华•博克(Edward Bok,
 
+第 13 章 美国(1840—1900)
+
+![图 13.10](chapter-13-p024-f13-10-01.jpg)
+
+**图 13.10** · 原 PDF 第 24 页 · 右栏
+
+*原书图注首行（文字层转写）：达得•亨特，台灯。*
+
+版权信息：Rago Arts and Auction Center, LambertviDe, NJ.
+
+ragoarts.com
+
 1863-1930年)编辑，这位设计改革家在《淑
 
 女之家杂志》成功地发起了一场运动，改进了美
@@ -2730,20 +2748,9 @@ Webb )为莫里斯公司(Morris &amp; Co.)设计的一
 
 种椅子(见第10章)。莫里斯椅是一种笨重的
 
-第 13 章 美国(1840—1900) 394
-
-### 页图 25–28
-
-<details>
-<summary>展开原书页图（PDF p. 25–28）</summary>
-
-[![原书扫描页 25–28](chapter-13-p025-028.jpg)](chapter-13-p025-028.jpg)
-
-</details>
+394
 
 ## PDF p. 25
-
-[查看此页原图](chapter-13-p025-028.jpg)
 
 家具，有厚重的扶手和椅腿以及斜靠的椅背。通
 
@@ -2785,9 +2792,15 @@ Lloyd Wright, 1867—1959 年)做题为“机器的
 
 36&#93; 工艺美术"演讲的地方，这篇1901年3月6日
 
+![原书图版（图号待核）](chapter-13-p025-funk-01.jpg)
+
+**原书图版（图号待核）** · 原 PDF 第 25 页 · 左栏
+
 图13」1：弗兰克♦劳埃德•赖特，餐厅家具，罗比住宅，芝加哥，1908 - 1910年。
 
 版权信息：Library of Congress, HABS ILL,16-CHIG,33 - 7
+
+395
 
 在霍尔馆对芝加哥工艺美术运动社团所做的演讲
 
@@ -2853,13 +2866,9 @@ Rennie Mackintosh )和维也纳的约瑟夫•霍夫曼
 
 门制作设计图和透视图，并负责监督装修的生产
 
-395 世界设计史1
+世界设计史1
 
 ## PDF p. 26
-
-[查看此页原图](chapter-13-p025-028.jpg)
-
-362
 
 与安装。
 
@@ -2920,6 +2929,10 @@ Porter)将这种过程称作多种功能的统一，即垂
 包括展示、说明、发放信贷以及维修。现有的批
 
 发式分销体系还没有做好处置这么多业务的准
+
+362
+
+第 13 章 美国( 1840—1900)
 
 备，因而那些生产商们不得不自己担起这些担子。
 
@@ -2985,11 +2998,9 @@ Yale)的杠杆锁而建立的工厂转型，专门生产电
 
 很注意生产机械化的问题，而非新型机械化产品
 
-第 13 章 美国( 1840—1900) 396
+396
 
 ## PDF p. 27
-
-[查看此页原图](chapter-13-p025-028.jpg)
 
 必然产生的复杂的使用情况。在19世纪末，美
 
@@ -3039,7 +3050,7 @@ Yale)的杠杆锁而建立的工厂转型，专门生产电
 
 比莫尔斯原本的设计更为简单，也更为精确。
 
-363 电报的发明昭示着声音可以通过电来进行远
+电报的发明昭示着声音可以通过电来进行远 363
 
 距离传输，并导致了电话的发明，这种设备可传
 
@@ -3050,6 +3061,8 @@ Yale)的杠杆锁而建立的工厂转型，专门生产电
 他是苏格兰人，后来移民到了波士顿。贝尔的父
 
 亲曾经开发过一种向聋哑人教授语言的设备，这
+
+397
 
 使得儿子在同一个领域工作。贝尔与一位年轻的
 
@@ -3115,11 +3128,9 @@ Telephone Company)成立于1877年，它的成长
 
 瑞士师从一位钟表匠。在他们的协助下，爱迪生
 
-397 世界设计史1
+世界设计史1
 
 ## PDF p. 28
-
-[查看此页原图](chapter-13-p025-028.jpg)
 
 选择自己的项目(一般来说就是他觉得有市场的
 
@@ -3185,6 +3196,8 @@ Telephone Company)成立于1877年，它的成长
 
 代干片盒，而后又开发出一种特制的纸质胶卷，
 
+第 13 章 美国( 1840—1900)
+
 最终比电影胶片还要耐久。伊士曼想出了一个名
 
 字—-柯达，作为他在1888年上市的相机的名
@@ -3249,22 +3262,15 @@ E.Kenneth Mess, 1882—1960 年)作为实验室的
 
 实验室十年，不求回报。发明家总以天才的姿态
 
-第 13 章 美国( 1840—1900) 398
-
-### 页图 29–32
-
-<details>
-<summary>展开原书页图（PDF p. 29–32）</summary>
-
-[![原书扫描页 29–32](chapter-13-p029-032.jpg)](chapter-13-p029-032.jpg)
-
-</details>
+398
 
 ## PDF p. 29
 
-[查看此页原图](chapter-13-p029-032.jpg)
+![图 13.12](chapter-13-p029-f13-12-01.jpg)
 
-图13.12:伊士曼柯达布朗尼相机，1900年。
+**图 13.12** · 原 PDF 第 29 页 · 左栏
+
+*原书图注首行（文字层转写）：伊士曼柯达布朗尼相机，1900年。*
 
 版权信息：SSPL via Getty Images
 
@@ -3292,7 +3298,7 @@ Teague)来重新设计他们的系列产品，情况才有
 
 发明家一直是以机械师或技工形象出现的，
 
-365 即便到了托马斯•爱迪生的级别也还是这样，但
+即便到了托马斯•爱迪生的级别也还是这样，但 365
 
 到了 19世纪末，他们被受过高等教育的专家所
 
@@ -3301,6 +3307,8 @@ Teague)来重新设计他们的系列产品，情况才有
 里工作。效法伊士曼柯达公司，其他公司都纷
 
 纷建立起这样的机构。通用电气公司(General
+
+399
 
 Electric Company )组建于 1892 年，他们在 1900
 
@@ -3362,13 +3370,9 @@ Electric Company )组建于 1892 年，他们在 1900
 
 尽管在新英格兰地区仍然在制作小型农场的
 
-399 世界设计史1
+世界设计史1
 
 ## PDF p. 30
-
-[查看此页原图](chapter-13-p029-032.jpg)
-
-366
 
 使用设备，但在中西部却在生产大型农场使用的
 
@@ -3426,9 +3430,13 @@ Electric Company )组建于 1892 年，他们在 1900
 
 商们不得不考虑维修和换件的问题，他们设计出
 
+366
+
 服务系统来满足这些需求。几十年后，这成为车
 
 辆产业的一种必备业务。
+
+第 13 章 美国( 1840—1900)
 
 •造船
 
@@ -3486,11 +3494,9 @@ Electric Company )组建于 1892 年，他们在 1900
 
 的蓝本。
 
-第 13 章 美国( 1840—1900) 400
+400
 
 ## PDF p. 31
-
-[查看此页原图](chapter-13-p029-032.jpg)
 
 ■住宅和办公室的设计
 
@@ -3522,9 +3528,15 @@ Electric Company )组建于 1892 年，他们在 1900
 
 洛可可装饰物或是同样具有装饰性的东西。这种
 
-图13.13：凯瑟琳•比切设计的炉子，《美国妇女之家》，1869年。
+![图 13.13](chapter-13-p031-f13-13-01.jpg)
+
+**图 13.13** · 原 PDF 第 31 页 · 左栏
+
+*原书图注首行（文字层转写）：凯瑟琳•比切设计的炉子，《美国妇女之家》，1869年。*
 
 版权信息：University of California Library
+
+401
 
 炉灶取代了壁炉，后者更为多用，不仅仅用来烹
 
@@ -3590,11 +3602,9 @@ American Woman s Home ) o在这本书里，她试
 
 以土带水，这样人的排泄物就可以用做肥料而不
 
-401 世界设计史1
+世界设计史1
 
 ## PDF p. 32
-
-[查看此页原图](chapter-13-p029-032.jpg)
 
 是冲到污水管道系统中去了。
 
@@ -3658,9 +3668,15 @@ Grand Prize at Paris
 
 19 00
 
-图13.14:辛格的泛美博览会纪念品，1901年左右c
+![图 13.14](chapter-13-p032-f13-14-01.jpg)
+
+**图 13.14** · 原 PDF 第 32 页 · 左栏
+
+*原书图注首行（文字层转写）：辛格的泛美博览会纪念品，1901年左右c*
 
 版权信息：BeineckeRare Book and Manuscript Library, Yale University
+
+第 13 章 美国(1840—1900)
 
 希格弗莱德・吉迪恩(Siegfried Giedion )
 
@@ -3726,20 +3742,9 @@ Grand Prize at Paris
 
 刷机，由藤墨的雕版字符击打纸面，留下印记。
 
-第 13 章 美国(1840—1900) 402
-
-### 页图 33–36
-
-<details>
-<summary>展开原书页图（PDF p. 33–36）</summary>
-
-[![原书扫描页 33–36](chapter-13-p033-036.jpg)](chapter-13-p033-036.jpg)
-
-</details>
+402
 
 ## PDF p. 33
-
-[查看此页原图](chapter-13-p033-036.jpg)
 
 打印杆由金属线与键盘相连，在打字员敲击适当
 
@@ -3779,9 +3784,15 @@ Son),该公司自1878年后在销售上开始取得
 
 13.15)。尽管这种打字机对于雷明顿来说是一
 
-图13.15:雷明顿打字机2号，1878年左右。
+![图 13.15](chapter-13-p033-f13-15-01.jpg)
+
+**图 13.15** · 原 PDF 第 33 页 · 左栏
+
+*原书图注首行（文字层转写）：雷明顿打字机2号，1878年左右。*
 
 版权信息：© Everett Collection Historical/Alamy
+
+403
 
 种全新的类型，但公司拥有批量生产来复枪的经 369
 
@@ -3843,13 +3854,15 @@ Burnham, 1846—1912年)领军的学院风格的建
 
 用刻花玻璃制成的白炽灯。爱迪生发明展蔚为壮
 
-403 世界设计史1
+世界设计史1
 
 ## PDF p. 34
 
-[查看此页原图](chapter-13-p033-036.jpg)
+![图 13.16](chapter-13-p034-f13-16-01.jpg)
 
-图13.16：托马斯•爱迪生，光之塔，电器大楼，世界哥伦比竝博览会，1893年。
+**图 13.16** · 原 PDF 第 34 页 · 跨栏
+
+*原书图注首行（文字层转写）：托马斯•爱迪生，光之塔，电器大楼，世界哥伦比竝博览会，1893年。*
 
 版权信息：Library ot Congress
 
@@ -3879,6 +3892,8 @@ Women k Building)的展品目录。当然，该目录
 
 斯•惠勒的装饰艺术协会的理念相一致。移民妇
 
+第13章 美国 L 840—1900)
+
 女需要在新兴的制衣产业中找到工作，因而她们
 
 可能会去使用缝纫机。尽管如此，那些筹划和组
@@ -3905,11 +3920,9 @@ Women k Building)的展品目录。当然，该目录
 
 前者的展品神乎其技，包括机器、艺术、农产品
 
-第13章 美国 L 840—1900) 404
+404
 
 ## PDF p. 35
-
-[查看此页原图](chapter-13-p033-036.jpg)
 
 以及其他成就；后者则是富于异域风情的表演，
 
@@ -3970,6 +3983,8 @@ Godkin )创造了 “多彩文明” (chromo-civilization )
 戈德金来说，印刷图像的生产，尤其是美术图像
 
 的生产，在标示着社会的堕落。报纸、杂志以及
+
+405
 
 其他形式的大众文化的增值也是如此。
 
@@ -4035,11 +4050,9 @@ Lanston, 1844—1913年)于1885获得此项发明
 
 但它更适于复杂的版面，这样的版面会有更为特
 
-405 世界设计史1
+世界设计史1
 
 ## PDF p. 36
-
-[查看此页原图](chapter-13-p033-036.jpg)
 
 殊的符号，如数学方程式和化学公式
 
@@ -4105,6 +4118,8 @@ of Quadrupeds),安德森复制了 200多张比尤伊
 
 代，该目录已经有将近4,000种产品了。西尔斯
 
+第 13 章 美国(1840—1900)
+
 也是木刻插图的使用者。到了 1900年,西尔斯♦罗
 
 巴克公司已超越了沃德公司，成为全国最大的邮
@@ -4169,84 +4184,117 @@ C. Darley, 1822—1888年)以及画家沃尔特•舍
 
 一开始，平版印刷品是黑白印刷，但在1837年
 
-第 13 章 美国(1840—1900) 406
-
-### 页图 37–40
-
-<details>
-<summary>展开原书页图（PDF p. 37–40）</summary>
-
-[![原书扫描页 37–40](chapter-13-p037-040.jpg)](chapter-13-p037-040.jpg)
-
-</details>
+406
 
 ## PDF p. 37
 
-[查看此页原图](chapter-13-p037-040.jpg)
+372
 
-372 BEARS, ROEBUCK &amp; CO. (Ine.), Cheape*，Supoh Houae on E,rth，Chicag。， CATALOCUW No. 107.
-
-15309 Sterling
-
-r Matqb Bos,
-
-13321 Sterling sil
-
-NO. 15310 No. 1&amp;3OO BteriinK Sliver Glove
-
-,Nd 16 S3。Ster-
-
-os cage, extd 3 wentz •
+BEARS, ROEBUCK &amp; CO. (Ine.), Cheape*，Supoh Houae on E,rth，Chicag。， CATALOCUW No. 107.
 
 width lit inches. Prlc®. ..........&gt;2»Sv Sama In sIJYer
 
 elated.. roata.ee
 
-No.lS30« st«riir4 ____________ __ ■e. 153A4 SterllHg 611 rer silver T»ble Beit. « No. 18S08 St«rHngSilver tia» Silver Book Ko. 1533 StoetalM Oartier. (¼ i nehea niche* long. 1 knsftb 5 inches Murk. 「stag handsomer Iwg. PMtace, Ao.Price,soc Ba, Price. .. Pne«.(,.•!•«« »e. Price....^Oc Pris
+No. 1&amp;3OO BteriinK Sliver Glove NO. 15310
 
-實d 1B3O2 Sterling 8Nv, r R*lr Birual^TMInches long. Pri^.-.sa.ao Poatam. extra. S cent*
+No. 1332a StcrJlua
 
-no. 1S32Q Sterling silver Babbs Hair Bru9b.
+No. *8323 Sterling
+
+silver —Lfirs^boe key
+
+^▼&lt;« gaby's Rin#, ouc r・iac«^ exit*, t e«nu&gt;
+
+no. 1S32Q Sterling silver
+
+15309 Sterling
+
+Babbs Hair Bru9b.
+
+r Matqb Bos,
 
 cents.
 
-No. *8323 Sterling ^▼&lt;« gaby's Rin#, ouc r・iac«^ exit*, t e«nu&gt;
+13321 Sterling sil
 
-No. 1332a StcrJlua silver —Lfirs^boe key
+No. 1531« st@r- »0.16313 ster
 
-No. 1531« st@r- »0.16313 ster ling silver Match Ung silver Match Box. Price. S1.3S. Box. Price, ®1Æ5. ： 1*8$*. »,tr». 3 cent，，
+Ns 15314 Stor
 
-Nd，J8326 StetJlng wldd Po#tag«, «m
+os cage, extd 3 wentz
+
+ing silver Natch
+
+ling silver Match Ung silver Match
+
+•
+
+lox. extra b2VY.
+
+Box. Price. S1.3S. Box. Price, ®1Æ5. ： 1*8$*. »,tr». 3 cent，，
+
+►fte^«t^O.
+
+.ilrpr Brush. 6x inches long, 1% h
+
+Nd，J8326 StetJlng
+
+cents* Price.........暮.... $»»、....女♦：. •■
+
+wldd Po#tag«, «m
 
 Ho. 1S301 Sterling stiver Embroidery Set, g p(ece&amp; Foatue, extra. S cents. Price*............. ... &gt;l^0
+
+實d 1B3O2 Sterling 8Nv, r R*lr Birual^TMInches long. Pri^.-.sa.ao Poatam. extra. S cent*
 
 Ko. 1B3O3 sterling Silver Comb. 7*4 Inchea Ioo« to match bnisK Price..91JI0
 
 Cun furnish set complete In
 
-图13.17：西尔斯•罗巴克公司，《消费者指南》，1898年。
+Nc. I rasa Sterling SllfCP Rrn sh, 6绯 Ladies' Hat
 
-版权信息：Winterthur Library: Printed Book and Periodical Collection
+Nd 16320 S»«
 
-Ns 15314 Stor ing silver Natch lox. extra b2VY. ►fte^«t^O.
+mchtis Ion g.
 
-.ilrpr Brush. 6x inches long, 1% h cents* Price.........暮.... $»»、....女♦：. •■
+silver pock«t Ngar
 
-Nc. I rasa Sterling SllfCP Ladies' Hat Rrn sh, 6绯 mchtis Ion g. -pm. sr^o Pontage, ex tra. 4 cents.
+-pm. sr^o
 
-Nd 16320 S»« silver pock«t Ngar tcr.［才 Inches£6ng.
+tcr.［才 Inches£6ng.
+
+Pontage, ex
 
 r&lt;MtM£c.extr*,3
+
+tra. 4 cents.
 
 No. 15329 Iver Bilk mqing silk.
 
 &gt;o, 16332 Starting Sllwor Mounted G WZ Dlaid effact, scEothlHg nobby. PrlBfl
 
-407 世界设计史1
+,Nd 16 S3。Ster-
+
+■e. 153A4 SterllHg 611 rer silver T»ble Beit. « No. 18S08 St«rHngSilver tia» Silver Book Ko. 1533
+
+No.lS30« st«riir4 StoetalM Oartier. (¼ i nehea niche* long. 1 Iwg. PMtace, Ao.Price,soc Ba, Price. ..
+
+![图 13.17](chapter-13-p037-f13-17-01.jpg)
+
+**图 13.17** · 原 PDF 第 37 页 · 左栏
+
+*原书图注首行（文字层转写）：西尔斯•罗巴克公司，《消费者指南》，1898年。*
+
+版权信息：Winterthur Library: Printed Book and Periodical Collection
+
+407
+
+____________ __ knsftb 5 inches Murk. 「stag handsomer Pne«.(,.•!•«« »e. Price....^Oc Pris
+
+世界设计史1
 
 ## PDF p. 38
-
-[查看此页原图](chapter-13-p037-040.jpg)
 
 有了彩色印刷，即一种称作平版套色印刷术的
 
@@ -4312,6 +4360,8 @@ No. 15329 Iver Bilk mqing silk.
 
 过的场景涵盖了柯里尔和艾伍兹所出版的各类版
 
+第 13 章 美国(1840--1900)
+
 画，如城景、狩猎场面、火车等(图13.18)。
 
 平版套色印刷术立足波士顿，路易斯•普朗
@@ -4376,13 +4426,15 @@ Brown &amp; Co.)。他是一位黑人，父母是宾夕法
 
 的项目是《圣马特奥县历史图册》｛Illustrated
 
-第 13 章 美国(1840--1900) 408
+408
 
 ## PDF p. 39
 
-[查看此页原图](chapter-13-p037-040.jpg)
+![图 13.18](chapter-13-p039-f13-18-01.jpg)
 
-图13"18:凡尼•帕尔莫，美国农耕场景：1号，柯里尔和艾伍兹，1853年。
+**图 13.18** · 原 PDF 第 39 页 · 跨栏
+
+*原书图注首行（文字层转写）：凡尼•帕尔莫，美国农耕场景：1号，柯里尔和艾伍兹，1853年。*
 
 版权信息：Library of Congress, LC-DIG-pga-03624
 
@@ -4406,13 +4458,15 @@ History of San Mateo County ),他为这本书画了
 
 机器排字也取代了手工排字。
 
-375 一系列发明使得照片的凸版印刷成为可能，
+一系列发明使得照片的凸版印刷成为可能， 375
 
 这有赖于依据加尔文•莫斯(John Calvin Moss,
 
 1838—1892年)的照相凸版术和费尔明•吉洛
 
 特( 1820—1872年)与其子查尔斯•吉洛特
+
+409
 
 ( 1853-1903年)的照相浮雕技术，这促进了
 
@@ -4438,23 +4492,13 @@ History of San Mateo County ),他为这本书画了
 
 版胶印术。
 
-409 世界设计史1
+世界设计史1
 
 ## PDF p. 40
-
-[查看此页原图](chapter-13-p037-040.jpg)
 
 •阅读民族
 
 期刊
-
-Magazine )出现在1850年，《哈珀周刊》(Harper勺
-
-Weekly｝出现在1857年，女性杂志《时尚芭莎》
-
-(Harper 3 Bazar)出现于 1867 年，而在 1879
-
-该公司又增添了一种儿童期刊--《哈珀少年》
 
 19世纪末期，大型企业的多样化生产得
 
@@ -4466,6 +4510,22 @@ Brothers)是在1833年以书籍出版起家的，但
 
 80年代转而成为出版集团，旗下拥有一大批
 
+杂志。《哈珀新月刊》(Harper's New Monthly
+
+![原书图版（图号待核）](chapter-13-p040-funk-01.jpg)
+
+**原书图版（图号待核）** · 原 PDF 第 40 页 · 左栏
+
+第 13 章 美国(1840—1900)
+
+Magazine )出现在1850年，《哈珀周刊》(Harper勺
+
+Weekly｝出现在1857年，女性杂志《时尚芭莎》
+
+(Harper 3 Bazar)出现于 1867 年，而在 1879
+
+该公司又增添了一种儿童期刊--《哈珀少年》
+
 (Harper's Young People),后来称为《哈珀圆桌》
 
 (Harper 3 Round Table)。《哈珀新月刊》比其
@@ -4476,7 +4536,7 @@ Brothers)是在1833年以书籍出版起家的，但
 
 还为小说和文章配了木版插画，这些画配置得十
 
-杂志。《哈珀新月刊》(Harper's New Monthly 分得当。相比之下，《哈珀周刊》是早期"图片
+分得当。相比之下，《哈珀周刊》是早期"图片
 
 新闻"的典范。人们铸就"图片新闻" 一词是为
 
@@ -4522,20 +4582,9 @@ Remington, 1861—1909)。
 
 该杂志的一位首席插画家是画家兼记者温斯
 
-第 13 章 美国(1840—1900) 410
-
-### 页图 41–44
-
-<details>
-<summary>展开原书页图（PDF p. 41–44）</summary>
-
-[![原书扫描页 41–44](chapter-13-p041-044.jpg)](chapter-13-p041-044.jpg)
-
-</details>
+410
 
 ## PDF p. 41
-
-[查看此页原图](chapter-13-p041-044.jpg)
 
 洛•霍默(Winslow Homer, 1836—1910 年)，
 
@@ -4597,15 +4646,19 @@ Ladys and Gentleman 5 Magazine )。它们都将插
 
 画称作"点缀”，尽管格雷厄姆公司雇用了英
 
-图13.20:托马斯•纳斯特，罗马斗兽场中的博斯♦特威德漫画，《哈珀周刊》，1871年。
+![图 13.20](chapter-13-p041-f13-20-01.jpg)
+
+**图 13.20** · 原 PDF 第 41 页 · 跨栏
+
+*原书图注首行（文字层转写）：托马斯•纳斯特，罗马斗兽场中的博斯♦特威德漫画，《哈珀周刊》，1871年。*
 
 版权信息：Courtesy of Ohio State University Billy Ireland Cartoon library and Museum
 
-411 世界设计史1
+411
+
+世界设计史1
 
 ## PDF p. 42
-
-[查看此页原图](chapter-13-p041-044.jpg)
 
 国出生的约翰•萨廷(John Sartain, 1808—1897
 
@@ -4627,11 +4680,21 @@ London News)的启示。它的创建者弗雷德里克•格
 
 辣的木刻插图。另一个表现突出的画刊是《弗
 
+![原书图版（图号待核）](chapter-13-p042-funk-01.jpg)
+
+**原书图版（图号待核）** · 原 PDF 第 42 页 · 左栏
+
+![原书图版（图号待核）](chapter-13-p042-funk-02.jpg)
+
+**原书图版（图号待核）** · 原 PDF 第 42 页 · 左栏
+
 图132:《弗兰克•莱斯利图报》，1858年5月22日，关于"猪食牛奶生
 
 意”丑闻的报道。
 
 版权信息：Library of Congress, LC-USZG2-121642.LC-USZ62—121642
+
+第 13 章美国(1840 -1900 )
 
 兰克，莱斯利图报》(Frank Leslie k Illustrated
 
@@ -4697,11 +4760,9 @@ Century )。该刊物于1881年首度发行，德雷克
 
 又一次充任了艺术总监的角色。《世纪》专门连
 
-第 13 章美国(1840 -1900 ) 412
+412
 
 ## PDF p. 43
-
-[查看此页原图](chapter-13-p041-044.jpg)
 
 载传记和小说，插图精美，由于刊载拿破仑传记
 
@@ -4762,6 +4823,8 @@ and Cyclopedia ),以六卷本初次印刷于1889至
 像。分币报纸在19世纪30年代处于鼎盛时期，
 
 在这些廉价的报纸中，詹姆斯•戈登•贝内特(James
+
+413
 
 Gordon Bennett)的《纽约先驱报》(New York
 
@@ -4827,21 +4890,15 @@ Herald)第一个将新闻图画作为其报道的一部分。
 
 文报纸名为《美国之星》(Kawkab Amrika),
 
-413 世界设计史1
+世界设计史1
 
 ## PDF p. 44
 
-[查看此页原图](chapter-13-p041-044.jpg)
-
-2720
-
-Bnt (.he poor crealiuv was so har&lt;&lt;l by tbe council ot “flkvra (hat he pn，*enC$ c,iu*，d a pœlmA*$b，n '&gt;&gt; f« is- *uv&lt;lt"tt, i&gt;y whieh he4i«i fk"&gt;:i：sre th«p:»r1iain''«t i" be dis- mIveJ. {*“«r.M./；；；i, s ：isil W^rs. Ill »&lt;&gt;.
-
-dLre t. -" «"'. !&gt;.
+mIveJ. {*“«r.M./；；；i, s ：isil W^rs. Ill »&lt;&gt;. Bnt (.he poor crealiuv was so har&lt;&lt;l by tbe council ot “flkvra (hat he pn，*enC$ c,iu*，d a pœlmA*$b，n '&gt;&gt; f« is- *uv&lt;lt"tt, i&gt;y whieh he4i«i fk"&gt;:i：sre th«p:»r1iain''«t i" be dis-
 
 To hitff iui&lt;l r.H« I h»-t» »h»* Aivvcrj istn i* nor r&gt;&gt; teach them, hut to ;«* “ml t&lt;&gt;mx ”1 /””，” n” y"r;“”v-
 
-Mawhet
+dLre t. -" «"'. !&gt;.
 
 bare Dell H举fTm：1* «
 
@@ -4849,25 +4906,21 @@ bare Dell H举fTm：1* «
 
 &lt; lutr^ + plants* lake HHtil*H from buuiliar aiihiial 式 whliom ab- vioux rett澈*叫 &lt;&gt;k,厶〃 *：/■，", iA«n's-fwit^ Itftye-uiint, hart's- mrr eh?.&#93; 1. A species of
 
-belt-flower? Camfianutu ro- titwitMia, the well-known bluebell ofScotlansl. it,, » 1«w 1ht^ with ih^licnte, dronphi*, I»tu«, t»!» &lt;-d»k«I Ko«,-r«. »»&lt;1 liv- ««1嚥》械闊1*幾：tztz!M-!«»VGi, *Ih，8e 冰第1 tbm r»W：於孑囑 Tound-)i«art- sh3fK&lt; or »^y,.加正 vsrkv 歯*含渺 jW^fUlj!) M a* «U^M" to 尻 390» with Ut&amp; 嚙et髓ts. Tt is c&lt;Hnmon Lo both kuryPv mid 爲 atih 人"wn- c&amp; The »8n»« ts MMt'Uv&gt;«» enw- kvorislx *riEtKM ^nirbr.U; Liiulley end«*vor«d to rasfcrtet that spvU tog k» thia p加ni&lt; rvnerviug the iPellwK A&lt;rwM2 fur the Scilla ”u* MlM(d«f. 2), The aeur'd h&amp;re-bell, lik^ tby mua.
+belt-flower? Camfianutu ro- titwitMia, the well-known bluebell ofScotlansl. it,, » 1«w 1ht^ with ih^licnte, dronphi*, I»tu«, t»!» &lt;-d»k«I Ko«,-r«. »»&lt;1 liv- ««1嚥》械闊1*幾：tztz!M-!«»VGi, *Ih，8e 冰第1 tbm r»W：於孑囑 Tound-)i«art- sh3fK&lt; or »^y,.加正 vsrkv 歯*含渺 jW^fUlj!) M a* «U^M" to 尻 390» with Ut&amp; 嚙et髓ts. Tt is c&lt;Hnmon Lo both kuryPv mid 爲 atih 人"wn- c&amp; The »8n»« ts MMt'Uv&gt;«» enw- kvorislx *riEtKM ^nirbr.U; Liiulley end«*vor«d to rasfcrtet that spvU tog k» thia p加ni&lt; rvnerviug the
+
+Mawhet
+
+iPellwK A&lt;rwM2 fur the Scilla ”u* MlM(d«f. 2), The aeur'd h&amp;re-bell, lik^ tby mua.
 
 就“及 ^^»&gt;d«ULe, tv. L E'en Iks slight bUfr-btllraisvd jt» he&amp;d, KI»4ik, "vm her aity tread.
 
 Sc"“* L. of the 1., j. 18. An Atploe kareMl hung with team By m&gt;me cold morning glacier.
 
-\3. Tho &#93;&gt;tatiuigaii. or ：“，&gt; sp&lt;n・i&lt;* of the genu* jjtfti^&gt;u-,; z”《ail，，d becinisi-1 hu &lt;l&lt;-n&amp;4yseuther- &lt;”1 t&lt;-&lt; t iw&amp;rmbl，，tlio*!- &lt;)f th- hare. See 1i»i «E u 1 “l&lt;・r “J""*'&lt;‘. — 4f, A loriy. intrruw fool, car ried siirwanl, sufh “、i、&gt; »»»i &gt; in some，l，&gt;gs. I； .*“〃，', Book os rh“ I&gt;"!&lt;. — 5. In 加龙：(uj Zui“》a、"；”".、. "，&gt; Sunn- as Imsri^ovt, 1. hare-footed(hih「fUt 1”1&gt;. ”， Having deiiiiely
+ToinyiaM, Princess, vii. \2. The wiM hyacinth, firilla，n"“M&amp; or H^aciu-
 
-fiiny »r tfatln-ry l&gt;«I. Ilk" tiiOM1 of a bare: SL "&#93;，ilh"1 &lt;&gt;s the pt；irini^：ui. hare-hearted (har?li.ir t，M &gt;. “. Timorous, like
+hareld.
 
-：t harr : i-usiLv lri^!n&lt; ix il harehound (hiu 'liound ■. ». A hound for hunt-
-
-iu^ hares: a jircylKHititl. ('lirtluit r^. &#91;Hare」 hare-kangaroo (ha『 k：ui{i-g；i-ri&gt;"), ». A small
-
-kanpiroo of the 呼力心 f.&lt;i&lt;iti&gt;rji&lt;-gtvti, so e»Ued from il* rcsvijjblaiK't' U&gt; 述 hur“ in xize aiulcolor.
-
-lady (pl. harim: ri Imruii, the female sex, whence the occasional E. form harini, kitreem), &lt; hareimu, prohibit, forbid.&#93; 1. lu Turkey, F《yi%・ 2yria, etc” the part ut a dwelling-house, iiif ludiug au inclosed courtyard, appmpriated tc lite female ni^œliers of a 5tohntuinedan sum* ily, and so m&gt;n*tru&lt;，te" as to secure the utmost seclusion an J pri vavy. tu linlift the corre k|h)u&lt;1- iug ebuJuWrs, offices, and inclosure are called th；* ;%“△“.
-
-ToinyiaM, Princess, vii. 2. The wiM hyacinth, firilla，n"“M&amp; or H^aciu- th us n“" -.irriptun. Eiiglis-li xrorks.J harebrain rAs'b喧u), u. and #+ &#91;&lt; 九」卄1 +
+th us n“" -.irriptun. Eiiglis-li xrorks.J harebrain rAs'b喧u), u. and #+ &#91;&lt; 九」卄1 +
 
 〃■，"，，，Ainu written, incorrectly, liairltraht, as if &lt; huir1 + brain.'\ I.认 Same ak /mribraincd.
 
@@ -4877,23 +4930,19 @@ I incaiic it (，oith the kingi l»y that same tuiirtt-bmirm wild fi-llow, iiij'
 
 ，7及汽4,改《产"""，KflL 亜M&gt;, U. ". A pd«Iy or xcckless jjc-xshml.
 
-Lk f，*』ti*li A&amp;nhi'afftf, Thia i» not *kt&gt;. 妨，，儼* MEk^ Ik磁做外&#93;.4. Look IntoowThfetavriKS. -triL y«(j 論曲 1 献》u&lt;逐 B»eet vtkk IV，rttlxsr MahJ/ut, hut貫bM at»徽R"畔京 Attrr■•痴《i£n« h**e «1onc in theJr 叫贈 5賞*分”* Anai, at MeL, p ivL harebrained (hai^bwin'dX 鳳 fC AbcpI + 切加"
+Thia i» not *kt&gt;. 妨，，儼* MEk^ Ik磁做外&#93;.4. Lk f，*』ti*li A&amp;nhi'afftf, Look IntoowThfetavriKS. -triL y«(j 論曲 1 献》u&lt;逐 B»eet vtkk IV，rttlxsr MahJ/ut, hut貫bM at»徽R"畔京 Attrr■•痴《i£n« h**e 5賞*分”* Anai, at MeL, p ivL «1onc in theJr 叫贈 harebrained (hai^bwin'dX 鳳 fC AbcpI + 切加"
 
 \+ W4 Ago wiitfii. fittcorreeily, /tairbrafned.) ITavinK “r i»&lt;lt«Lrn»^« uw it wen?, no more l，r“i“ thHti a Imre 1 妙&amp;4y; heedless; reckleag： wild.
-
-Ui*&gt;e・k“*“*" ■/.“*，.》,"，"，，AiCejrL
-
-and to Heme oxhuit in habits. These animals live on cpcti pMinz and construct forms bi the ll&lt;*rl»g&lt;'. Th ere a re w ve ra I 8p&lt;?t io«. hareld (bar-eld), ". &#91;&lt; llttfrltltf,&#93; A duck of
-
-fhb gfiius JlvrrMu, more fully called wtrthent hareld. Harelda (ha-rerdii). w. &#91;N 1^. (Ix-ach, 1S16); also
-
-Uaraltiti; a iniswritinpor inis|&gt;riut for Hartltltt^ 〈Icel. haft Ila (s&gt;» jiiven by Hal(ii&gt;n«vti. but rather Ncrw.) = N&lt;&gt;rw. A«/rH?«, dial, also *"r«厶力 ““"d &lt;A:i*”u) = &lt; &gt;l&gt;!in. hftrthlr (other Sen nth forms are sited: ha^llti, kaUht,etc., a !&gt;e8-&lt;luck (sco(h*s.)); 3&#93;&gt;r：ir“ &#93;&lt;-el. Sw. has, Dan. Korw. htu\ the sen (吋"上"吗心力"力： 人"什n；the mccuM (dement is jM-rhujis a oxi-nation of Teel. &lt;&gt;ml (“nd-) = Dan. itiifl. &lt;'t&lt; .. ihiek: S057r“K"l.&#93; A genus of si.-a-&lt;lufki£t us th・ family Anatidrv ami
 
 O painted foolCABbgc kairhraiffiie litzMss must ha tie M“re cli'Uwa ：itt«n«» thaw might IxcMne a king； f*3E‘^Mr» SUæle 也痴(«4. KrtwR p. 7a Umveand wilepeE&gt;n・...»r&lt;&gt; , xtr^i«vlxl«seaffected »UU liMt and liwi-s (ban the stare-brained &amp;&gt;y. J tv. T»yU^, Work* (cd, JSii), I. 71.8. The har，-brai*d ebattc-r ot a few poll，*#! babbl«TB. C.就”，m“, &lt;)at«s ot Her，® v. harebrainedly (l&gt;Hr,bramUi;, «&lt;/r. In % giddy,
 
 wiki, “r h・e，k*z iiiannrT. " FtuiUe (quoth h«&gt; farvwcit, whose bstdgv 1 )&lt;wg did bcaro, AikI in uty hat full harrfyrattwtt» Ihy XsvrNt did I wearv.
 
-"««:峭/*, FmJt of K^tUr* harebur thK^hrr), “* The bardoeks Arfhum
+"««:峭/*, FmJt of K^tUr*
+
+Mclonetta.
+
+harebur thK^hrr), “* The bardoeks Arfhum
 
 /.«&lt;/&lt;/&gt;,/. Sc«' /，“r，/"ch harecopt, ”. **c %〃”*&gt;/，《 bar®em, “， Kamo as A#rc»4. hare-eyed (har^d), „. Warehful; fearfuL
 
@@ -4901,76 +4950,255 @@ H，'M”Uf、Kiffor, "，，4 ('&lt;&gt;nfua1on faint. »-&gt;i&gt;tlv I i|»iv
 
 ChiipmaH, Ik%«ko| rihx.*'- Hi wry. barefoot Hi：ir7«lf.h ». |&lt; &gt;&amp;.力尹&#91;启“m心.&#93;
 
-“t”i 5 &lt;“，} I =： Sw, ktirf fni sa &gt;&gt;'^ iutr.ttK}r hit I &gt; io&lt;&gt;1 -; W 方"y«t +、?“"?,3;.期%:：&amp;**次'X.，工".j 1. "'h*' f，，“t &lt;，f a, har«"； ■“心m孙”T"**电a.；,iin^..y.
+“t”i 5 &lt;“，} I =： Sw, ktirf fni sa &gt;&gt;'^ iutr.ttK}r hit I &gt; io&lt;&gt;1 -; W 方"y«t +、?“"?,3;.期%:：&amp;**次'X.，工".j \1. "'h*' f，，“t &lt;，f a, har«"； ■“心m孙”T"**电a.；,iin^..y.
 
-Hiibfftmily Fuhguhiur, liaviu^ in the male * pu- neHto tail with tl“* mtrxl wctrices long-&lt;&gt;x- Svrtod. The only Bp«”cs is 〃. filarialu, the lotus AaUed Me% b vety “，叫nan Mat，" the northern hemisphere, al«&gt; cnlled “/dtri，”，，Qd”p““，r. “n，1 ,»«&lt;-■&lt;&lt;*«(Aer/y. The |T”nu，han 3"，lien &gt;&gt;：«ii,,-,1，“g“nH，a, Crf/mawna, anti Mclonetta. harelip ibiir’|i&#93;J).，，. 1. ^\ &lt;'or)genitRl Aasuh* or
+^ «»&lt; v ：im4 MMifhv ：u &lt;i. ^harelip^ed H 亩 r i qw), “，
 
-verticalilivinion of the up&#91;i&lt;&gt;r lip: uncalled from its 8U&#93;&gt;poK«a r&lt;'w*mbianco tn tno lip of a hare. Tit# *1«ft It &lt;K-ca»loiiAl)y r|"«il&lt;(«, t here &gt;&lt;einff • little lobe &gt; &gt;r portion cf ths lip BitHHtrcl Ix'twcin lliu two Huurca. It I* Hiinrically trvaU'd hy «N1,X &gt;«&gt;!&gt;)' paring the oppoftltv &lt;-&lt;1xvm 屮 lh&lt;; Hwurc. an&lt;l in：ibi&lt;nini)iK them In »«umt« ripi»wlfiira t«y r iwktcl niitiiri' until ibvy tutve united.
+2720
 
-Tht» si the r，uH ib n&gt;l I'HMh rtiitihVvi. Me bcslnn at &lt;*tirfvw, and walks till th” "rat. vock. Hr . . , M(uinta file eye and mnkv# th” hare tii&gt;. Shak., Lcat, H&gt;. 4, 2. Thb IniH'-lippfd ^iiekf'r, Onfisniirihia 厶”、m, a (”UsstdinKl £z】i，riu，irka}，l&lt;、f&lt;u' tlie foiifonnrt- t"”x «*f th” rn«&gt;!ith, whkh ^njrm'sts nJuirplip. Th* Jij&gt;f*T II】* if Ooi &#93;，rMrwH1”. I，iu i.&lt; wrv*lty eriWnnMl and 1 hr k&gt;w»r bp is divkt，，l irito in» 紋收足％ &#93;(*!&gt;***. It j» ii1*n*'i ml I介 tLr ««!,&lt;ir.. dii'I n (&lt; w otlierrivi：r»in th« OL必 ^ «»&lt; v ：im4 MMifhv ：u &lt;i. ^harelip^ed H 亩 r i qw), “， 'harem Ih'i*，加 “rh/rzn)
+lady (pl. harim: ri Imruii, the female sex,
 
-Thivii收 a harelip. .”.I Aho htirotn ； Turk; harem, ^ Xt. haram, anythin* forbidden, a xo«m»d pkicc ”v shine, in p：irr jt-nbir wQihcm's st par? rn^nts, wotniu, ttXi -I 1“ Ac. harmu, a
+\3. Tho &#93;&gt;tatiuigaii. or ：“，&gt; sp&lt;n・i&lt;* of the genu* jjtfti^&gt;u-,; z”《ail，，d becinisi-1 hu &lt;l&lt;-n&amp;4yseuther-
 
-TM» Duke here* and in other »«mJio» (or Æontnw, aa the PtimUms tenn them) tuut above 30() concubines.
+whence the occasional E. form harini, kitreem), &lt; hareimu, prohibit, forbid.&#93; 1. lu Turkey,
 
-Str T. Heritert, Travels in Africa, p» 139. 2. I'pJC^tively, the occupants of a harem, con- zist猫我 in a MctlwnmMlau family of the wife, or wives (umial lx to tl»p n mnb« rot four)t female n-ltiiiivs of th箜 liusband, female slaves ot con* cub-Mi^ and K»wst1wv« uunuebs as guardians »A^ &amp;u 雌&amp;献16$. - Seraglio# »in#, ftwt &gt;«然細號 dance for toy, 6 噂》r* Anti -Thelyptliora, L108. 3. A sabred place5 either of the holy eitiea Nsev^ an@ MedinaK 衣圖&#93;*丘 the two harems, «s plfttw prohibited tv in窿强h. &#91;Rare.&#93; Ksrs-WLltf (hiF'm*d% «. ^lad as a March hare. See麻?匕1.
+&lt;”1 t&lt;-&lt; t iw&amp;rmbl，，tlio*!- &lt;)f th- hare. See 1i»i «E u 1 “l&lt;・r “J""*'&lt;‘. — 4f, A loriy. intrruw fool, car
+
+F《yi%・ 2yria, etc” the part ut a dwelling-house,
+
+ried siirwanl, sufh “、i、&gt; »»»i &gt; in some，l，&gt;gs.
+
+iiif ludiug au inclosed courtyard, appmpriated
+
+I； .*“〃，', Book os rh“ I&gt;"!&lt;. — 5. In 加龙：(uj
+
+tc lite female ni^œliers of a 5tohntuinedan sum*
+
+Zui“》a、"；”".、. "，&gt; Sunn- as Imsri^ovt, 1.
+
+ily, and so m&gt;n*tru&lt;，te" as to secure the utmost
+
+hare-footed(hih「fUt 1”1&gt;. ”， Having deiiiiely
+
+seclusion an J pri vavy. tu linlift the corre k|h)u&lt;1-
+
+fiiny »r tfatln-ry l&gt;«I. Ilk" tiiOM1 of a bare: SL
+
+iug ebuJuWrs, offices, and inclosure are called
+
+"&#93;，ilh"1 &lt;&gt;s the pt；irini^：ui.
+
+th；* ;%“△“.
+
+hare-hearted (har?li.ir t，M &gt;. “. Timorous, like
+
+TM» Duke here* and in other »«mJio» (or Æontnw, aa
+
+：t harr : i-usiLv lri^!n&lt; ix il
+
+the PtimUms tenn them) tuut above 30() concubines.
+
+harehound (hiu 'liound ■. ». A hound for hunt-
+
+Str T. Heritert, Travels in Africa, p» 139.
+
+iu^ hares: a jircylKHititl. ('lirtluit r^. &#91;Hare」
+
+\2. I'pJC^tively, the occupants of a harem, con-
+
+hare-kangaroo (ha『 k：ui{i-g；i-ri&gt;"), ». A small
+
+zist猫我 in a MctlwnmMlau family of the wife,
+
+kanpiroo of the 呼力心 f.&lt;i&lt;iti&gt;rji&lt;-gtvti, so e»Ued
+
+or wives (umial lx to tl»p n mnb« rot four)t female n-ltiiiivs of th箜 liusband, female slaves ot con*
+
+from il* rcsvijjblaiK't' U&gt; 述 hur“ in xize aiulcolor.
+
+cub-Mi^ and K»wst1wv« uunuebs as guardians »A^ &amp;u 雌&amp;献16$.
+
+![原书图版（图号待核）](chapter-13-p044-funk-02.jpg)
+
+**原书图版（图号待核）** · 原 PDF 第 44 页 · 右栏
+
+- Seraglio# »in#, ftwt &gt;«然細號 dance for toy, 6 噂》r* Anti -Thelyptliora, L108. \3. A sabred place5 either of the holy eitiea Nsev^ an@ MedinaK 衣圖&#93;*丘 the two harems, «s plfttw prohibited tv in窿强h. &#91;Rare.&#93; Ksrs-WLltf (hiF'm*d% «. ^lad as a March hare. See麻?匕1.
 
 U,m”，'・ »4«y «f toll v?» pue'd over, Afele to wake a eitiren fa»e“》otf /
 
 厦融dleton. Cluwte MMd&gt; iiL 2. harengiform (hn-ren'ji：f6rm), &lt;1. s&lt; NL. A〃-
 
-r«W*% herring, + L. Jbr«»fl, shape.&#93; Shaped like a herring: « term now more restrieted in meaning than cbgidfvrm. — harengus (ba-reng^s), w. &#91;ML- and NL., &lt;
+r«W*% herring, + L. Jbr«»fl, shape.&#93; Shaped meaning than cbgidfvrm. — like a herring: « term now more restrieted in
 
-OF, Abc,〈 OHG. barine,应ri we = A&amp; ha- nnjf, E. herring, q. v.&#93; I. A herring.—8. (cap.) An Aldrovansljne genusi of herriugs. See (Vm-
+Ui*&gt;e・k“*“*" ■/.“*，.》,"，"，，AiCejrL
+
+harengus (ba-reng^s), w. &#91;ML- and NL., &lt;
+
+and to Heme oxhuit in habits. These animals
+
+OF, Abc,〈 OHG. barine,应ri we = A&amp; ha- nnjf, E. herring, q. v.&#93; I. A herring.—8. (cap.)
+
+live on cpcti pMinz and construct forms bi the
+
+An Aldrovansljne genusi of herriugs. See (Vm-
+
+ll&lt;*rl»g&lt;'. Th ere a re w ve ra I 8p&lt;?t io«. hareld (bar-eld), ". &#91;&lt; llttfrltltf,&#93; A duck of
 
 hare-pipet (har^pip), «. &#91;ME. harep^, &gt; AF.
 
+fhb gfiius JlvrrMu, more fully called wtrthent
+
 /，。"2加厶&#93; A snure fur catching hares, Haiti-
 
-The next tyme thou »hal be take; I have a h«rt p^ps iu my purse,
+Harelda (ha-rerdii). w. &#91;N 1^. (Ix-ach, 1S16); also
+
+The next tyme thou »hal be take;
+
+Uaraltiti; a iniswritinpor inis|&gt;riut for Hartltltt^
 
 Tliat stitt 11 be set, Watte, lor eake-
 
-MS. Cantab. FL v.虢 t. no, hare' s-bane (h Lrr' Inin).». Same as uolfs-bnne. hare'斤beard (harz^rd), ". The great mul-
+〈Icel. haft Ila (s&gt;» jiiven by Hal(ii&gt;n«vti. but
+
+I have a h«rt p^ps iu my purse,
+
+rather Ncrw.) = N&lt;&gt;rw. A«/rH?«, dial, also *"r«厶
+
+MS. Cantab. FL v.虢 t. no,
+
+力 ““"d &lt;A:i*”u) = &lt; &gt;l&gt;!in. hftrthlr (other Sen nth
+
+hare' s-bane (h Lrr' Inin).». Same as uolfs-bnne.
+
+forms are sited: ha^llti, kaUht,etc., a !&gt;e8-&lt;luck
+
+hare'斤beard (harz^rd), ". The great mul-
+
+(sco(h*s.)); 3&#93;&gt;r：ir“ &#93;&lt;-el. Sw. has, Dan. Korw.
 
 leu, rt'rbwewm Thnpsw, See 鲫3ct. hare's-colewort (hfirz'koPw^rt), «. Same as
 
+htu\ the sen (吋"上"吗心力"力： 人"什n；the mccuM (dement is jM-rhujis a oxi-nation of Teel. &lt;&gt;ml (“nd-) = Dan. itiifl. &lt;'t&lt; .. ihiek: S057r“K"l.&#93; A
+
 hurrn-ifttHft. kLrs's-Hsr (hara^r), ». 1, A European um-
 
-l»eHiiserous pteng Rtipleitmm rotuniiifalivm, having G标rwte personate leaves, the aurielcd base ¢^11^ round thd stew. Also eallv(l 法呐驚也科郡雖.一A. A T&gt;1阿傳of the cmciferoufl M«vu« Conrittgia^ st either of the species C. ^««&gt; /»■#♦«!«,» a®&amp; V,敏*僦M?, having similar auric- Mate 场財H?3,i8agrd dLr«'s-«»r. Phylli» «Mo, n "aMvx”# 旬滲 tM»ary Islanfls,粧Ian銀ni; to the SvlriaeetB^ hare's-foot thii尸'stit£ 设.1. The imr^s-foot
+l»eHiiserous pteng Rtipleitmm rotuniiifalivm,
+
+genus of si.-a-&lt;lufki£t us th・ family Anatidrv ami
+
+having G标rwte personate leaves, the aurielcd base ¢^11^ round thd stew. Also eallv(l
+
+![原书图版（图号待核）](chapter-13-p044-funk-03.jpg)
+
+**原书图版（图号待核）** · 原 PDF 第 44 页 · 右栏
+
+法呐驚也科郡雖.一A. A T&gt;1阿傳of the cmciferoufl M«vu« Conrittgia^ st either of the species C. ^««&gt; /»■#♦«!«,» a®&amp; V,敏*僦M?, having similar auric- Mate 场財H?3,i8agrd dLr«'s-«»r. Phylli» «Mo, n "aMvx”# 旬滲 tM»ary Islanfls,粧Ian銀ni; to the SvlriaeetB^ hare's-foot thii尸'stit£ 设.1. The imr^s-foot
 
 tfefoil, «r LLMit-kiot clover, Tri folium arvc»»e. Also «'rtlled hnr求矶—2. A tree, Oehroma 4«- A»/i««, bt»lon^i»g to the Natural Qtder JZu?rae6ff, % Tiatiye ok tr«pieal Aœtiwa^ the wood of whn»h is very light, «M therefore well adapted for r*fl &amp; hn&amp;ts, etc：. It derifea Us name fn»a the silks-&lt;^ttin» of the .mH, whirh juwUutk* from theopeu- in«« in the large /mH sktLi UehiBcvnep, and rewmb】e» the “aM,# a hare. Thiscottou is used In BtumnKCUBhlolXaiMi a&gt;w».—T»L*^a-t«^L«i»»«, a fem &lt;DavaS»a CanaHewif)
 
-I MU jœ the t；a»*rr and Mad elm islanda, And »I*ot«m&gt;6 *»n the a"蔭Wn&amp;ntaj;；L;J of both Africa and Europe. Tw name Ib asM to r«ter to fta Body, creeping rhiccma. Tb« &lt;t*»k)b are broadly triangnlh. front 8 to &#93;binches In 工1*開， twice, or thrtce-jamiate, the pinnules eat into Harrow lofee*. -tx) k;Jusfuni is whitish, and deeply lull cup^haped. In Anatralia Uite name Is given to 〃 jwi**/#. See DaaMta. —BWs-foot trefoil 纣 clow. See riowr, 1. h&amp;re's-lettuce (bara^icVis), « A composite
+I MU jœ the t；a»*rr and Mad elm islanda, And »I*ot«m&gt;6 *»n the a"蔭Wn&amp;ntaj;；L;J of both Africa and Europe. Tw
 
-plftnt, f&gt;rmchns oltracen^, better known a» iww- ihitfth：, a favorite food of hares. Also called har(^»~c.t&gt;lncort,妬*8T嗣a货,and hare-thistle. See «SohcA«# and sow-tnisUa. hare'a-palace (h》rMpal‘疆),w. Same a« tar^g-
+Hiibfftmily Fuhguhiur, liaviu^ in the male * pu-
+
+name Ib asM to r«ter to fta Body, creeping rhiccma. Tb«
+
+neHto tail with tl“* mtrxl wctrices long-&lt;&gt;x-
+
+&lt;t*»k)b are broadly triangnlh. front 8 to &#93;binches In 工1*開，
+
+Svrtod. The only Bp«”cs is 〃. filarialu, the lotus AaUed
+
+twice, or thrtce-jamiate, the pinnules eat into Harrow lofee*. -tx) k;Jusfuni is whitish, and deeply lull cup^haped. In
+
+Me% b vety “，叫nan Mat，" the northern hemisphere, al«&gt; cnlled “/dtri，”，，Qd”p““，r. “n，1 ,»«&lt;-■&lt;&lt;*«(Aer/y. The
+
+Anatralia Uite name Is given to 〃 jwi**/#. See DaaMta. —BWs-foot trefoil 纣 clow. See riowr, 1.
+
+|T”nu，han 3"，lien &gt;&gt;：«ii,,-,1，“g“nH，a, Crf/mawna, anti
+
+h&amp;re's-lettuce (bara^icVis), « A composite
+
+harelip ibiir’|i&#93;J).，，. 1. ^\ &lt;'or)genitRl Aasuh* or
+
+plftnt, f&gt;rmchns oltracen^, better known a» iww- ihitfth：, a favorite food of hares. Also called
+
+verticalilivinion of the up&#91;i&lt;&gt;r lip: uncalled from
+
+har(^»~c.t&gt;lncort,妬*8T嗣a货,and hare-thistle.
+
+its 8U&#93;&gt;poK«a r&lt;'w*mbianco tn tno lip of a hare. Tit# *1«ft It &lt;K-ca»loiiAl)y r|"«il&lt;(«, t here &gt;&lt;einff • little lobe &gt; &gt;r
+
+See «SohcA«# and sow-tnisUa.
+
+portion cf ths lip BitHHtrcl Ix'twcin lliu two Huurca. It
+
+hare'a-palace (h》rMpal‘疆),w. Same a« tar^g-
+
+I* Hiinrically trvaU'd hy «N1,X &gt;«&gt;!&gt;)' paring the oppoftltv &lt;-&lt;1xvm 屮 lh&lt;; Hwurc. an&lt;l in：ibi&lt;nini)iK them In »«umt«
 
 It-truce. hare'B-parsley (hirsTMriH), «. An umbel-
 
-iis^mns plant, Aiithrf»cttii syJmffM, common in EuTnpi、 haT6*3"tail (bin^til).«. 1. A specie* of eot-
+ripi»wlfiira t«y r iwktcl niitiiri' until ibvy tutve united.
 
-t on-grass,直“州”2両 rafiinatvw, conimon in EnrojH! an&lt;J Korth A merica. It «»vl&lt;m«» to the n»ti“ mt onkt C*«wce後 Hitd i» related to IKv vltilt-ntuheB "lid hufEahr, ; hot the twist無* »f the perianth are numvrauN, am) l^mtne 曲臟^國 in lh&lt;&gt; «,^tWA fniit initt 1&gt;tui&gt;r» like ftrase nf 枕tttr叫，&amp;h痴h &lt;» this 咿el&lt;s« ire white, and form it M1 or小:恤”£h稼 宛hteh ta bean修纨纯啲喇 u&gt; Uw tnll c&gt;( ” hmr ^-.-/ ,»r6&gt;M-^n&gt;ja •»&lt;! K&gt;i^jAorMf. Al“，caikil A"''*1.0"符3机 2. M»&gt; ha ks's-kM grass (which wee, under 0ww). Ku«'&gt;-taU rush. 8«« det 1, »v»»e. ba#e$%aue ih』r、Mn}. a. A memorinl atene,
+Tht» si the r，uH ib n&gt;l I'HMh rtiitihVvi. Me bcslnn at
+
+iis^mns plant, Aiithrf»cttii syJmffM, common
+
+file eye and mnkv# th” hare tii&gt;. Shak., Lcat, H&gt;. 4, &lt;*tirfvw, and walks till th” "rat. vock. Hr . . , M(uinta
+
+in EuTnpi、 haT6*3"tail (bin^til).«. 1. A specie* of eot-
+
+t on-grass,直“州”2両 rafiinatvw, conimon in
+
+\2. Thb IniH'-lippfd ^iiekf'r, Onfisniirihia 厶”、m,
+
+EnrojH! an&lt;J Korth A merica. It «»vl&lt;m«» to the n»ti“
+
+a (”UsstdinKl £z】i，riu，irka}，l&lt;、f&lt;u' tlie foiifonnrt- t"”x «*f th” rn«&gt;!ith, whkh ^njrm'sts nJuirplip. Th*
+
+mt onkt C*«wce後 Hitd i» related to IKv vltilt-ntuheB "lid hufEahr, ; hot the twist無* »f the perianth are numvrauN,
+
+Jij&gt;f*T II】* if Ooi &#93;，rMrwH1”. I，iu i.&lt; wrv*lty eriWnnMl and
+
+am) l^mtne 曲臟^國 in lh&lt;&gt; «,^tWA fniit initt 1&gt;tui&gt;r» like
+
+1 hr k&gt;w»r bp is divkt，，l irito in» 紋收足％ &#93;(*!&gt;***. It j»
+
+ftrase nf 枕tttr叫，&amp;h痴h &lt;» this 咿el&lt;s« ire white, and form
+
+ii1*n*'i ml I介 tLr ««!,&lt;ir.. dii'I n (&lt; w otlierrivi：r»in th« OL必
+
+it M1 or小:恤”£h稼 宛hteh ta bean修纨纯啲喇 u&gt; Uw tnll c&gt;( ” hmr ^-.-/ ,»r6&gt;M-^n&gt;ja •»&lt;! K&gt;i^jAorMf. Al“，caikil
+
+Thivii收 a harelip. .”.I Aho htirotn ；
+
+A"''*1.0"符3机
+
+'harem Ih'i*，加 “rh/rzn)
+
+\2. M»&gt; ha ks's-kM grass (which wee, under 0ww). Ku«'&gt;-taU rush. 8«« det 1, »v»»e.
+
+Turk; harem, ^ Xt. haram, anythin* forbidden,
+
+ba#e$%aue ih』r、Mn}. a. A memorinl atene,
+
+a xo«m»d pkicc ”v shine, in p：irr jt-nbir wQihcm's st par? rn^nts, wotniu, ttXi -I 1“ Ac. harmu, a
 
 ar!» i，，*u m»r^LM8 &amp; Wuudary; a hoarstooe ：
 
-图13.22:西奥多•德•文尼，《世纪词典与百科全书》，1889 - 1891年。
+![图 13.22](chapter-13-p044-f13-22-01.jpg)
+
+**图 13.22** · 原 PDF 第 44 页 · 跨栏
+
+*原书图注首行（文字层转写）：西奥多•德•文尼，《世纪词典与百科全书》，1889 - 1891年。*
 
 版权信息：University of California Libraries
 
-第 13 章 美国( 1840—1900) 414
+第 13 章 美国( 1840—1900)
 
-### 页图 45–48
-
-<details>
-<summary>展开原书页图（PDF p. 45–48）</summary>
-
-[![原书扫描页 45–48](chapter-13-p045-048.jpg)](chapter-13-p045-048.jpg)
-
-</details>
+414
 
 ## PDF p. 45
-
-[查看此页原图](chapter-13-p045-048.jpg)
 
 出现在1892年。这份报纸以阿拉伯字体印刷，
 
@@ -5036,6 +5264,8 @@ Alexandre Skeete, 1874-卒年不详)祖籍为应属
 
 圭亚那，他曾在波士顿和国外学习绘画。《黑人
 
+415
+
 之声》(Voice of the Negro)是一个出现在 1904 3k 1
 
 至1908年之间的刊物，它刊登了黑人艺术家、
@@ -5096,11 +5326,9 @@ Alexandre Skeete, 1874-卒年不详)祖籍为应属
 
 1891 年《国际版权法》(International Copyright
 
-415 世界设计史1
+世界设计史1
 
 ## PDF p. 46
-
-[查看此页原图](chapter-13-p045-048.jpg)
 
 As)通过，美国的出版商才开始自由地翻印英
 
@@ -5166,6 +5394,8 @@ Beardsley)那摄人心魄的插图的奥斯卡■王尔德
 
 追随者。当然，在凯姆斯科特的影响自生自灭之
 
+第 13 章 美国( 1840—1900)
+
 后，科普蓝和戴公司专门做一种简朴而有秩序的
 
 风格，这种风格一直是其书籍的主要特征，直至
@@ -5230,11 +5460,9 @@ Bradley, 1868—1962年)以及克劳德・费耶特•布
 
 高品质的书籍，尤其是布鲁斯•罗杰斯设计的那
 
-第 13 章 美国( 1840—1900) 416
+416
 
 ## PDF p. 47
-
-[查看此页原图](chapter-13-p045-048.jpg)
 
 几本。
 
@@ -5262,11 +5490,17 @@ Like the river in ytmde r val ley .whose sint drops How ^omsameieltfFthu weeps i
 
 My growth ran almost its entire eaurse in the da&amp;ness where I was hom. The innermost debits of my home were $0 Ear within the bowels of the mountain, that I &amp;honld not have known in whidi direction theepening lay, had it n« been chat the mnds at times blew in andcaused a ruck^n coolness and confusioiLSome&lt; times, too, my mot bet reuiroed. bringing with her the perfume of che valleys, ex dnpping wet from the streams towhichshe resorted Now, these her Itome^comings, although they told me ruughc ok the valleys or the nrean1slycL bang attended byemanatkww Me from, distutbetl my thoughts, and I wandered about, all agitated, amidst my darkness. *Wha^'T would uyco mysel£'are these places co which my mother goes xnd what power reignichete wh ich aim/ mons her so frequently ? To what influences is one chere exposed,
 
-图13.23：莫里斯•德•盖兰的《杉多尔》，以布鲁斯•罗杰斯的杉多尔字
+![图 13.23](chapter-13-p047-f13-23-01.jpg)
+
+**图 13.23** · 原 PDF 第 47 页 · 左栏
+
+*原书图注首行（文字层转写）：莫里斯•德•盖兰的《杉多尔》，以布鲁斯•罗杰斯的杉多尔字*
 
 体排印，1915年。
 
 版权信息：Beinecke Rare Book and Manuscript Library, Yale University
+
+417
 
 一本书是一个有机体，由不同的成分构成，如纸
 
@@ -5332,13 +5566,15 @@ Company)的子公司，他在那儿开始了书籍设计
 
 系的美国书籍设计师。事实上，莫里斯就已回到
 
-417 世界设计史1
+世界设计史1
 
 ## PDF p. 48
 
-[查看此页原图](chapter-13-p045-048.jpg)
+![图 13.24](chapter-13-p048-f13-24-01.jpg)
 
-图13.24:伯特伦•格罗夫纳"古德休，《圣坛之书》1896年。
+**图 13.24** · 原 PDF 第 48 页 · 左栏
+
+*原书图注首行（文字层转写）：伯特伦•格罗夫纳"古德休，《圣坛之书》1896年。*
 
 版权信息-Courtesy The Newberry Library, Chic ago, wing_zp_883_m546_00
 
@@ -5372,6 +5608,8 @@ Company)的子公司，他在那儿开始了书籍设计
 
 3" 波士顿建筑师伯特伦•格罗夫纳•古德休(Bertram
 
+第 13 章 美国( 1840—1900)
+
 Grosvenor Goodhue, 1869—1924 年)设计，用
 
 三年时间完成(图13.24) o古德休为这本书设
@@ -5402,20 +5640,9 @@ Horne ),此人曾与马克穆多(Mackmurdo )和
 
 比马》(The Hobby Horse )的创作，设计过四
 
-第 13 章 美国( 1840—1900) 418
-
-### 页图 49–52
-
-<details>
-<summary>展开原书页图（PDF p. 49–52）</summary>
-
-[![原书扫描页 49–52](chapter-13-p049-052.jpg)](chapter-13-p049-052.jpg)
-
-</details>
+418
 
 ## PDF p. 49
-
-[查看此页原图](chapter-13-p049-052.jpg)
 
 本书。霍恩在热衷工艺美术运动之后也对文艺
 
@@ -5459,7 +5686,7 @@ Types: Their History, Forms and Use),为印刷业
 
 现早先范例的简朴优点。罗杰斯不断吸纳法兰西
 
-384 和威尼斯的样本，而阿普迪克则回到了早期不列
+和威尼斯的样本，而阿普迪克则回到了早期不列 384
 
 颠风格。当然，对于二人而言，他们与工艺美术
 
@@ -5476,6 +5703,8 @@ Types: Their History, Forms and Use),为印刷业
 Hooper )是在19世纪40年代早期开始运作的，
 
 尽管我们不知道谁是最先开始的。他们并没有制
+
+419
 
 作广告，而是从客户那里接受广告，并置于不同
 
@@ -5537,11 +5766,9 @@ MK
 
 重期刊广告。在1860年至1890年之间，美国
 
-419 世界设计史1
+世界设计史1
 
 ## PDF p. 50
-
-[查看此页原图](chapter-13-p049-052.jpg)
 
 平版印刷公司的数量增长了 10倍，从60家增长
 
@@ -5601,11 +5828,13 @@ Bros.)试图将其市场拓展到北方。他们委托别
 
 成就的艺术家的画风，这些匠人在技巧上的娴熟
 
-386 多于心灵的敏感。附加文字于海报图像之上需要
+多于心灵的敏感。附加文字于海报图像之上需要 386
 
 艺术具有特殊的才能，可以将文字直接刻在石板
 
 之上，但必须是反刻。平版印刷的文字，在艺术
+
+第 13 章 美国(1840—1900)
 
 家想象的范围内可以尽情发挥，往往会显得特别
 
@@ -5671,15 +5900,17 @@ Penfield, 1866—1925年)，此人曾在艺术学生联
 
 情。潘菲尔德的绘画风格是松弛的，并且，同谢
 
-第 13 章 美国(1840—1900) 420
+420
 
 ## PDF p. 51
 
-[查看此页原图](chapter-13-p049-052.jpg)
-
 HARPE R3 ^EfiUARY
 
-图13.25:爱德华•潘菲尔德，哈珀杂志，招贴，1897年。
+![图 13.25](chapter-13-p051-f13-25-01.jpg)
+
+**图 13.25** · 原 PDF 第 51 页 · 左栏
+
+*原书图注首行（文字层转写）：爱德华•潘菲尔德，哈珀杂志，招贴，1897年。*
 
 版权信息：Library of Congress, LC-USZC4-1014
 
@@ -5712,6 +5943,8 @@ JC 莱恩德克(J. C. Leyendecker, 1874—1971 )
 和帕里什。期刊的海报与剧院、马戏团和其他演
 
 出公司的大幅海报有所不同，它们尺幅较小，因
+
+421
 
 为它们是为书店和报摊设计的。它们不是印在石
 
@@ -5773,11 +6006,9 @@ JC 莱恩德克(J. C. Leyendecker, 1874—1971 )
 
 Thomson)所说，19世纪末，商业画家受雇于
 
-421 世界设计史1
+世界设计史1
 
 ## PDF p. 52
-
-[查看此页原图](chapter-13-p049-052.jpg)
 
 五个行业：印刷，书籍报刊出版，平版印刷和招
 
@@ -5819,13 +6050,29 @@ Bradley, 1868—1962年)一类的独立设计师们力
 
 勃勃的商贸文化，从A.H.安德鲁有限公司(A. H.
 
-A DI* SERDV UPON R0ASY PIG
+A DI* SERDV
 
-ESSAYS I of ELIA I Witk a Note on / LAMBS UTE喊 ARY MOTIVE D N Ct»us Lausuokl 牍 Hooper^ R
+ESSAYS I of ELIA I Witk a Note on /
 
-图13.26:弗莱德•高迪，《论烤猪》，魏乐志印刷所，1904年。
+UPON
+
+LAMBS UTE喊 Hooper^ R
+
+R0ASY
+
+ARY MOTIVE D N Ct»us Lausuokl 牍
+
+PIG
+
+![图 13.26](chapter-13-p052-f13-26-01.jpg)
+
+**图 13.26** · 原 PDF 第 52 页 · 左栏
+
+*原书图注首行（文字层转写）：弗莱德•高迪，《论烤猪》，魏乐志印刷所，1904年。*
 
 版权信息：University of California Libranes
+
+第 13 章 美国(1840-1900)
 
 Andrews and Company )的家具制造到蒙哥马利-
 
@@ -5891,20 +6138,9 @@ Andrews and Company )的家具制造到蒙哥马利-
 
 从一开始，她就表现出一种页面构图的天赋，这一
 
-第 13 章 美国(1840-1900) 422
-
-### 页图 53–56
-
-<details>
-<summary>展开原书页图（PDF p. 53–56）</summary>
-
-[![原书扫描页 53–56](chapter-13-p053-056.jpg)](chapter-13-p053-056.jpg)
-
-</details>
+422
 
 ## PDF p. 53
-
-[查看此页原图](chapter-13-p053-056.jpg)
 
 直是她的长项。"
 
@@ -5942,23 +6178,47 @@ W.A.威金斯(W. A. Dwiggins)和奥斯瓦尔德•库
 
 厄姆。但由于在那里无法生存，他们又迁至工作
 
-加 d$ the Styi? In Slack Letters • a* ・*・・“” Early printers we loud in tkir praise
+■RRDLEY
+
+■ •Mt
+
+加 d$ the Styi?
+
+由国1伽 printers of 145c used
+
+bold Block Wtkrs so that they coak!妙倒 detection hi 脈ir many
+
+In Slack Letters
+
+“命1議加曲 or a hazardous nalv«
+
+• a*
+
+吼^£ pages al earh boom w《rMr large
+
+・*・・“”
+
+U or 繼順個 1«/• xtittH qiunn. and
+
+Early printers we
+
+ven ibtrHon oubrois aid ■伽曲，• flwu IIVuacR sl Utikt, wasslKnrsilointTMliia tbc
+
+loud in tkir praise
 
 Gothic went out of fashion in CureiK and Trance at the end oftbei6ib century
 
-■RRDLEY
+![图 13.27](chapter-13-p053-f13-27-01.jpg)
 
-■ •Mt M «*M» 由国1伽 printers of 145c used
+**图 13.27** · 原 PDF 第 53 页 · 左栏
 
-bold Block Wtkrs so that they coak!妙倒 detection hi 脈ir many “命1議加曲 or a hazardous nalv«
-
-吼^£ pages al earh boom w《rMr large U or 繼順個 1«/• xtittH qiunn. and ven ibtrHon oubrois aid ■伽曲，• flwu IIVuacR sl Utikt, wasslKnrsilointTMliia tbc
-
-图13.27：威尔•布拉德利，选自《印刷字体样本》的布拉德利字体，美国
+*原书图注首行（文字层转写）：威尔•布拉德利，选自《印刷字体样本》的布拉德利字体，美国*
 
 字体创建者，1897年。
 
 版权信息：University of California libraries
+
+423
 
 机会更多的纽约。在1908年，一次火灾毁掉了
 
@@ -6002,6 +6262,8 @@ Bradley )这样一位有才华的对于字体有着特殊
 
 挑逗，他只是采用这位英国画家的风格来描绘
 
+M «*M»
+
 自己温婉纯洁的任务而已。
 
 布拉德利在1894年获得了第一个重要的委
@@ -6024,11 +6286,9 @@ Printer)的印刷业期刊邀请他设计永久性封面。
 
 出版后，一直在搜寻新字体创意的美国铸字厂买
 
-423 世界设计史1
+世界设计史1
 
 ## PDF p. 54
-
-[查看此页原图](chapter-13-p053-056.jpg)
 
 下了他的字体专利权，并以布拉德利体为名发行
 
@@ -6094,6 +6354,8 @@ Are Trumps )做的广告都体现出他使插图与字
 
 刷收藏中研习过这种风格。1898年，韦赛德印
 
+第 13 章 美国(1840-1900)
+
 刷所处于财政困境，于是布拉德利进入了他在纽
 
 约的艺术指导和设计师生涯的一个新的、更为商
@@ -6154,15 +6416,17 @@ Pemberton )的记账人。罗宾逊还设计了书写式
 
 色牛仔裤的商标描绘了两匹马在用力将一条李
 
-第 13 章 美国(1840-1900) 424
+424
 
 ## PDF p. 55
-
-[查看此页原图](chapter-13-p053-056.jpg)
 
 LEVI STRAUSS &amp; GO.
 
 FACTORY-SAN FRANCISCO*CAL. COPPER RIVETED
+
+![原书图版（图号待核）](chapter-13-p055-funk-02.jpg)
+
+**原书图版（图号待核）** · 原 PDF 第 55 页 · 跨栏
 
 T ft A O E
 
@@ -6190,9 +6454,15 @@ Voice）商标里，也显现出类似的夸张，它源自
 
 里买的一张油画。在这张画里，小狗尼帕对于唱
 
-图13.29:法兰西斯•巴罗，主人的声音，1889年。
+![图 13.29](chapter-13-p055-f13-29-01.jpg)
+
+**图 13.29** · 原 PDF 第 55 页 · 左栏
+
+*原书图注首行（文字层转写）：法兰西斯•巴罗，主人的声音，1889年。*
 
 版权信息：© Bettmann/CORBIS
+
+425
 
 机十分关注，仿佛那录音是它的主人的声音似
 
@@ -6230,11 +6500,9 @@ Ayer）就想出了国家饼干公司新产品的名称，尤
 
 解为“该睡觉了"）之间的一种文字游戏。
 
-425 世界设计史1
+世界设计史1
 
 ## PDF p. 56
-
-[查看此页原图](chapter-13-p053-056.jpg)
 
 19世纪末，美国制造业的种族隔离因素在
 
@@ -6266,8 +6534,6 @@ Ayer）就想出了国家饼干公司新产品的名称，尤
 
 让人想起一种自发式的煎饼混合原料。
 
-WUMW
-
 •参考文献
 
 文献综述
@@ -6291,6 +6557,14 @@ Manufactures in the United States, Vol. 2,1860—
 1893)是对美国制造业的一次广泛考察，而格
 
 伦•波特(Glen Porter)的《大企业的崛起，
+
+第 13 章美国( 1840—1900)
+
+WUMW
+
+![原书图版（图号待核）](chapter-13-p056-funk-01.jpg)
+
+**原书图版（图号待核）** · 原 PDF 第 56 页 · 右栏
 
 1860—1910》(The Rise of Big Business, 1860— ”10)揭示了业务的扩展在19世纪时期成为设
 
@@ -6316,20 +6590,9 @@ Philadelphia )、约翰•马斯(John Maass )的
 
 《辉煌的企业：1876年百年纪念展以及首席建
 
-第 13 章美国( 1840—1900) 426
-
-### 页图 57–60
-
-<details>
-<summary>展开原书页图（PDF p. 57–60）</summary>
-
-[![原书扫描页 57–60](chapter-13-p057-060.jpg)](chapter-13-p057-060.jpg)
-
-</details>
+426
 
 ## PDF p. 57
-
-[查看此页原图](chapter-13-p057-060.jpg)
 
 筑师 H.J.施瓦茨曼》(The Glorious Enterprise:
 
@@ -6395,6 +6658,8 @@ of American Design, 1875—1900 )中洞察 了手工
 
 艺者和企业家的动态。关于家具设计方面的书目
 
+427
+
 有莎朗，达林(Sharon Darling )的展览目录，《芝
 
 加哥家具：艺术，工艺与产业，1833—1933》
@@ -6459,11 +6724,9 @@ in Furniture Manufacture) o关于美国工艺美术
 
 Crafts Movement in America, 1876—1916)是最早
 
-427 世界设计史1
+世界设计史1
 
 ## PDF p. 58
-
-[查看此页原图](chapter-13-p057-060.jpg)
 
 的出版物之一。其他的包括埃琳•鲍里斯(Eileen
 
@@ -6529,6 +6792,8 @@ Wallis and Joseph Whitworth)对于研究美国制造
 
 业来说是一个必不可少的文件。
 
+第 13 章 美国(1840~1900)
+
 有关美国的技术和发明主题的书籍有很多。
 
 包括爱德华• W.拜伦(Edward W. Byron )的《十九
@@ -6593,11 +6858,9 @@ Technology)专注于女性发明家的研究。鲍里
 
 斯•艾米特(Boris Emmet)和约翰• E.约伊克
 
-第 13 章 美国(1840~1900) 428
+428
 
 ## PDF p. 59
-
-[查看此页原图](chapter-13-p057-060.jpg)
 
 (John E. Jeuck)的著作《目录与计数：西尔斯♦罗
 
@@ -6663,6 +6926,8 @@ America )对美国平版印刷进行了比较好的介绍。
 
 苏珊•奥特斯•汤普森(Susan Otis Thompson)
 
+429
+
 的《美国图书设计与威廉-莫里斯》(American
 
 Book Design and William Morris)。塞巴斯蒂安♦卡
@@ -6727,11 +6992,9 @@ Day )和《重新评估》(A Reevaluation ),描述
 
 了 一个非洲裔美国工匠的职业生涯。而斯蒂芬•劳
 
-429 世界设计史1
+世界设计史1
 
 ## PDF p. 60
-
-[查看此页原图](chapter-13-p057-060.jpg)
 
 瑞，琼斯(Steven Loring Jones)在 1995 年第 2
 
@@ -6794,6 +7057,8 @@ London: Louisiana State University Press, 1981.
 Burg, David F. Chicago's White City of 1893.
 
 Lexington: University Press of Kentucky, 1976.
+
+第 13 章 美国( 1840—1900)
 
 Byrn, Edward W. The Progress of Invention
 
@@ -6859,22 +7124,9 @@ Darling, Sharon. Chicago Furniture'. Art, Craft
 
 &amp; Industry, 1833—1933. New York and London: W.
 
-第 13 章 美国( 1840—1900) 430
-
-### 页图 61–63
-
-<details>
-<summary>展开原书页图（PDF p. 61–63）</summary>
-
-[![原书扫描页 61–63](chapter-13-p061-063.jpg)](chapter-13-p061-063.jpg)
-
-</details>
+430
 
 ## PDF p. 61
-
-[查看此页原图](chapter-13-p061-063.jpg)
-
-395
 
 W. Norton, 1984.
 
@@ -6916,6 +7168,8 @@ Vintage Books, 1985.
 
 Gere, Charlotte and Michael Whiteway.
 
+395
+
 Nineteenth Century Design. From Pugin to
 
 Mackintosh. London: Weidenfeld &amp; Nicholson,
@@ -6939,6 +7193,8 @@ New York and London: W.W. Norton, 1975 ( c.
 1948).
 
 The Great Industries of the United States.
+
+431
 
 Hartford, Chicago, and Cincinnati: J. B. Bun, Hyde
 
@@ -7004,11 +7260,9 @@ NY: American Life Foundation, 1973.
 
 Macdonald, Stuart. The History and Philosophy
 
-431 世界设计史1
+世界设计史1
 
 ## PDF p. 62
-
-[查看此页原图](chapter-13-p061-063.jpg)
 
 of Art Education. New York: American Elsevier
 
@@ -7074,6 +7328,8 @@ Museum of Art; New Haven and London: Yale
 
 University Press, 2002.
 
+第 13 章 美国(1840—1900)
+
 Porter, Glen, The Rise of Big Business, 1860—
 
 \1910. Arlington Heights, IL: AHM Publishing
@@ -7138,11 +7394,9 @@ Shea, John G. The American Shakers and Their
 
 Furniture. New York: Van Nostrand Reinhold, 1971.
 
-第 13 章 美国(1840—1900) 432
+432
 
 ## PDF p. 63
-
-[查看此页原图](chapter-13-p061-063.jpg)
 
 Singer, Charles, E. J. Hoknyard, A. R. Hall, and
 
@@ -7204,6 +7458,8 @@ Wood, James Playsted. Magazines in the
 
 United States, 3rd ed. New York: The Ronald Press
 
+433
+
 Company, 1971.
 
 论文
@@ -7260,4 +7516,4 @@ Art History Department, University of Illinois,
 
 Chicago, 1993.
 
-433 世界设计史1
+世界设计史1

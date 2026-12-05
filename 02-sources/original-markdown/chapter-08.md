@@ -1,21 +1,10 @@
 # 第8章 欧洲与美国的工业革命
 
-原书文件：`第8章 欧洲与美国的工业革命.pdf` · 38 个原 PDF 物理页 · [图文来源总目录](README.md)
+原书文件：`第8章 欧洲与美国的工业革命.pdf` · 38 个原 PDF 物理页 · [原书图文总目录](README.md)
 
-这是原书的可搜索文字层和压缩页图，不是重新排版的校勘稿。每 4 页共用一张页图，点击可放大；页图保留原版插图和原始页序。原 PDF 页码从 1 起算，与书上印刷页码不同。OCR、分栏、特殊字符和断行都可能误识，引用请以扫描图或备份原件为准。
-
-### 页图 1–4
-
-<details>
-<summary>展开原书页图（PDF p. 1–4）</summary>
-
-[![原书扫描页 1–4](chapter-08-p001-004.jpg)](chapter-08-p001-004.jpg)
-
-</details>
+按原 PDF 物理页分节。同页以原书栏序组织，图版只截取插图、封面或图表本身，放回对应图注前；图下注明原图号、原页与栏位。Markdown 的单栏流不复刻扫描页的像素坐标。文字为底本的可搜索文字层，图注转写未逐条校勘，请勿当作核准引文。
 
 ## PDF p. 1
-
-[查看此页原图](chapter-08-p001-004.jpg)
 
 第8章 欧洲与美国的工业革命
 
@@ -23,9 +12,7 @@
 
 ## PDF p. 2
 
-[查看此页原图](chapter-08-p001-004.jpg)
-
-171 -起源于英国
+-起源于英国 171
 
 "工业革命" 一词的广泛应用源自历史学家
 
@@ -51,9 +38,15 @@ Darby)首次在高炉中使用焦炭提炼铁矿石、煤
 
 的英国铁匠达比( 1678-1717年)成功地从烧
 
+![原书图版（图号待核）](chapter-08-p002-funk-01.jpg)
+
+**原书图版（图号待核）** · 原 PDF 第 2 页 · 左栏
+
 图8Q1:珍妮纺纱机，1764年。
 
 版权信息：Image Asset Management Ltd./Alamy
+
+第8章 欧洲与美国的工业革命(1750-1830 )
 
 红的炭中制得焦炭，从而使得钢铁生产变得成本
 
@@ -119,11 +112,9 @@ New Jerusalem)中写道，"黑暗的磨坊"正在
 
 工厂体系并不完全是工业革命的首创，但是
 
-第8章 欧洲与美国的工业革命(1750-1830 ) 190
+190
 
 ## PDF p. 3
-
-[查看此页原图](chapter-08-p001-004.jpg)
 
 与工业革命前不同的是工厂扩张的规模，其不断
 
@@ -189,6 +180,8 @@ Wealth of Nations)中称赞自由市场是资本主义
 
 贵族和皇室。工厂系统并没有立即取代从中世纪
 
+191
+
 以来由行会孵育的手工艺生产系统，但是它确实
 
 创造了另一种形式的生产，即依靠不同的专家而
@@ -253,13 +246,15 @@ Catch-Me-Who-Can )，但他之后放弃了蒸汽引
 
 释放蒸汽是后世机车美学设计改进的对象，但是
 
-191 世界设计史1
+世界设计史1
 
 ## PDF p. 4
 
-[查看此页原图](chapter-08-p001-004.jpg)
+![原书图版（图号待核）](chapter-08-p004-funk-01.jpg)
 
-1——.i ......... ， + f
+**原书图版（图号待核）** · 原 PDF 第 4 页 · 跨栏
+
+1——.i ......... ，
 
 困8.02:理查德•特里维西克，煤溪谷蒸汽火车头，1803年。
 
@@ -299,6 +294,10 @@ Pease, 1767—1858 年)在斯托克顿(Stockton)
 
 在了其他铁路线上，如利物浦-曼彻斯特的规划
 
+第8章 欧洲与美国的工业革命(1750—1830)
+
+\+ f
+
 线路。1829年，他和儿子罗伯特(Robert) 一起
 
 推出了新式机车"火箭号"(Rocket),并以每 174
@@ -333,20 +332,9 @@ Society of Arts ),并希望以奖励新点子的方式孵
 
 造业和贸易等不同领域的获奖者。新创意以宣传
 
-第8章 欧洲与美国的工业革命(1750—1830) 192
-
-### 页图 5–8
-
-<details>
-<summary>展开原书页图（PDF p. 5–8）</summary>
-
-[![原书扫描页 5–8](chapter-08-p005-008.jpg)](chapter-08-p005-008.jpg)
-
-</details>
+192
 
 ## PDF p. 5
-
-[查看此页原图](chapter-08-p005-008.jpg)
 
 册或文章形式进行发表，并且将新发明的图像以
 
@@ -412,6 +400,8 @@ Society of Arts ),并希望以奖励新点子的方式孵
 
 目和印度东孟加拉邦铁路线项目中任职顾问。
 
+193
+
 布鲁内尔和史蒂芬孙两人都广泛涉及铁路发
 
 展；前者的社会优势、留学经历、成功父亲的指
@@ -476,13 +466,15 @@ Great Eastern ),由桨和螺旋桨共同驱动。
 
 家具业中尤为突出。当时的家具生产中心是伦敦，
 
-193 世界设计史1
+世界设计史1
 
 ## PDF p. 6
 
-[查看此页原图](chapter-08-p005-008.jpg)
+![图 8.03](chapter-08-p006-f8-03-01.jpg)
 
-图8.03:伊桑巴德•金德姆•布鲁内尔，"大西方号"，1838年。
+**图 8.03** · 原 PDF 第 6 页 · 跨栏
+
+*原书图注首行（文字层转写）：伊桑巴德•金德姆•布鲁内尔，"大西方号"，1838年。*
 
 版校信息：Hilary Morgan/Alamy
 
@@ -518,6 +510,8 @@ Great Eastern ),由桨和螺旋桨共同驱动。
 
 明确的大型公司不同，18世纪乡村木匠数量众
 
+第8章 欧洲与美国的工业革命( 1750—1830)
+
 多，他们综合各种不同的生产技能完成家具的制
 
 作。正如亚当•斯密在《国富论》中的阐述，乡
@@ -550,11 +544,9 @@ Kent, 1685—1748年)引进了一种早期新古典主
 
 义风格的家具，但他将自己欣赏的巴洛克装饰
 
-第8章 欧洲与美国的工业革命( 1750—1830) 194
+194
 
 ## PDF p. 7
-
-[查看此页原图](chapter-08-p005-008.jpg)
 
 风格品位融入其中，这种混搭的风格没能获得
 
@@ -620,7 +612,13 @@ Adam, 1728—1792年)和其兄弟詹姆斯(James,
 
 除了参考欧洲的历史素材，家具设计师还采
 
-图8.04：托马斯♦齐本德尔(Thomas Chippendale),中国
+195
+
+![图 8.04](chapter-08-p007-f8-04-01.jpg)
+
+**图 8.04** · 原 PDF 第 7 页 · 右栏
+
+*原书图注首行（文字层转写）：托马斯♦齐本德尔(Thomas Chippendale),中国*
 
 风橱柜，1768-1778年。
 
@@ -662,11 +660,9 @@ and Cabinet-Maker k Director ),向公众介绍
 
 Hepplewhite )以及其他家具制造商所做的相同，
 
-195 世界设计史1
+世界设计史1
 
 ## PDF p. 8
-
-[查看此页原图](chapter-08-p005-008.jpg)
 
 他们都将采用罗伯特•亚当的新古典风格作为特
 
@@ -697,36 +693,6 @@ Book},这两本书都推广了新古典主义风格。
 为了满足新中产阶级对于家具日益增长的
 
 需求，装饰花瓶、银质餐盘和瓷质餐具等其
-
-茶水壶、枝状烛台、汤锅和其他为中产阶级和贵
-
-族家庭供应的产品。公司尤其擅长在铜等廉价金
-
-属外镀银的工艺。博尔顿亦是英国应用仿金镀金
-
-工艺(ormolu)来大规模生产镀金装饰底座和其
-
-他产品的第一人。这种技艺是将青铜或黄铜等较
-
-为廉价的金属外层镀上金和水银混合物。
-
-博尔顿的设计理念不拘一格，目前没有记载
-
-显示他与其他设计师一起合作过。他还是一个声
-
-名狼藉的样品簿、石膏模型和模具收藏者，这
-
-些东西都来自于其工厂工匠们的复制。他们将
-
-图纸交给模具师，后者通过制成的成品生产模
-
-具。博尔顿努力用装饰瓶、瓷罐、茶壶等产品扩
-
-张生产线来满足英国人的"古风品位"(antique
-
-taste)。特地为英国市场改良的法国洛可可风格
-
-体现在生产出的瓷罐或水壶上，其瓶身由德比郡
 
 他家居用具的制造商也发现了现成的市场。
 
@@ -762,26 +728,51 @@ Fothergill, 1730—1782 年)于 1762 年成立了合
 
 博尔顿扩展了公司的生产范围，包括花瓶、
 
-图8.05:马修•博尔顿与约翰•福瑟吉尔，萤石镀金广口水壶,
+第8章 欧洲与美国的工业革命(1750—1830)
+
+茶水壶、枝状烛台、汤锅和其他为中产阶级和贵
+
+族家庭供应的产品。公司尤其擅长在铜等廉价金
+
+属外镀银的工艺。博尔顿亦是英国应用仿金镀金
+
+工艺(ormolu)来大规模生产镀金装饰底座和其
+
+他产品的第一人。这种技艺是将青铜或黄铜等较
+
+为廉价的金属外层镀上金和水银混合物。
+
+博尔顿的设计理念不拘一格，目前没有记载
+
+显示他与其他设计师一起合作过。他还是一个声
+
+名狼藉的样品簿、石膏模型和模具收藏者，这
+
+些东西都来自于其工厂工匠们的复制。他们将
+
+图纸交给模具师，后者通过制成的成品生产模
+
+具。博尔顿努力用装饰瓶、瓷罐、茶壶等产品扩
+
+张生产线来满足英国人的"古风品位"(antique
+
+taste)。特地为英国市场改良的法国洛可可风格
+
+体现在生产出的瓷罐或水壶上，其瓶身由德比郡
+
+![图 8.05](chapter-08-p008-f8-05-01.jpg)
+
+**图 8.05** · 原 PDF 第 8 页 · 右栏
+
+*原书图注首行（文字层转写）：马修•博尔顿与约翰•福瑟吉尔，萤石镀金广口水壶,*
 
 约1772年。
 
 版权信息：Private Collection/The Bridgeman Att Library
 
-第8章 欧洲与美国的工业革命(1750—1830) 196
-
-### 页图 9–12
-
-<details>
-<summary>展开原书页图（PDF p. 9–12）</summary>
-
-[![原书扫描页 9–12](chapter-08-p009-012.jpg)](chapter-08-p009-012.jpg)
-
-</details>
+196
 
 ## PDF p. 9
-
-[查看此页原图](chapter-08-p009-012.jpg)
 
 (Derbyshire ) 一种叫作萤石(fluorspar)的石头
 
@@ -847,6 +838,8 @@ Fothergill, 1730—1782 年)于 1762 年成立了合
 
 进了他最成功的产品之.....纯米色陶器。为了
 
+197
+
 保持产品线的持续和统一，他沿袭了多年前斯
 
 塔福德陶器厂进行普遍劳动分工的做法，为工
@@ -911,11 +904,9 @@ Charlotte )的资助，并因此称之为"王后御用陶器”
 
 的意大利古国。为了制作其装饰器皿的模型，他
 
-197 世界设计史1
+世界设计史1
 
 ## PDF p. 10
-
-[查看此页原图](chapter-08-p009-012.jpg)
 
 另外雇用了一批艺术模具设计师，而之后由于这
 
@@ -951,13 +942,19 @@ Charlotte )的资助，并因此称之为"王后御用陶器”
 
 途。之后，他又分别重制了6位缪斯作为椭圆形
 
-图8.06:约翰，弗拉克斯曼，《舞蹈时刻》，粗陶器，约书亚•威治伍德与
+![图 8.06](chapter-08-p010-f8-06-01.jpg)
+
+**图 8.06** · 原 PDF 第 10 页 · 左栏
+
+*原书图注首行（文字层转写）：约翰，弗拉克斯曼，《舞蹈时刻》，粗陶器，约书亚•威治伍德与*
 
 其子，英国，约1776—1778年。
 
 版权信息：Los Angeles County Museum of Art, Gift of Alice Braunfeld QM.82.206.8),
 
 www.lacma.org
+
+第8章 欧洲与美国的工业革命(175A1830)
 
 挂饰，使其可以单独销售，也可以与其他缪斯组
 
@@ -1019,11 +1016,9 @@ www.lacma.org
 
 陆上的法国相比，英国人在印刷艺术上投入的
 
-第8章 欧洲与美国的工业革命(175A1830) 198
+198
 
 ## PDF p. 11
-
-[查看此页原图](chapter-08-p009-012.jpg)
 
 精力远远不够，而法国仍然占据排版领域的主
 
@@ -1043,7 +1038,7 @@ Caxton)在开始职业生涯之时便深受德国尖角体
 
 1775年)成为顶尖的字体设计师。
 
-181 卡斯隆的精力主要放在了字体设计上，而巴
+卡斯隆的精力主要放在了字体设计上，而巴 181
 
 斯克维尔的兴趣则在于整个印刷的过程；后者因
 
@@ -1088,6 +1083,8 @@ Arabic font),在各国发行宗教读物的基督教知
 第一份样张用十四种字号展示了他的罗马正体和
 
 斜体字，并以此奠定了自己的声誉。在随后的
+
+199
 
 60年，其字体被运用到了英国几乎全部的图书
 
@@ -1153,43 +1150,127 @@ Arabic font),在各国发行宗教读物的基督教知
 
 得整个印刷过程只用在凸起的表面印刷一次，而
 
-199 世界设计史1
+世界设计史1
 
 ## PDF p. 12
-
-[查看此页原图](chapter-08-p009-012.jpg)
 
 A SPECIMEN
 
 By W. CASLON, Letter-Founder, in Ironmonger-Row, Old-Street, LONDON.
 
-A Double Pica Roman. Double Pica Italick. fl I ■ Quousque tandem abutere, Cati-电却部r tandem abMere^ Catiii- X—^^ ^_^ 丄-^ li向 patient) a nostra ? quamdiu 叫 patuMia 乃”4 ? ^uamdiu
+Double Pica Roman. Double Pica Italick. fl I ■ Quousque tandem abutere, Cati-电却部r tandem abMere^ Catiii-
 
-\* y nos etiam furor iste tuus dudet? ' " - Ao ABCDEFG ABCDEFGHI ABCDEFGHIJK ABCDEFGHIJKL ABCDEFGHIKLMN
+A
+
+X—^^ ^_^ 丄-^ li向 patient) a nostra ? quamdiu 叫 patuMia 乃”4 ? ^uamdiu
+
+y nos etiam furor iste tuus dudet? ' * Ao
 
 quern ad finem fcse effrenata jac- ABCDEFGHJIKLMNOP
 
-Gat at Primer Roman. Q^OTkpc tandem ahuWre. Catili吟 pi- ticntia nostra ? quatndiu nos etiam fu ror istc tuus &lt;ludct? quem id Anem * se eflrenata jidabit a曲ids ? nihilnc te nocturnum presidium platii, hthS ur&gt; bis vigilix, nihil Hmor populii nihilcon-
+ABCDEFG
+
+Gat at Primer Roman. Q^OTkpc tandem ahuWre. Catili吟 pi- ticntia nostra ? quatndiu nos etiam fu
+
+ABCDEFGHI
+
+ror istc tuus &lt;ludct? quem id Anem * se eflrenata jidabit a曲ids ? nihilnc te
+
+ABCDEFGHIJK
+
+nocturnum presidium platii, hthS ur&gt;
+
+ABCDEFGHIJKL
+
+bis vigilix, nihil Hmor populii nihilcon-
 
 ABCDEFGHIJKLMNOPQRS
 
-痴,patientia n itos etiam furor tuus ehidet ? qutm ad finem fije effrenata jac- AR CD £ FGHJIKL MNO
+ABCDEFGHIKLMN
 
-Great Primer Italic^- ^*0拉心 twuitm aiuterc, Catiliruh pa- tientia n^m ? quaMdiii not t/iam 扭- r«r /，tuut，&amp;&amp;rt 7 ”，万 “/moo fist tfnmua jaSaiit oiuiacia P 由4；&amp;e ?e uoHfrrnuM. prafidiuHi paiatii, nihil ur- kit vigiliæ, nihil timr populi, nibil cm- ABCDEFGHIJKL MNOP^R
+Qj^xi自ue undem abuicœ, G^im, pLtieat^
 
-举E證鋳詮誉温国 •mK . «« ■ fata* —，dffc&lt; --4 fia G«d&gt;dt. AttA nHSAK .n Yu HiminAm vehNAi zÆ ©sin smai 电a&amp;«AssnsesiN8 VAiWAi WV9A @«3S sye 4 MmimA
+Fienth Cuntm.
 
-Fienth Cuntm. Quoulque tan dem abutere, Catilina, pati-
+nSle? niumdiu nos aiam 向rm W tuus dudet?
 
-與怨fy〃e tandem
+Quoulque tan
 
-abutet^^ Catilina.
+qnem 乩 k»«n Lie t限mita ja兩bit 备ndach ? nik ibie tt ntcturnuin pæsidiom Mmi, nSlil
 
-Qj^xi自ue undem abuicœ, G^im, pLtieat^ nSle? niumdiu nos aiam 向rm W tuus dudet? qnem 乩 k»«n Lie t限mita ja兩bit 备ndach ? nik ibie tt ntcturnuin pæsidiom Mmi, nSlil '"Kir vigilia, nihil timos populi,啲口 c«tlhi. tin bnnoram omnium, nihil hk munitiifimus
+dem abutere,
+
+'"Kir vigilia, nihil timos populi,啲口 c«tlhi. tin bnnoram omnium, nihil hk munitiifimus
 
 ABCDRFGHTJKLMKOPQgSTVUW
 
-Pica Komam. Mdiuin. ttoVM rcteut AudrKrei, maim M eee诚C. Fait, suit i&lt;U quand»m in fax n{Hb. *«% m viri form xnorika &lt;叩口*:1, chon pentk遍&gt;m,平ue “erMnknuE mum CTwrcrm ”4reiw 1Mlm *- •urufs**lubual io tc. CxRhu. wAii*f &amp;/nre: mn &amp;«® “,f&gt; consilijjit. nri|U&lt; at皿trita. b^t — dihu ：，i.，《#. dXe，prn«、CwLbs&amp;Goiu、|* , AHCnEFGtll JKLM&gt;；0PQRSTYVWX
+Pica Komam.
+
+Catilina, pati-
+
+Mdiuin. ttoVM rcteut AudrKrei, maim M eee诚C. Fait, suit i&lt;U quand»m in fax n{Hb. *«% m viri form xnorika &lt;叩口*:1, chon pentk遍&gt;m,平ue “erMnknuE mum CTwrcrm ”4reiw 1Mlm *- •urufs**lubual io tc. CxRhu. wAii*f &amp;/nre: mn &amp;«® “,f&gt; consilijjit. nri|U&lt; at皿trita. b^t —
+
+與怨fy〃e tandem
+
+dihu ：，i.，《#. dXe，prn«、CwLbs&amp;Goiu、|* , AHCnEFGtll JKLM&gt;；0PQRSTYVWX
+
+abutet^^ Catilina.
+
+parie^ria 加勿％ 产
+
+Quoulque tandem Tm&gt; Una Gnat ftitacr. abuterc, Catilina,
+
+«&amp;, Oiitv% •■■■tiw Vs. ***” iwpJ tSepwxniMB, « T »4raw^« *J»— C^i*. P. C, «w c&amp;
+
+patientia nostra ?
+
+dMaMaa： aft* H wi» nw* 0—»^ mt ^Soiuean • a»c PE r而j KLM woV V*r vuwxya
+
+w* M^»« lAtawi »tI»E I fa«&lt;“ i»«7^iL»», ««
+
+quamdiu nos etiam
+
+■■«*•*■«■■■*•* MpM**. MBMatW* IM«ma» r_ jMaaAtvw &lt;%pM«&gt; «H^m« «• *«&lt;■• «•&lt;■■. . •«■&gt; 一 . MK •»«. «M»
+
+痴,patientia n itos etiam furor tuus ehidet ?
+
+" -
+
+qutm ad finem fije effrenata jac-
+
+举E證鋳詮誉温国
+
+AR CD £ FGHJIKL MNO
+
+--4 •mK . «« ■ fata* —，dffc&lt;
+
+Great Primer Italic^-
+
+fia G«d&gt;dt.
+
+^*0拉心 twuitm aiuterc, Catiliruh pa-
+
+AttA nHSAK .n Yu HiminAm vehNAi
+
+tientia n^m ? quaMdiii not t/iam 扭-
+
+zÆ ©sin smai 电a&amp;«AssnsesiN8
+
+r«r /，tuut，&amp;&amp;rt 7 ”，万 “/moo fist
+
+VAiWAi WV9A @«3S sye 4 MmimA
+
+tfnmua jaSaiit oiuiacia P 由4；&amp;e ?e uoHfrrnuM. prafidiuHi paiatii, nihil ur-
+
+1X« cVApR 4*f 9Ui^ &amp;T#e hcm «-
+
+kit vigiliæ, nihil timr populi, nibil cm-
+
+^*- tuKA^i \e ne wt^^A Lp«i ne。”3
+
+ABCDEFGHIJKL MNOP^R
+
+fttTtM吋 B»« «WJX« OK" Ow-rn “02 c^ffiu. irrt^j- tuFim ^ixen mi^wT «- o-
 
 打通A曲*. ^/9^ W 滴信 thitm, Cat^iw, fatieatia 哥 wy jm»rW m ttMm ftinr ^t wa 血4*， 浒夕財 ad ffttnt j^ 雄Wnata joQabit au^acia ? 礎萩 st 'tuSurnum fratsidium falatii, nibil ar- 屈 哈Xr* “J必 lints'- fsfuii, »ibil 响*岁u fo- forum «w»ra, kAH &amp;c murit所rui baS^fJi 4
 
@@ -1199,48 +1280,45 @@ Pit* rt^lui., Miifi, ooru rthit puitatm, m&lt;w 向，fcciiit. j&amp;", fail &am
 
 s；F&lt;. /EGA EIGH19HI. ATA'。f ：i/iS r^trwxrz
 
-1X« cVApR 4*f 9Ui^ &amp;T#e hcm «- ^*- tuKA^i \e ne wt^^A Lp«i ne。”3 fttTtM吋 B»« «WJX« OK" Ow-rn “02 c^ffiu. irrt^j- tuFim ^ixen mi^wT «- o-
-
-parie^ria 加勿％ 产
-
-£&gt;«A? "*. ZvA" 残禁HEX心
-
-Tm&gt; Una Gnat ftitacr. Quoulque tandem abuterc, Catilina, patientia nostra ? quamdiu nos etiam ^uoufyue tandem a- butere、Catilina^ pa tientia noftrai quam diu nos etiam fiiror
-
-Twe L^es hngSttb Quousoue tandem abu- tere, Catilina, patientia nostra ? quamdiu nos e- tiam furor iste tuus elu- S^uoufyue tandem abutere^ Catilina、patientia nostra?
-
-quamdiu nos 〃〃芥 fitter
-
-«&amp;, Oiitv% •■■■tiw Vs. ***” iwpJ tSepwxniMB, « T »4raw^« *J»— C^i*. P. C, «w c&amp; dMaMaa： aft* H wi» nw* 0—»^ mt ^Soiuean • a»c PE r而j KLM woV V*r vuwxya
+残禁HEX心 £&gt;«A? "*. ZvA"
 
 •OiTJ &gt; VHV HR PPG^? " 5川 «W »^^&gt;
 
 r&gt;^V E »V -^¼ B P **5 I""1rmp»7t*mF e* ^w 核 F W"E* **9 V^I? ran ' "W**? V
 
-w* M^»« lAtawi »tI»E I fa«&lt;“ i»«7^iL»», «« ■■«*•*■«■■■*•* MpM**. MBMatW* IM«ma» r_ jMaaAtvw &lt;%pM«&gt; «H^m« «• *«&lt;■• «•&lt;■■. . •«■&gt; 一 . MK •»«. «M» ■* r"**-* ■ ••••"« “ •*• "^* d BrtkMW.^a MAIM* bMfcM-k. mil 、, , _“ ^ .,_ £
+Ifcirtw »ckiE didis. r*m ：p«n mytKsm m ®r6» M&gt;L rwtra g5k e aw，ay% fsf wi w ?wi r^wn^W.w ottm t»n ： ow，jrS» naro 冲 0 DTf* 2 2«^-MN-N!&lt; EPTfW E
 
-Ifcirtw »ckiE didis. r*m ：p«n mytKsm m ®r6» M&gt;L rwtra g5k e aw，ay% fsf wi w ?wi r^wn^W.w ottm t»n ： ow，jrS» naro 冲 0 DTf* 2 2«^-MN-N!&lt; EPTfW E 吊 «t Tcrtrcr M onw &lt;rpn I tcth ra Uc^,,^ii?i», uxo^AiW7^»L^^ ^«c»«7cX/7n*
+d BrtkMW.^a MAIM* bMfcM-k. mil 、, , _“ ^ .,_ £
+
+^uoufyue tandem a-
+
+■* r"**-* ■ ••••"« “ •*• "^*
+
+吊 «t Tcrtrcr M onw &lt;rpn I tcth ra
+
+Uc^,,^ii?i», uxo^AiW7^»L^^ ^«c»«7cX/7n*
+
+butere、Catilina^ pa tientia noftrai quam diu nos etiam fiiror
+
+Twe L^es hngSttb Quousoue tandem abu- tere, Catilina, patientia nostra ? quamdiu nos e- tiam furor iste tuus elu- S^uoufyue tandem abutere^ Catilina、patientia nostra?
+
+quamdiu nos 〃〃芥 fitter
 
 \262. /»&gt;»&lt; 3r®«4府凍 ^M-cimeH Issued by Wilimm Cavlan, 1734 {reduted)
 
-图8.07:威廉•卡斯隆，第一份便转排印样张，1734年。
+![图 8.07](chapter-08-p012-f8-07-01.jpg)
+
+**图 8.07** · 原 PDF 第 12 页 · 左栏
+
+*原书图注首行（文字层转写）：威廉•卡斯隆，第一份便转排印样张，1734年。*
 
 版权信息：Beinecke Rare Book and Manuscript Library, YaJe University
 
-第8章 欧洲与美国的工业革命( 1750-1830) 200
+第8章 欧洲与美国的工业革命( 1750-1830)
 
-### 页图 13–16
-
-<details>
-<summary>展开原书页图（PDF p. 13–16）</summary>
-
-[![原书扫描页 13–16](chapter-08-p013-016.jpg)](chapter-08-p013-016.jpg)
-
-</details>
+200
 
 ## PDF p. 13
-
-[查看此页原图](chapter-08-p013-016.jpg)
 
 非先经铜质雕刻凹版，再经凸起字体印刷的两步
 
@@ -1282,11 +1360,17 @@ lypis J O H A N N I S B ASKE RVI LLE.
 
 MDCCLVIL
 
-图8.08:约翰•巴斯克维尔，维吉尔田园诗集(《牧歌》《衣事诗集》和《埃
+![图 8.08](chapter-08-p013-f8-08-01.jpg)
+
+**图 8.08** · 原 PDF 第 13 页 · 左栏
+
+*原书图注首行（文字层转写）：约翰•巴斯克维尔，维吉尔田园诗集(《牧歌》《衣事诗集》和《埃*
 
 涅阿斯纪》)，维吉尔，扉页，1757年。
 
 版杈信息：Beinecke Rare Book and Manuscript Library, Yale University
+
+201
 
 本人是一名观鸟爱好者和自然主义者，而且在为
 
@@ -1350,15 +1434,13 @@ MDCCLVIL
 
 用了商标，一位佚名木雕艺人从一面纹章盾牌上
 
-获得该设计灵感，以一幅项链的图片象征家族或
-
 183
 
-201 世界设计史1
+获得该设计灵感，以一幅项链的图片象征家族或
+
+世界设计史1
 
 ## PDF p. 14
-
-[查看此页原图](chapter-08-p013-016.jpg)
 
 企业。
 
@@ -1396,6 +1478,20 @@ illustration)广告，亦可认为是现今所说的“概
 
 自己倒影的情形。沃伦邀请以画讽刺漫画和为查
 
+![原书图版（图号待核）](chapter-08-p014-funk-01.jpg)
+
+**原书图版（图号待核）** · 原 PDF 第 14 页 · 左栏
+
+THE CURLEW.
+
+图&amp;09:托马斯•比威克，"麻鹉" (The Curlew),摘自《英国乌类史》，
+
+1794—1804 年。
+
+版权信息：Courtesy The Newberry Library, Chicago, ru咽es_24_01
+
+第8章 欧洲与美国的工业革命( 1750—1830)
+
 尔斯■狄更斯(Charles Dickens)小说画插图闻
 
 名的插画师乔治•克鲁克山(George Cruikshank,
@@ -1432,14 +1528,6 @@ illustration)广告，亦可认为是现今所说的“概
 
 的佼佼者之一，他的代表作是系列组画和讽刺
 
-THE CURLEW.
-
-图&amp;09:托马斯•比威克，"麻鹉" (The Curlew),摘自《英国乌类史》，
-
-1794—1804 年。
-
-版权信息：Courtesy The Newberry Library, Chicago, ru咽es_24_01
-
 版画《浪子回头》(Z Rakek Progress,完成于
 
 1732-1735年间)。和比威克一样，在成为艺
@@ -1468,11 +1556,9 @@ THE CURLEW.
 
 但是其中的大部分内容是政府公告和拍卖信息。
 
-第8章 欧洲与美国的工业革命( 1750—1830) 202
+202
 
 ## PDF p. 15
-
-[查看此页原图](chapter-08-p013-016.jpg)
 
 广告形式从商店传单转变成海报，这要求印
 
@@ -1522,11 +1608,17 @@ THORIVK Blackburn
 
 LSLckL»V8
 
-图8.10:罗伯特•索恩，粗黑体。
+![图 8.10](chapter-08-p015-f8-10-01.jpg)
+
+**图 8.10** · 原 PDF 第 15 页 · 左栏
+
+*原书图注首行（文字层转写）：罗伯特•索恩，粗黑体。*
 
 版 权 信 息：Couttesy NewberryLibrary, Chicagp, case_wing_
 
 z_40545_873_01
+
+203
 
 FOUR UNK E，CA KGYPT1AM.
 
@@ -1534,7 +1626,13 @@ DBAWS Numldian ttoe
 
 ^61234^^^89
 
-图8.11:文森特•费金斯，四行十二点字体古埃及语。 版权信，息：Courtesy Newberry library, Chicagp, case_wing_
+![图 8.11](chapter-08-p015-f8-11-02.jpg)
+
+**图 8.11** · 原 PDF 第 15 页 · 右栏
+
+*原书图注首行（文字层转写）：文森特•费金斯，四行十二点字体古埃及语。*
+
+版权信，息：Courtesy Newberry library, Chicagp, case_wing_
 
 z_40545_873_02
 
@@ -1582,25 +1680,29 @@ Figgins, 1766—1844年）1815年的样本书中首
 
 条的粗细对比方面更明显，衬线也较浅。
 
-203 世界设计史1
+世界设计史1
 
 ## PDF p. 16
-
-[查看此页原图](chapter-08-p013-016.jpg)
 
 THEATRE OF ASTRONOMY,
 
 Late Mo Minor Theatre, Catherine Street, Strand,
 
-The Theatre Royal, Haymarket, being now Re-building, the Pahlic are most reapectlully informed, that the above Theatre is elegantly fitted ups made perfectly warm and accommo dating, expressly for the present Lent Season.
+The Theatre Royal, Haymarket, being now Re-building, the Pahlic are most reapectlully informed, that the above Theatre is elegantly fitted ups made perfectly warm and accommo
+
+dating, expressly for the present Lent Season.
 
 On Wednesday, Friday, and Saturday Evening
 
 MARCH 14, 16, and 17, 1821. MR. LLOYD
 
-WILL OPEN THE MLO^GVMO««XOM-
+o»»工
 
-Or Grand Transparent o»»工
+WILL OPEN THE
+
+MLO^GVMO««XOM-
+
+Or Grand Transparent
 
 EPITOME OF THE SCENERY. GRAND OPENING SCENE. The Seasons, agreeably and beautifully represented, being the only Scene ever
 
@@ -1624,30 +1726,29 @@ NORTHERN AND SOUTHERN CELESTIAL HEAVENS,
 
 And Dr. Herackfiirs Construction of the Universe. The Lectures will likewise receive wonderful assistance from auxiliary designs, highly beautiful
 
-and explanatory. ALL THE SPLENDID SCENERY, Will form an unparalleled Volume of classic Beauty, which no other Person in the British
+and explanatory.
 
-Empire ia in Possession of. ---*»♦•e 0—=1■■•■" •-— BOXES *g. PIT 3s GAL. 2s. Doors open at 6, begin at 7 o'Clock. WMM 曾灯 be h3 at tlh 顆唸 OKev of the Theatre, where Places for the Bowes may be taken each d酔］四vi^s in Rm Leqisg: * vd«« am： bv had an E戸8me Ce lectures naw Edition enlaced &amp; improved with p1»t««,珠沁・■•- St.
+ALL THE SPLENDID SCENERY, Will form an unparalleled Volume of classic Beauty, which no other Person in the British
+
+Empire ia in Possession of. ---*»♦•e 0—=1■■•■" •-—
+
+BOXES *g. PIT 3s GAL. 2s. Doors open at 6, begin at 7 o'Clock. WMM 曾灯 be h3 at tlh 顆唸 OKev of the Theatre, where Places for the Bowes may be taken each d酔］四vi^s in Rm Leqisg: * vd«« am： bv had an E戸8me Ce lectures naw Edition enlaced &amp; improved with p1»t««,珠沁・■•- St.
 
 taiKi«D ・y w. ciaKsaaiflJKGj 歸 «LHan q&lt;&amp;dsk( wadb・
 
-图8.12: 1821年宣传在伦敦米诺尔剧院(MinorTheatre)举行的天文学演讲传单。
+![图 8.12](chapter-08-p016-f8-12-01.jpg)
+
+**图 8.12** · 原 PDF 第 16 页 · 跨栏
+
+*原书图注首行（文字层转写）：1821年宣传在伦敦米诺尔剧院(MinorTheatre)举行的天文学演讲传单。*
 
 版权信息：SSPL via Getty Images
 
-第8章 欧洲与美国的工业革命(1750—1830) 204
+第8章 欧洲与美国的工业革命(1750—1830)
 
-### 页图 17–20
-
-<details>
-<summary>展开原书页图（PDF p. 17–20）</summary>
-
-[![原书扫描页 17–20](chapter-08-p017-020.jpg)](chapter-08-p017-020.jpg)
-
-</details>
+204
 
 ## PDF p. 17
-
-[查看此页原图](chapter-08-p017-020.jpg)
 
 印刷字体的第三种创新是19世纪早期的无
 
@@ -1713,6 +1814,8 @@ taiKi«D ・y w. ciaKsaaiflJKGj 歸 «LHan q&lt;&amp;dsk( wadb・
 
 等印刷和图书出版商所遵循的排版印刷规则完全
 
+205
+
 不同。早期海报的排版特点主要是不同字体的线
 
 堆叠在另一个之上，中间用一根垂直轴线串联起
@@ -1773,13 +1876,15 @@ Robyn)所指出的那样，时间线方法深刻地影
 
 里程碑式作品《商业与政治图解》(Commercial
 
-205 世界设计史1
+世界设计史1
 
 ## PDF p. 18
 
-[查看此页原图](chapter-08-p017-020.jpg)
+![图 8.13](chapter-08-p018-f8-13-01.jpg)
 
-图8.13:威廉•普菜_费尔，数据统计图表，选自《关于我国农业困境的信》(A letter en our agricultural distresses) , 1821年。
+**图 8.13** · 原 PDF 第 18 页 · 跨栏
+
+*原书图注首行（文字层转写）：威廉•普菜_费尔，数据统计图表，选自《关于我国农业困境的信》(A letter en our agricultural distresses) , 1821年。*
 
 版权信息：Beinecke Rare Book and Manuscript Library, Yale University
 
@@ -1819,6 +1924,8 @@ and Political Atlas )中应用了称之为"线性算法”
 
 发明了另外几种呈现数据的图表统计方法：饼状
 
+第8章 欧洲与美国的工业革命(1750-1830 )
+
 图，他在1801年的《统计学摘要》(Statistical 跡7
 
 Breviary)中将其应用于展现土耳其帝国1789年前
@@ -1851,11 +1958,9 @@ Stanhope, 1753—1816^)才对印刷机设计做出
 
 霍普(Stanhope)印刷机可以印刷双倍大小的纸
 
-第8章 欧洲与美国的工业革命(1750-1830 ) 206
+206
 
 ## PDF p. 19
-
-[查看此页原图](chapter-08-p017-020.jpg)
 
 张，并且使工人只需要拉动控制杆就可以操作。
 
@@ -1921,6 +2026,8 @@ Koenig, 1774—1833年）发明的蒸汽滚筒印刷机
 
 四千份的速度印刷。高速蒸汽印刷机实现了印刷
 
+207
+
 过程的机械化，并且淘汰了大部分印刷匠。然而，
 
 排字过程在19世纪末整行铸造排字机发明之前
@@ -1985,11 +2092,9 @@ Koenig, 1774—1833年）发明的蒸汽滚筒印刷机
 
 行对比，后者通过蚀刻或雕刻工序完成凹版内部
 
-207 世界设计史1
+世界设计史1
 
 ## PDF p. 20
-
-[查看此页原图](chapter-08-p017-020.jpg)
 
 的凹槽，在纸张与金属凹版接触压印的过程中，
 
@@ -2048,6 +2153,8 @@ Koenig, 1774—1833年）发明的蒸汽滚筒印刷机
 (Meissen )工厂建造而成，最初生产德累斯顿
 
 细瓷器(Dresden china )的复制品。麦森瓷器在
+
+第8章 欧洲与美国的工业革命(175X1830)
 
 塞佛尔工厂崛起前垄断了欧洲市场。两家工厂都
 
@@ -2113,22 +2220,15 @@ Boucher, 1703—1770 年)和 1757 年至 1766 年
 
 和庞贝(Pompeii)古城发掘的影响，另一部分
 
-第8章 欧洲与美国的工业革命(175X1830) 208
-
-### 页图 21–24
-
-<details>
-<summary>展开原书页图（PDF p. 21–24）</summary>
-
-[![原书扫描页 21–24](chapter-08-p021-024.jpg)](chapter-08-p021-024.jpg)
-
-</details>
+208
 
 ## PDF p. 21
 
-[查看此页原图](chapter-08-p021-024.jpg)
+![图 8.14](chapter-08-p021-f8-14-01.jpg)
 
-图8.14:查尔斯•克里桑(Charles Ctessent),松木和橡木饰面的洗脸台，
+**图 8.14** · 原 PDF 第 21 页 · 左栏
+
+*原书图注首行（文字层转写）：查尔斯•克里桑(Charles Ctessent),松木和橡木饰面的洗脸台，*
 
 约 1745—1749 年。
 
@@ -2172,6 +2272,8 @@ Boucher, 1703—1770 年)和 1757 年至 1766 年
 
 无论是路易十五还是其继任者路易十六，他
 
+209
+
 们都没有路易十四统治时期科博特那样坚决果断
 
 的大臣来推进工业化进程。尽管如此，法国的工
@@ -2206,6 +2308,8 @@ Boucher, 1703—1770 年)和 1757 年至 1766 年
 
 衷于发明创造的工程师，然而他们缺乏资本支
 
+1&lt;"
+
 持、创业者的野心和中产阶级消费市场来推动
 
 发明向实际应用转化c尼古拉斯•约瑟夫•古诺
@@ -2236,15 +2340,15 @@ Boucher, 1703—1770 年)和 1757 年至 1766 年
 
 甘(Marc Seguin Sr., 1786—1875 年)设计了一
 
-1&lt;"
-
-209 世界设计史1
+世界设计史1
 
 ## PDF p. 22
 
-[查看此页原图](chapter-08-p021-024.jpg)
+![图 8.15](chapter-08-p022-f8-15-01.jpg)
 
-图8.15:尼可拉斯•约瑟夫♦古诺，第一辆蒸汽机车，1770年。
+**图 8.15** · 原 PDF 第 22 页 · 左栏
+
+*原书图注首行（文字层转写）：尼可拉斯•约瑟夫♦古诺，第一辆蒸汽机车，1770年。*
 
 版权信息：Liszt Collection/Alamy
 
@@ -2272,6 +2376,8 @@ Boucher, 1703—1770 年)和 1757 年至 1766 年
 
 版的发展则迥然不同，它是君主政体资助的结果。
 
+第8章 欧洲与美国的工业革命（ 1750—1830）
+
 三名研究菲利普■格朗让的皇家罗马体铅字的皇
 
 家凸模雕刻工中，路易斯•勒内•吕斯（Lo曲
@@ -2298,11 +2404,9 @@ Rene Luce, 1695—1774年）是其中之一，他帮助
 
 册，命名为《论新式排版》（Essai d，un Nouvel距
 
-第8章 欧洲与美国的工业革命（ 1750—1830） 210
+210
 
 ## PDF p. 23
-
-[查看此页原图](chapter-08-p021-024.jpg)
 
 Typographic) o此书呈献给了早先下令皇室印刷
 
@@ -2348,15 +2452,23 @@ Simon Fournier le Jeune, 1712—1768 年)生于一
 
 套四本，然而作者只完成了前两本.分别是冲切
 
-图8.16:皮埃尔•西蒙•富尼尔-勒•热纳，《排版指南》，1764年。
+![原书图版（图号待核）](chapter-08-p023-funk-02.jpg)
+
+**原书图版（图号待核）** · 原 PDF 第 23 页 · 右栏
+
+![图 8.16](chapter-08-p023-f8-16-01.jpg)
+
+**图 8.16** · 原 PDF 第 23 页 · 跨栏
+
+*原书图注首行（文字层转写）：皮埃尔•西蒙•富尼尔-勒•热纳，《排版指南》，1764年。*
 
 版权信息：Beinecke Rare Book and Manuscript Library, Yale University
 
-211 世界设计史1
+211
+
+世界设计史1
 
 ## PDF p. 24
-
-[查看此页原图](chapter-08-p021-024.jpg)
 
 和铸字以及带有很多页装饰的字型样本合集。后
 
@@ -2364,7 +2476,7 @@ Simon Fournier le Jeune, 1712—1768 年)生于一
 
 刷大家们的生平和作品。
 
-192 迪多家族的字体和书籍设计与富尼尔•勒•热
+迪多家族的字体和书籍设计与富尼尔•勒•热 192
 
 纳的洛可可风格倾向相反。该家族在弗朗西斯-迪
 
@@ -2400,9 +2512,15 @@ Simon Fournier le Jeune, 1712—1768 年)生于一
 
 西斯-安布罗西有两个儿子。一个儿子皮埃尔•莱内
 
-图8"17:盲文字板，年代不详。
+![图 8.17](chapter-08-p024-f8-17-01.jpg)
+
+**图 8.17** · 原 PDF 第 24 页 · 左栏
+
+*原书图注首行（文字层转写）：盲文字板，年代不详。*
 
 版权信息：Stuart Forster/Alamy
+
+第8章 欧洲与美国的工业革命(1750—1830)
 
 (Pierre Paine, 1761—1853 年)接管了父亲的印
 
@@ -2468,20 +2586,9 @@ Simon Fournier le Jeune, 1712—1768 年)生于一
 
 了这套体系。社会接纳它的过程较为缓慢，面向
 
-第8章 欧洲与美国的工业革命(1750—1830) 212
-
-### 页图 25–28
-
-<details>
-<summary>展开原书页图（PDF p. 25–28）</summary>
-
-[![原书扫描页 25–28](chapter-08-p025-028.jpg)](chapter-08-p025-028.jpg)
-
-</details>
+212
 
 ## PDF p. 25
-
-[查看此页原图](chapter-08-p025-028.jpg)
 
 英语读者的通用布莱叶文直到1932年才开始使
 
@@ -2540,6 +2647,8 @@ Simon Fournier le Jeune, 1712—1768 年)生于一
 虽然第一阶段的朴素还是让人想起了希腊家具结
 
 194 构的精干，但并未受到希腊装饰的影响，它并没
+
+213
 
 有直接联系先前的历史时期(彩图23)。
 
@@ -2603,11 +2712,9 @@ Simon Fournier le Jeune, 1712—1768 年)生于一
 
 似，这种字体使人再次感受到希腊式的平衡感，
 
-213 世界设计史1
+世界设计史1
 
 ## PDF p. 26
-
-[查看此页原图](chapter-08-p025-028.jpg)
 
 并且与18世纪晚期德国哲学和文学所推崇的古
 
@@ -2667,11 +2774,17 @@ Simon Fournier le Jeune, 1712—1768 年)生于一
 
 是1790年左右以其名字命名的罗马字体。跟随
 
+第S章 欧洲与美国的工业革命（175A1830）
+
 ♦ A； «&lt;n »s.ni.S 卜・
 
 ABCD EFGH
 
-图8.18:贾巴蒂斯塔•博多尼，《排版指南》，1818年。
+![图 8.18](chapter-08-p026-f8-18-01.jpg)
+
+**图 8.18** · 原 PDF 第 26 页 · 右栏
+
+*原书图注首行（文字层转写）：贾巴蒂斯塔•博多尼，《排版指南》，1818年。*
 
 版权信息：Octavo Corp and the Bridwell Library, Southern
 
@@ -2701,11 +2814,9 @@ Methodist University
 
 尼尔•勒•热纳的出版物同名以表敬意。
 
-第S章 欧洲与美国的工业革命（175A1830） 214
+214
 
 ## PDF p. 27
-
-[查看此页原图](chapter-08-p025-028.jpg)
 
 •俄罗斯
 
@@ -2768,6 +2879,8 @@ Methodist University
 权经济和政治给予规模庞大的中产阶级以成长空
 
 间。因此，设计活动主要集中体现于军事生产或
+
+215
 
 权贵消费的奢侈品上。1708年，彼得大帝首次
 
@@ -2833,13 +2946,15 @@ service )。整套餐具包含了 4,500件器物，有雕塑、
 
 传统茶壶是一种较大的金属瓮，常用黄铜制成，
 
-215 世界设计史1
+世界设计史1
 
 ## PDF p. 28
 
-[查看此页原图](chapter-08-p025-028.jpg)
+![图 8.19](chapter-08-p028-f8-19-01.jpg)
 
-图8.19:黄铜俄式水壶，图拉（Tula）泛京（Vankin）工厂，
+**图 8.19** · 原 PDF 第 28 页 · 左栏
+
+*原书图注首行（文字层转写）：黄铜俄式水壶，图拉（Tula）泛京（Vankin）工厂，*
 
 19世纪下半叶。
 
@@ -2868,6 +2983,14 @@ Lisitsyn,生卒年不详）和他的兄弟纳扎尔-费
 一些工匠为贵族市场生产了使用银等贵金属和包
 
 裹多彩母琅的茶壶。
+
+排版、印刷与出版
+
+直到1725年去世时彼得大帝也没能建成瓷
+
+197 器厂，但他确实对绘画和出版很感兴趣.并在这
+
+第8章 欧洲与美国的工业革命（1750—1830）
 
 一领域有相当建树。1491年，第一本斯拉夫文
 
@@ -2923,12 +3046,6 @@ Yard）印制出版。1721年东正教最高教务委员
 
 实力的国家。他在第一个目标上相当成功，而
 
-排版、印刷与出版
-
-直到1725年去世时彼得大帝也没能建成瓷
-
-197 器厂，但他确实对绘画和出版很感兴趣.并在这
-
 对于第二个目标.尽管他试图将政府控制的制造
 
 业逐渐还给私人企业，但这在他逝世之前并无太
@@ -2939,20 +3056,9 @@ Yard）印制出版。1721年东正教最高教务委员
 
 对实现现代化的期望有多大，对于彼得大帝来说.
 
-第8章 欧洲与美国的工业革命（1750—1830） 216
-
-### 页图 29–32
-
-<details>
-<summary>展开原书页图（PDF p. 29–32）</summary>
-
-[![原书扫描页 29–32](chapter-08-p029-032.jpg)](chapter-08-p029-032.jpg)
-
-</details>
+216
 
 ## PDF p. 29
-
-[查看此页原图](chapter-08-p029-032.jpg)
 
 废除扎根在这片土地上的农奴制并形成一股城市
 
@@ -2986,9 +3092,15 @@ Yard）印制出版。1721年东正教最高教务委员
 
 Whitney's Cotton Gin (from the Original Modal).
 
-图8.20:伊莱•惠特尼，轧棉机，1793年。
+![图 8.20](chapter-08-p029-f8-20-01.jpg)
+
+**图 8.20** · 原 PDF 第 29 页 · 左栏
+
+*原书图注首行（文字层转写）：伊莱•惠特尼，轧棉机，1793年。*
 
 版权信息：Mary Evans Picture Library/Alamy
+
+217
 
 隶主进行黑奴贩卖的基础。
 
@@ -3054,17 +3166,19 @@ Whitney's Cotton Gin (from the Original Modal).
 
 因此惠特尼的专利权不止一次受到侵犯。
 
-217 世界设计史1
+世界设计史1
 
 ## PDF p. 30
-
-[查看此页原图](chapter-08-p029-032.jpg)
 
 THE COLT BREECH.LOADING
 
 R E V 0 L V E R.
 
-图8.21:萨缪尔•柯尔特，左轮手枪，1840年。
+![图 8.21](chapter-08-p030-f8-21-01.jpg)
+
+**图 8.21** · 原 PDF 第 30 页 · 左栏
+
+*原书图注首行（文字层转写）：萨缪尔•柯尔特，左轮手枪，1840年。*
 
 版权信息：The Print Collector/Alamy
 
@@ -3113,6 +3227,8 @@ R E V 0 L V E R.
 的制造订单，但是，他花费了十余年时间来改
 
 良其生产体系以及完成军队订单。这种使用通用
+
+第8章 欧洲与美国的工业革命( 1750—1830)
 
 零部件制造的方法后来被称为“美国制造系统"
 
@@ -3178,11 +3294,9 @@ R E V 0 L V E R.
 
 多改良。1819年，杰斯罗♦伍德(Jethr。Wood,
 
-第8章 欧洲与美国的工业革命( 1750—1830) 218
+218
 
 ## PDF p. 31
-
-[查看此页原图](chapter-08-p029-032.jpg)
 
 1774—1834年)为一种使用标准化通用部件制
 
@@ -3228,7 +3342,7 @@ Hussey, 1792—1860年)和赛勒斯•麦克尔米克
 
 多的种植面积。
 
-2。0 在美国国土面积广大，而且城市间商品运输
+在美国国土面积广大，而且城市间商品运输 2。0
 
 和人员流动的需求日益增长的情况下，美国发明
 
@@ -3248,7 +3362,13 @@ Hussey, 1792—1860年)和赛勒斯•麦克尔米克
 
 设计。
 
-图8.22:赛勒斯•麦克尔米克，谷物收割机，1831年。
+219
+
+![图 8.22](chapter-08-p031-f8-22-01.jpg)
+
+**图 8.22** · 原 PDF 第 31 页 · 右栏
+
+*原书图注首行（文字层转写）：赛勒斯•麦克尔米克，谷物收割机，1831年。*
 
 版权信息：The Print Collector/Alamy
 
@@ -3296,13 +3416,11 @@ Peale)博物馆制造一种微型机车的订单上，他
 
 只是依据不同的发动机型号和动力在史蒂芬孙锅
 
-219 世界设计史1
+世界设计史1
 
 ## PDF p. 32
 
-[查看此页原图](chapter-08-p029-032.jpg)
-
-炉和烟囱上做了些改变。机车制造工包括了木工、 设计的富尔顿在游历英国后对船舶制造产生了兴
+炉和烟囱上做了些改变。机车制造工包括了木工、
 
 金属工和机械师等，他们通过制造机车发展建立
 
@@ -3342,9 +3460,17 @@ Symington, 1763—1831年)利用蒸汽机驱动了
 
 验船改造为可供商用的运输工具。曾涉足潜水艇
 
-图8.23:罗伯特•富尔顿，"克莱蒙特号”，蒸汽轮船，约1807年。
+![图 8.23](chapter-08-p032-f8-23-01.jpg)
+
+**图 8.23** · 原 PDF 第 32 页 · 左栏
+
+*原书图注首行（文字层转写）：罗伯特•富尔顿，"克莱蒙特号”，蒸汽轮船，约1807年。*
 
 版权信息：liszt Collection/Alamy
+
+第8章 欧洲与美国的工业革命( 1750-1830)
+
+设计的富尔顿在游历英国后对船舶制造产生了兴
 
 趣。他的第一艘船依靠法国制造的蒸汽机驱动，
 
@@ -3408,20 +3534,9 @@ the Promotion of Manufactures and the Mechanic
 
 Arts)在波士顿成立，举办了一系列展览，并为
 
-第8章 欧洲与美国的工业革命( 1750-1830) 220
-
-### 页图 33–36
-
-<details>
-<summary>展开原书页图（PDF p. 33–36）</summary>
-
-[![原书扫描页 33–36](chapter-08-p033-036.jpg)](chapter-08-p033-036.jpg)
-
-</details>
+220
 
 ## PDF p. 33
-
-[查看此页原图](chapter-08-p033-036.jpg)
 
 新型的实用发明、机械设备和科学实验授奖，从
 
@@ -3483,7 +3598,17 @@ United States )一书中所宣称的，"画师、雕塑师、
 
 尽管18世纪美国的印刷业波澜不惊，但19
 
-图8.24:本杰明•辛格尔顿(Benjamin Singleton),《冲向
+221
+
+![原书图版（图号待核）](chapter-08-p033-funk-02.jpg)
+
+**原书图版（图号待核）** · 原 PDF 第 33 页 · 右栏
+
+![图 8.24](chapter-08-p033-f8-24-01.jpg)
+
+**图 8.24** · 原 PDF 第 33 页 · 右栏
+
+*原书图注首行（文字层转写）：本杰明•辛格尔顿(Benjamin Singleton),《冲向*
 
 堪萨斯》(Ho for Kansas),单面广告传单，1878年。
 
@@ -3519,35 +3644,41 @@ Barnum)是为数不多把握住了户外广告宣传效
 
 模地生产出来。纽约的达利斯•威尔斯(Darius
 
-221 世界设计史1
+世界设计史1
 
 ## PDF p. 34
 
-[查看此页原图](chapter-08-p033-036.jpg)
+Ho. B，- • lag. CWM。・ Band， SIRE
 
-«&lt;«n n. &gt;»»»&gt;-- un* «cm. IG^ESM».«L.
+No. at -• L'n«. CMH s. R^RR
 
-C~・ » Na. T7-3 UM s Cs. 1WC
+«cm. &gt;»»»&gt;-- un* «&lt;«n n. IG^ESM».«L.
 
-更运3工5 HZ
+«&gt;»— o. «,-. &gt;»«-»» !.&gt;&lt;,».
 
-CWM。・ Ho. B，- • lag. » C«b. Band， SIRE
+1WC Na. T7-3 UM C~・ » s Cs.
 
-CMH s. No. at -• L'n«. » Ou. R^RR
+Numerous 2
 
-«&gt;»— o. «,-. &gt;»«-»» !.&gt;&lt;,». 8 cx. Numerous 2
+We. &gt;TS - ♦ LM». Clue C. HERDS
 
-Clue C. We. &gt;TS - ♦ LM». a CW HERDS
+«00» o. No. &gt;，e a li»«. HEM
 
-«00» o. No. &gt;，e a li»«. e cu HEM
+更运3工5
 
-«0— O. M®.，，S - H &lt;M«&lt; e «t*. BIE
+M®.，，S - H &lt;M«&lt; «0— O. BIE
 
-O*M "• NO. ITS - ♦ lln«. • CH Mankind 1
+HZ
 
-CUM N Ho.，，a - • M«*. • Ctd DINE
+NO. ITS - ♦ lln«. O*M "• Mankind 1
 
-图8.25:木刻字体样本，汉密尔顿制造公司，1899—1900年。
+Ho.，，a - • M«*. CUM N DINE
+
+![图 8.25](chapter-08-p034-f8-25-01.jpg)
+
+**图 8.25** · 原 PDF 第 34 页 · 左栏
+
+*原书图注首行（文字层转写）：木刻字体样本，汉密尔顿制造公司，1899—1900年。*
 
 版权信息：Unicorn Graphics
 
@@ -3573,9 +3704,13 @@ Wells, 1800-1875年)将自己视为活字雕刻师，
 
 耐久、更为精准。
 
+第8章 欧洲与美国的工业革命(1750—1830 )
+
 在威尔斯、J.爱德华多.汉密尔顿(J.
 
 Edward Hamilton )和其他制造商推出的早期活
+
+» C«b.
 
 字目录中，他们的字体设计特征深受英国展示型
 
@@ -3583,17 +3718,27 @@ Edward Hamilton )和其他制造商推出的早期活
 
 他们的设计呈现出更多原创元素。其中一个创新
 
+» Ou.
+
 点是字体呈现出了阔体和长体形态(图8.25 )。
 
 这种夸张的效果使得字体看起来新颖别致，但却
 
+8 cx.
+
 忽视了排版中对平衡和比例的考虑。
+
+a CW
 
 木刻活字设计师们在创造字体时拥有极大的
 
 自由，究其原因是其生产技术非常简单。最初的
 
+e cu
+
 字体风格模仿的是英国展示型字体：古体字或者
+
+e «t*.
 
 埃及体、哥特体或无衬线字体、粗黑体以及托斯
 
@@ -3601,7 +3746,11 @@ Edward Hamilton )和其他制造商推出的早期活
 
 心等装饰手段。另外，版面和边框装饰的种类也
 
+• CH
+
 非常多。威廉•佩吉(William Page, 1829—1906
+
+• Ctd
 
 年)的字母表是原创的代表，他兼有印刷商、制
 
@@ -3619,13 +3768,11 @@ Edward Hamilton )和其他制造商推出的早期活
 
 俄语、中文甚至缅甸语几乎全部供应海外市场。
 
-第8章 欧洲与美国的工业革命(1750—1830 ) 222
+222
 
 ## PDF p. 35
 
-[查看此页原图](chapter-08-p033-036.jpg)
-
-204 •参考文献
+•参考文献 204
 
 文献综述
 
@@ -3686,6 +3833,8 @@ Goodison )的《马修，博尔顿的镀金工艺》
 面发表了一篇优秀的文章《欲望之物：从威治
 
 伍德到IBM的设计与社会》(Objects of Desire:
+
+223
 
 Design &amp; Society from Wedgwood to IBM )。
 
@@ -3751,11 +3900,9 @@ Ethic: A History of Industrial Design )是目前对美
 
 Ephemera),菲利普•梅格斯的《平面设计史》
 
-223 世界设计史1
+世界设计史1
 
 ## PDF p. 36
-
-[查看此页原图](chapter-08-p033-036.jpg)
 
 (A History of Graphic Design ),弗兰克•普雷
 
@@ -3818,6 +3965,8 @@ D. Barrow)的《宇宙意象：科学史中的关键图
 像》(Cosmic Imagery: Key Images in the History
 
 of Science)亦是研究普莱费尔很好的资料。
+
+第8章 欧洲与美国的工业革命( 1750—1830)
 
 著作
 
@@ -3883,20 +4032,9 @@ Press, 1979.
 
 The Story of Craft: The Craftsman 3 Role in
 
-第8章 欧洲与美国的工业革命( 1750—1830) 224
-
-### 页图 37–38
-
-<details>
-<summary>展开原书页图（PDF p. 37–38）</summary>
-
-[![原书扫描页 37–38](chapter-08-p037-038.jpg)](chapter-08-p037-038.jpg)
-
-</details>
+224
 
 ## PDF p. 37
-
-[查看此页原图](chapter-08-p037-038.jpg)
 
 Society. New York: Van No strand Reinhold, c. 1981.
 
@@ -3960,6 +4098,8 @@ Commercialization of Eighteenth-Century England.
 
 Bloomington: Indiana University Press, 1982.
 
+225
+
 Nevett, T. R. Advertising in Britain: A History.
 
 London: Heinemann, 1982.
@@ -4016,11 +4156,9 @@ Beringer, James R. and Dorothy L. Robyn,
 
 "Quantitative Graphics in Statistics: A Brief
 
-225 世界设计史1
+世界设计史1
 
 ## PDF p. 38
-
-[查看此页原图](chapter-08-p037-038.jpg)
 
 History," The American Statistician 32, no. 1
 
@@ -4034,6 +4172,8 @@ This Century,M Information Design Journal 4, no.l
 
 (1984 ).
 
+第8章 欧洲与美国的工业革命(1750-1830 )
+
 网络资料
 
 Unicorn Graphics Wood lype Museum, http://
@@ -4042,4 +4182,4 @@ www.unicorngraphics.com ( accessed December
 
 27, 2011 ).
 
-第8章 欧洲与美国的工业革命(1750-1830 ) 226
+226

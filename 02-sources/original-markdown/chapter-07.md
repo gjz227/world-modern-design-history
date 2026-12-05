@@ -1,29 +1,16 @@
 # 第7章文化的交汇
 
-原书文件：`第7章文化的交汇.pdf` · 29 个原 PDF 物理页 · [图文来源总目录](README.md)
+原书文件：`第7章文化的交汇.pdf` · 29 个原 PDF 物理页 · [原书图文总目录](README.md)
 
-这是原书的可搜索文字层和压缩页图，不是重新排版的校勘稿。每 4 页共用一张页图，点击可放大；页图保留原版插图和原始页序。原 PDF 页码从 1 起算，与书上印刷页码不同。OCR、分栏、特殊字符和断行都可能误识，引用请以扫描图或备份原件为准。
-
-### 页图 1–4
-
-<details>
-<summary>展开原书页图（PDF p. 1–4）</summary>
-
-[![原书扫描页 1–4](chapter-07-p001-004.jpg)](chapter-07-p001-004.jpg)
-
-</details>
+按原 PDF 物理页分节。同页以原书栏序组织，图版只截取插图、封面或图表本身，放回对应图注前；图下注明原图号、原页与栏位。Markdown 的单栏流不复刻扫描页的像素坐标。文字为底本的可搜索文字层，图注转写未逐条校勘，请勿当作核准引文。
 
 ## PDF p. 1
-
-[查看此页原图](chapter-07-p001-004.jpg)
 
 第7章文化的交汇
 
 (12()0—1750)
 
 ## PDF p. 2
-
-[查看此页原图](chapter-07-p001-004.jpg)
 
 E -简介
 
@@ -72,6 +59,8 @@ E -简介
 经开始建立起一个跨越数个大陆并且不断扩张的
 
 全球性帝国。
+
+第7章 文化的交汇( 1200—1750)
 
 •非洲
 
@@ -135,11 +124,9 @@ E -简介
 
 织工、皮匠和绣工闻名于世。在伊瓦尔统治期间，
 
-第7章 文化的交汇( 1200—1750) 160
+160
 
 ## PDF p. 3
-
-[查看此页原图](chapter-07-p001-004.jpg)
 
 行会的居住和工作场所全都设在宫殿东侧的专门
 
@@ -179,11 +166,17 @@ E -简介
 
 的学徒制度，这些工匠也能得到训练C
 
-图7.01:阿桑特成码，加纳，18至19世纪晚期。
+![图 7.01](chapter-07-p003-f7-01-01.jpg)
+
+**图 7.01** · 原 PDF 第 3 页 · 左栏
+
+*原书图注首行（文字层转写）：阿桑特成码，加纳，18至19世纪晚期。*
 
 版权信息：Gift of Ernst Anspach, 95-6-1. Photograph by Franko Khory,
 
 National Museum of African Art, Smithsonian Institution
+
+161
 
 每个部落的传统都别具一格。锻工和木工一
 
@@ -249,13 +242,15 @@ National Museum of African Art, Smithsonian Institution
 
 出的实用性，用来避免弄乱精致的发型(彩图
 
-161 世界设计史1
+世界设计史1
 
 ## PDF p. 4
 
-[查看此页原图](chapter-07-p001-004.jpg)
+![图 7.02](chapter-07-p004-f7-02-01.jpg)
 
-图7.02:皇家座椅（埃斯皮孟），阿桑特王国，加纳，19
+**图 7.02** · 原 PDF 第 4 页 · 左栏
+
+*原书图注首行（文字层转写）：皇家座椅（埃斯皮孟），阿桑特王国，加纳，19*
 
 世纪晚期/20世纪早期。
 
@@ -292,6 +287,8 @@ Chicago
 特有的埃斯皮孟座椅（asipim）的雏形，而埃斯
 
 皮孟这个名字的含义包含了坚固的构造和稳定的
+
+第7章 文化的交汇（ 1200-1750）
 
 政权这两层含义（图7.02 ）。
 
@@ -353,20 +350,9 @@ Cortds）和他的军队乘船抵达墨西哥门1521年，
 
 产意识，在欧洲经济崩溃之前，他们只会极力掠
 
-第7章 文化的交汇（ 1200-1750） 162
-
-### 页图 5–8
-
-<details>
-<summary>展开原书页图（PDF p. 5–8）</summary>
-
-[![原书扫描页 5–8](chapter-07-p005-008.jpg)](chapter-07-p005-008.jpg)
-
-</details>
+162
 
 ## PDF p. 5
-
-[查看此页原图](chapter-07-p005-008.jpg)
 
 夺殖民地的金银财富。而当时的玛雅人、阿兹特
 
@@ -432,6 +418,8 @@ Cortds）和他的军队乘船抵达墨西哥门1521年，
 
 的玉米酿造的啤酒。瓶子下方是突出的尖底座，
 
+163
+
 这样放进地面时能够保持稳定。印加人的纺织
 
 品经常利用切割小方格形成不同的图案，他们的
@@ -462,7 +450,11 @@ Chicba浇灌进土地，以这种方式祈祷来年丰收。
 
 或其他硬质材料制作的，而是一种叫作Quipu的
 
-图7.03: Quipu,摘自《新历史与好政府》(Elprimes nueva
+![图 7.03｜印加结绳记事（Quipu）](chapter-07-p005-f7-03-01.jpg)
+
+**图 7.03｜印加结绳记事（Quipu）** · 原 PDF 第 5 页 · 右栏
+
+*原书图注首行（文字层转写）：Quipu,摘自《新历史与好政府》(Elprimes nueva*
 
 cordnicay buen gobiemo},约 1587 年。VM 插图手册，古
 
@@ -470,11 +462,9 @@ cordnicay buen gobiemo},约 1587 年。VM 插图手册，古
 
 版权信息：The Art Archive/Alamy
 
-163 世界设计史1
+世界设计史1
 
 ## PDF p. 6
-
-[查看此页原图](chapter-07-p005-008.jpg)
 
 结绳记事的记录工具，它是由美洲驼或羊驼的毛
 
@@ -536,7 +526,13 @@ H7 或棉纱捻织出来的彩色结绳。它可以帮助人们冋
 
 Huun这种玛雅纸张较罗马纸张更为耐用，纸面
 
-图7.04:羽蛇神,"长羽毛的蛇"（feathered serpent）,
+第7章 文化的交汇（120A1750）
+
+![图 7.04](chapter-07-p006-f7-04-01.jpg)
+
+**图 7.04** · 原 PDF 第 6 页 · 右栏
+
+*原书图注首行（文字层转写）：羽蛇神,"长羽毛的蛇"（feathered serpent）,*
 
 前科尔特斯时期的玛雅古抄本，15世纪早期。
 
@@ -578,11 +574,9 @@ Cosas de Nueva Espana ） o 这本书分为 12 个章
 
 菲利佩"古阿曼，波马•德，阿亚拉（Felipe
 
-第7章 文化的交汇（120A1750） 164
+164
 
 ## PDF p. 7
-
-[查看此页原图](chapter-07-p005-008.jpg)
 
 /，齢 〃0"。
 
@@ -612,15 +606,19 @@ coa, mowinA^fi'a,初 7M
 
 M^b^liia欣謳拙沔由g 力力丿2%勿出*吗門戒血依血血丸謎加%/.
 
-图7.05:贝尔纳迪奥•德•萨哈贡修士，《新西班牙风物通志力，墨西哥。16世纪中期（临摹本）。
+![图 7.05](chapter-07-p007-f7-05-01.jpg)
+
+**图 7.05** · 原 PDF 第 7 页 · 跨栏
+
+*原书图注首行（文字层转写）：贝尔纳迪奥•德•萨哈贡修士，《新西班牙风物通志力，墨西哥。16世纪中期（临摹本）。*
 
 版权信息：The Art Archive/ Alamy
 
-165 世界设计史1
+165
+
+世界设计史1
 
 ## PDF p. 8
-
-[查看此页原图](chapter-07-p005-008.jpg)
 
 iDrLlkopbsrusLabrersGursMli^
 
@@ -640,6 +638,8 @@ MNnm^oblcmurnirnMtzttMMMMG 必 ipHdf docte 电 BditTnodo 9 旅9 a 印校
 
 圆 ddQ Quiroga mU pluladvNLlepWs. ^iguhgpedme ntyttMe MrerepoMst
 
+撒廟
+
 Gi placet） oclegas orcjmLZLltzoKmm* Mevlcksre（caue）McnsLgnWusabuE
 
 Msckecerscl m§itZs:mttttto defid© 喉 VepebcmunchlluK tdceritotcimbWvs^
@@ -648,28 +648,21 @@ DlRclle ekpulchru:ctlctlmk Anttgtas. DelI1MLMrmeremomr5MMEgSch
 
 弱（自次 Utadas quod precor^tc^u^^
 
-撒廟
-
 15"
 
-图7.06:卡萨•德•胡安•克伦伯格，《成人手艺指南》,1540年。
+![图 7.06](chapter-07-p008-f7-06-01.jpg)
+
+**图 7.06** · 原 PDF 第 8 页 · 跨栏
+
+*原书图注首行（文字层转写）：卡萨•德•胡安•克伦伯格，《成人手艺指南》,1540年。*
 
 版权信息：©Bibliotheque nationale de Espana
 
-第7章 文化的交汇( 1200—1750) 166
+第7章 文化的交汇( 1200—1750)
 
-### 页图 9–12
-
-<details>
-<summary>展开原书页图（PDF p. 9–12）</summary>
-
-[![原书扫描页 9–12](chapter-07-p009-012.jpg)](chapter-07-p009-012.jpg)
-
-</details>
+166
 
 ## PDF p. 9
-
-[查看此页原图](chapter-07-p009-012.jpg)
 
 Guaman Poma de Ayala,约 1535—约 1616 年)
 
@@ -730,6 +723,8 @@ deAdultos.图7.06)。克伦伯格于1540年去世，
 但是帕布洛在1545年前的所有早期出版物上仍
 
 沿用了之前的公司名字。该公司设立在墨西哥城，
+
+167
 
 仅仅18年前，这里还是阿兹特克的首都特诺奇
 
@@ -795,11 +790,9 @@ Ricardo, 1532—约 1605/1606 年)，此前，他在
 
 玻利维亚已知的第一份印刷品约于1613年
 
-167 世界设计史1
+世界设计史1
 
 ## PDF p. 10
-
-[查看此页原图](chapter-07-p009-012.jpg)
 
 由一家耶稣会出版社出版。耶稣会成员在其他国
 
@@ -865,6 +858,8 @@ de la Habana )直到1790年才出现。其他类似
 
 马公报》(Gazeta de Lima )以及1785年发行
 
+第7章 文化的交汇(1200-1750)
+
 的《圣达菲公报》(Gazeta de Santa Fe) Q
 
 -美洲殖民地
@@ -923,11 +918,9 @@ de la Habana )直到1790年才出现。其他类似
 
 篷的内衬。除了帐篷，其他诸如座椅靠背、衣物
 
-第7章 文化的交汇(1200-1750) 168
+168
 
 ## PDF p. 11
-
-[查看此页原图](chapter-07-p009-012.jpg)
 
 Lintrium conRcicndorum ratio. XII.
 
@@ -947,19 +940,27 @@ trunci longitudinemjlruunt^ praerefHam extremis ^uodfitu adustum /F^ •vtdfiur,
 
 『勿 夕 fcabenrej^doneccymba neceffarium alburn MEhipt. Sic Domini介irtw rudibM homing b^sitg 耳仃"加"6〃f 胸,q〃4 m infatim 池加〃"必H&amp; conficerc^f c^AnCj,
 
-图7.07:特奥多雷•德•布里(Theodor de Bry),根据约翰•怀特(John White)作品所制版画，《阿尔冈昆独木舟制作》
+![图 7.07](chapter-07-p011-f7-07-01.jpg)
+
+**图 7.07** · 原 PDF 第 11 页 · 跨栏
+
+*原书图注首行（文字层转写）：特奥多雷•德•布里(Theodor de Bry),根据约翰•怀特(John White)作品所制版画，《阿尔冈昆独木舟制作》*
 
 {Algonquin canoe construction) , 1590 年。
 
 版权信息：Libraty of Congress, LC-USZ62-52443
 
-169 世界设计史1
+169
+
+世界设计史1
 
 ## PDF p. 12
 
-[查看此页原图](chapter-07-p009-012.jpg)
+![图 7.08](chapter-07-p012-f7-08-01.jpg)
 
-图7.08:阿西尼玻河圆锥帐篷，1850年。
+**图 7.08** · 原 PDF 第 12 页 · 左栏
+
+*原书图注首行（文字层转写）：阿西尼玻河圆锥帐篷，1850年。*
 
 版权信息：Getty Images
 
@@ -993,13 +994,15 @@ trunci longitudinemjlruunt^ praerefHam extremis ^uodfitu adustum /F^ •vtdfiur,
 
 物设计思想，制造出了第一艘用于娱乐的帆布独
 
-英国殖民者的到来
+第7章 文化的交汇(1200-1750)
 
 木舟，之后又制造出了标准的铝制独木舟。满足
 
 军用、民间娱乐的各类帐篷先后被设计出来，这
 
 也可能受到了平原印第安人迁徙习性的启发。
+
+英国殖民者的到来
 
 1607年，第一批英国殖民者抵达北美洲，
 
@@ -1019,20 +1022,9 @@ Island,位于今北卡罗来纳州)上建立一块英国
 
 殖民地农耕文化的阶级分层变得明晰起来，即来
 
-第7章 文化的交汇(1200-1750) 170
-
-### 页图 13–16
-
-<details>
-<summary>展开原书页图（PDF p. 13–16）</summary>
-
-[![原书扫描页 13–16](chapter-07-p013-016.jpg)](chapter-07-p013-016.jpg)
-
-</details>
+170
 
 ## PDF p. 13
-
-[查看此页原图](chapter-07-p013-016.jpg)
 
 自欧洲的白人种植园主和经理们管理黑奴，依靠
 
@@ -1098,6 +1090,8 @@ Island,位于今北卡罗来纳州)上建立一块英国
 
 的工具来适应新地方的紧急需要。从欧洲带来的
 
+171
+
 斧头和长柄镰刀经过几代人的不断改良，效率变
 
 得越来越高。例如欧洲的短柄斧，前端和钝头末
@@ -1162,11 +1156,9 @@ Island,位于今北卡罗来纳州)上建立一块英国
 
 扩张，殖民地居民的社会角色也拓展到了商人和
 
-171 世界设计史1
+世界设计史1
 
 ## PDF p. 14
-
-[查看此页原图](chapter-07-p013-016.jpg)
 
 其他专业领域，例如律师和医生。拥有更多财富
 
@@ -1206,11 +1198,21 @@ Jensen, 1680—1715年)的设计思想，代表了富
 
 和冰箱等家庭用具的制造中也有采用。原来只在
 
-图7,09:威廉-玛丽风格的雕花桌，英国，约1674年。
+![图 7.09](chapter-07-p014-f7-09-01.jpg)
+
+**图 7.09** · 原 PDF 第 14 页 · 左栏
+
+*原书图注首行（文字层转写）：威廉-玛丽风格的雕花桌，英国，约1674年。*
 
 版权信息：Victoria and Albert Museum, London
 
-图7.10:温莎椅，英国，1700-1750年。
+第7章 文化的交汇(1200—1750)
+
+![图 7.10](chapter-07-p014-f7-10-02.jpg)
+
+**图 7.10** · 原 PDF 第 14 页 · 右栏
+
+*原书图注首行（文字层转写）：温莎椅，英国，1700-1750年。*
 
 版权信息：Victoria and Albert Museum, London
 
@@ -1242,11 +1244,9 @@ Jensen, 1680—1715年)的设计思想，代表了富
 
 一本书《海湾圣诗》(Bay Psalm Book,图711 )。
 
-第7章 文化的交汇(1200—1750) 172
+172
 
 ## PDF p. 15
-
-[查看此页原图](chapter-07-p013-016.jpg)
 
 WHOLE 1OOK£ OIPSALMYS
 
@@ -1266,7 +1266,11 @@ Coll m&gt; z*，加 W0〃y 窗口 厶就 w^^yu m y,3n/Gj&amp;&gt;Et*t*ati)iit^5L
 
 /6"&gt;w/S««?r，/i^ny/〃6,厶4b,必 gjfrce xnjoM r^^
 
-图7.11:史蒂芬•戴印刷厂，《海湾圣诗》，标题页，1640年。
+![图 7.11](chapter-07-p015-f7-11-01.jpg)
+
+**图 7.11** · 原 PDF 第 15 页 · 左栏
+
+*原书图注首行（文字层转写）：史蒂芬•戴印刷厂，《海湾圣诗》，标题页，1640年。*
 
 版权信息：Library of Congress
 
@@ -1293,6 +1297,8 @@ Coll m&gt; z*，加 W0〃y 窗口 厶就 w^^yu m y,3n/Gj&amp;&gt;Et*t*ati)iit^5L
 控，而在殖民地的英国官员则害怕印刷业会助长
 
 煽动宣传文字的传播。这样一来，宗教读物、单
+
+173
 
 面活页和官方文件就成了早期美国印刷品的主要
 
@@ -1358,29 +1364,49 @@ Letter) ,这是殖民地第一份稳定发行的报纸。
 
 次更改名字。自这份报纸后，版面设计开始采用
 
-173 世界设计史1
+世界设计史1
 
 ## PDF p. 16
-
-[查看此页原图](chapter-07-p013-016.jpg)
 
 In CONGRESS, July 4, 1776. A DECLARATION
 
 By the REPRESENTATIVES of the UNITED STATES OF AMERICA,
 
-In GENERAL CONGRESS assembled. w
+In GENERAL CONGRESS assembled.
+
+w
+
+，)e tn Hiiwlve the Political 8»mil wluch have CMMtected them
 
 MEN in the Course of human Erents, it becomes neceflkry for one Ptop)，
 
+we and equal Station to wluch the Lawi 礎 Nawrc ud of
+
 with another, »n6 to »6ume nmong the Powe of the E*rdi. &lt;hc leparat. ._._ . Nature'i God entitle them, adeem llcfpect to the OpinicDi of Mankind icquircs
 
-，)e tn Hiiwlve the Political 8»mil wluch have CMMtected them we and equal Station to wluch the Lawi 礎 Nawrc ud of
+&gt; tl»t they should declare ih« causes which impel Uwm
 
-&gt; tl»t they should declare ih« causes which impel Uwm '° Tn»tJu to be sei*UenG tbit all Men ire cmtcd eqsL lhat 'kcx are cdowrd by thttr Crt^rr with terttin
+Tn»tJu to be sei*UenG tbit all Men ire cmtcd eqsL lhat 'kcx are cdowrd by thttr Crt^rr with terttin
 
-atnoni these are Life, Liberty, and &lt;hc Pnriuit ot J-lippineft*—Th« 10 secure tkeL Righes, Jjweramentt we ,/ Powe ftOnt the Conscsii of the Gc*ernedk that wh&amp;Gct jiny Form ofGa»emni«ni becoma ddlmctive «rf 由 cC Instituted, .monk 沈®r tosbolilli it, and to instiflite new Oovemm-ni, hying &gt;&lt;r Foundation an luck PfincijjJw!, *nd ”绿汕tig End，，k " M J螂 Of the 雙必怎;囁$而遍 Happineft. PrU&amp;A indeed, ^ill did* M GwEmeW J 沁 P?T In l«h 1、干,« Jute, 3nd xxordingiy dl Ex』e hath slKwn. dm MwkIM o« 3« deposed 9 &amp;, while ”NiM 吋叫nor l* 十吃彌盥 * 工窓3k F：w to 疝ch 注…Astomed. B"t when . long T~n of Ahufa wrf UsorjotM jwriu- 心心 g呼吧e：叱 *岁吧:露常嚣噥R£m under Mue ZEsin. “u M ”t, it i» «h«r Duly, to throw off, si«h t-igMvriH»blv the(«ne 岁唱+一，fll,u_ s昌Such h» been the Mtient SuKceneof these CtJonwi and &amp;b ii bow the Newffity which eotnim a V s L* T r 爲£匕：迷 HKp of 点pH" K.ngofCwu-Bc.i^ ■ . Hf rf repettrf I咖g 7 v.^«». di
+'°
+
+Instituted, .monk 沈®r tosbolilli it, and to instiflite new Oovemm-ni, hying &gt;&lt;r Foundation an luck PfincijjJw!, *nd ”绿汕tig
+
+atnoni these are Life, Liberty, and &lt;hc Pnriuit ot J-lippineft*—Th« 10 secure tkeL Righes, Jjweramentt we
+
+,/ Powe ftOnt the Conscsii of the Gc*ernedk that wh&amp;Gct jiny Form ofGa»emni«ni becoma ddlmctive «rf 由 cC End，，k " M J螂 Of the 雙必怎;囁$而遍 Happineft. PrU&amp;A indeed, ^ill did* M GwEmeW J
+
+沁 P?T In l«h 1、干,«
+
+Jute, 3nd xxordingiy dl Ex』e hath slKwn. dm MwkIM o« 3« deposed 9 &amp;, while
+
+”NiM 吋叫nor l* 十吃彌盥 * 工窓3k F：w to 疝ch 注…Astomed. B"t when . long T~n of Ahufa wrf UsorjotM jwriu- 心心 g呼吧e：叱 *岁吧:露常嚣噥R£m under Mue ZEsin. “u M ”t, it i» «h«r Duly, to throw off, si«h t-igMvriH»blv the(«ne 岁唱+一，fll,u_ s昌Such h» been the Mtient SuKceneof these CtJonwi and &amp;b ii bow the Newffity which eotnim 爲£匕：迷 HKp of 点pH" K.ngofCwu-Bc.i^ ■ . Hf rf repettrf I咖g 7 v.^«». di
+
+a V s L* T
 
 ；^ 2患院鄧若麟二1需需…ye 迅吟嘎T"；偉，，•痴F，a，bciX«ie…dM W.d
+
+r
 
 :FT' r^b^enhb Cot«n«i'w' ^ 1^^01 med 1^ and pk-Dnz'ImpAUnce. unless soipended in dieir Operaiiwi UU hit A flint ihodd be obained,
 
@@ -1392,42 +1418,59 @@ atnoni these are Life, Liberty, and &lt;hc Pnriuit ot J-lippineft*—Th« 10 sec
 
 Hs Jus ■餐《i to 尸也言黑盡嚷i 瑞盘需 lo ELllMuMmi. ind nn acknowledged * «r Lawij giving hi» Ajfert to tb 曲 Acti of
 
-har combined with otiien 》«72 3 j 。 prt:cn质 Legislation: - - Fo* qtiarltfing large Bodl« cf Armed Troops atn。啰 u*: Fan protecting them, by a mak Trial, £tog Punilliment sor any Murdce which they 6ou】d co»mi( on ih&lt; InhAbitann of these Suu- - Fqk cutting off uur Trwlc with *11 Parts of tbt World 1 ' Fok impaling Tu。on M without our Consent : For depriving ut, in man, Liter, of the Bendin of Trial by Jury : sod t#«4i(poninE si gond Sex 10 be bi纯so pretended n«« ： For Ldol' dio, 3k siw" System of Englift Liw» in • ncighboLnag "ro*in«, ell-blitkinz tfxrein 3n nibitmy Gorcwmcnl, and rahrg-M iti BrnsU沁，fa oa to render it ・t once an E run plc and 6t Instrument (or inuuduci 咤 the soinsabsolate Rale into these Coloni's :
+har combined with otiien 》«72 3 j 。 prt:cn质 Legislation: Fo* qtiarltfing large Bodl« cf Armed Troops atn。啰 u*:
+
+- -
+
+Fan protecting them, by a mak Trial, £tog Punilliment sor any Murdce which they 6ou】d co»mi( on ih&lt; InhAbitann of these Suu- -
+
+Fqk cutting off uur Trwlc with *11 Parts of tbt World 1 ' Fok impaling Tu。on M without our Consent : For depriving ut, in man, Liter, of the Bendin of Trial by Jury : sod t#«4i(poninE si gond Sex 10 be bi纯so pretended n«« ：
+
+For Ldol' dio, 3k siw" System of Englift Liw» in • ncighboLnag "ro*in«, ell-blitkinz tfxrein 3n nibitmy Gorcwmcnl, and rahrg-M iti BrnsU沁，fa oa to render it ・t once an E run plc and 6t Instrument (or inuuduci 咤 the soinsabsolate Rale into these Coloni's :
 
 Fo&gt; Clkio* away our Charter*, abojisliing &lt;nir most vaiuiblc Lawi. end sJ：eriog fundamentally the Forms of our OovenunenU ： Fox iuspctiding'ou* own LegiQawres. and dechring chcmselve* invested with Power to legislate tor u, in 如 Cises whatsoever. He b〃 abdicated G«*emtnen&lt; here, b^declaring ui cut &lt;if his Protection and waging War against im. &#93;&#93;e hu plundered our So&gt;, 1 tvaged our Coasts, burn! our Tuwns, and destroyed ihe Livet of cur l*eoi&gt;k. He 1«, nt this Time, Iran (porting lir^ Arniia of foreign Mcrcwwi” mempkat &lt;hc Works of Dftith, Desoiatien, and Tyranny, drt«ly l^gdA Wiih 由_ CUinAailM* of Cruelty and Perfidy, iwrcely oarallded iu me maft barbitaus A pa, and lorslly vnwofthy theHTBf ■ civilised Naiicm.
 
-IJ k bu conRroined our kllow Citizens taken Captire ©u the high Seas to ber Ar»ni agiinst ibeir Country, to bœome 毗 Executbom ok tfulr Fraendi and BretbreQ. or w hll ih«iisc&#93;vr&gt; bv their Bands. " 11 k In* excited domestic lntumSivu unoogst »,. *nd ha，code&gt;raured m bnnz on rte tnliibicuiu of our Fratd»*a the mrrcile宙 1詠,『Savage*, ^rtmit known Rule of Warfare, ii an HndifUnjujihcd Destruction, of all Ages, Sexu ind Conditions.
+IJ k bu conRroined our kllow Citizens taken Captire ©u the high Seas to ber Ar»ni agiinst ibeir Country, to bœome 毗 Executbom ok tfulr Fraendi and
 
-I* every Rage of these Oppreflwnj wz hive PetieiorwJ sor Rcdreft in，h« must humble Terms : Our repeated Petilions han been aniwweri g&amp; br report- «J Ltjuiy. A Prince, whose Chaiactcr i，thin marked by G“y act which may de：me a Tyr&amp;m. ■ unfit tc be ih« Ruhr of ・ J People. ，‘ L N»，bave we been wanting in Attentions to our Dritilli Hixthren. We have warned tiicni from Time to Time of Attempt, by their UgilkWE to cattad an unwimnlahlc JutiQidlion ovcrui. We ha»e reminded them of iheCirctunlbiicct us our Emimiion tnj .Settlement here. We have appealed ta their native
+BretbreQ. or w hll ih«iisc&#93;vr&gt; bv their Bands.
 
-|“Ri« wM Mtgnmimiiy, and we have conjured them 勺 the Ties of out common Kindred ta ditavow ikcL Usijrjwjions, whitb, wodtf二iubly 血“” us Connection* »nd Condpondcnœ. Tbev too have been .lejfto the Vwce of Juiticc and of Conhinguinity. We must, therefore, tenuksec in theNttsiEtr, ihkh dfiiaunce* nur Sepintion. and bold t)K&lt;n, «« we hold the rest of Mankind, Enemies in War. in Peter, Friends. = " W», therefore, tlit R&lt;preu；iuit*cs rL the UNITED STATES OF AMERICA, in Gem «« ai Conobess, AsemZed ,«-kinjt to the Supreme Judge as thcWorid sor «he Rectitude of oar Intentraos, de, in the Name, und by Authority of the good p«op|c &lt;F &amp;备 Coioni二 工 htnnly PuhKsti and Declare, TMt these United CoIomm *re, and of Right &lt;&gt;ugf(t to be, Free azo Indcpbmuemt St a tbs » th 酸 山/ are ,«h!6fvrdsi'0in *11 Allesianix to the Brijiih Crown, and that 阳 pC Cuniiectian between than and the SuU of Gr^t-Uritain, is and oaglit 給 be dil-
+"
+
+11 k In* excited domestic lntumSivu unoogst »,. *nd ha，code&gt;raured m bnnz on rte tnliibicuiu of our Fratd»*a the mrrcile宙 1詠,『Savage*, ^rtmit known Rule of Warfare, ii an HndifUnjujihcd Destruction, of all Ages, Sexu ind Conditions.
+
+I* every Rage of these Oppreflwnj wz hive PetieiorwJ sor Rcdreft in，h« must humble Terms : Our repeated Petilions han been aniwweri g&amp; br report- «J Ltjuiy. A Prince, whose Chaiactcr i，thin marked by G“y act which may de：me a Tyr&amp;m. ■ unfit tc be ih« Ruhr of ・ J People.
+
+，‘ L
+
+N»，bave we been wanting in Attentions to our Dritilli Hixthren. We have warned tiicni from Time to Time of Attempt, by their UgilkWE to cattad an unwimnlahlc JutiQidlion ovcrui. We ha»e reminded them of iheCirctunlbiicct us our Emimiion tnj .Settlement here. We have appealed ta their native
+
+|“Ri« wM Mtgnmimiiy, and we have conjured them 勺 the Ties of out common Kindred ta ditavow ikcL Usijrjwjions, whitb, wodtf二iubly 血“” us Connection* »nd Condpondcnœ. Tbev too have been .lejfto the Vwce of Juiticc and of Conhinguinity. We must, therefore, tenuksec in theNttsiEtr, ihkh dfiiaunce* nur Sepintion. and bold t)K&lt;n, «« we hold the rest of Mankind, Enemies in War. in Peter, Friends.
+
+" =
+
+W», therefore, tlit R&lt;preu；iuit*cs rL the UNITED STATES OF AMERICA, in Gem «« ai Conobess, AsemZed ,«-kinjt to the Supreme Judge as thcWorid sor «he Rectitude of oar Intentraos, de, in the Name, und by Authority of the good p«op|c &lt;F &amp;备 Coioni二 工 htnnly PuhKsti and Declare, TMt these United CoIomm *re, and of Right &lt;&gt;ugf(t to be, Free azo Indcpbmuemt St a tbs » th 酸 山/ are ,«h!6fvrdsi'0in *11 Allesianix to the Brijiih Crown, and that 阳 pC Cuniiectian between than and the SuU of Gr^t-Uritain, is and oaglit 給 be dil-
 
 ，2wJ :皿 flint us Free ANn Imbti-bhdbut S pates, iky have full Power to levy War, conclude PeM, contract Alifan«», efl^blilh l\mnwrrt, ujmJ to daall othet Asli and '1'hsng? winch 丨、n e F e n t&gt; r x 夕 States injj'us fight do. ^ndsor ihe senpon ostbii Dccl^nttan, with a 力a* RcAhmv « l&gt; flitsPi-^»ctkH&gt;o€ illviiic I'roiidence, we mutmUy pledge wcacli other our Lwa, our Furtnncs, Mid cur taxed Honor,
 
-S审.M 什。r d r. k and in B r： ” * 11 “■欣 CaMcxtis
-
 C B VftV E S THOMSON,
+
+S审.M 什。r d r. k and in B r： ” * 11 “■欣 CaMcxtis
 
 JOHN HANCOCK, President.
 
-图7.12:《独立宣言》，1776年7月4日，约翰•当列普(John Dunlap)印制。
+![图 7.12](chapter-07-p016-f7-12-01.jpg)
+
+**图 7.12** · 原 PDF 第 16 页 · 跨栏
+
+*原书图注首行（文字层转写）：《独立宣言》，1776年7月4日，约翰•当列普(John Dunlap)印制。*
 
 版权信息：Library of Congress
 
-第7章 文化的交汇(1200-1750) 174
+第7章 文化的交汇(1200-1750)
 
-### 页图 17–20
-
-<details>
-<summary>展开原书页图（PDF p. 17–20）</summary>
-
-[![原书扫描页 17–20](chapter-07-p017-020.jpg)](chapter-07-p017-020.jpg)
-
-</details>
+174
 
 ## PDF p. 17
-
-[查看此页原图](chapter-07-p017-020.jpg)
 
 双侧分栏格式，报头则使用大号字体置顶。当时，
 
@@ -1485,7 +1528,7 @@ JOHN HANCOCK, President.
 
 式广告，他把报纸上的小块空间整合成更适合
 
-159 广告商的半幅或全幅版面，比如本杰明•杰克逊
+广告商的半幅或全幅版面，比如本杰明•杰克逊 159
 
 (Benj amin Jackson )的芥末粉标志--- 制造商
 
@@ -1493,7 +1536,13 @@ JOHN HANCOCK, President.
 
 1758年，富兰克林采用了更大的纸张，并
 
-图7.13:本杰明•富兰克林，《加入或灭亡》，政治漫画，
+175
+
+![图 7.13](chapter-07-p017-f7-13-01.jpg)
+
+**图 7.13** · 原 PDF 第 17 页 · 右栏
+
+*原书图注首行（文字层转写）：本杰明•富兰克林，《加入或灭亡》，政治漫画，*
 
 1754 年。
 
@@ -1537,11 +1586,9 @@ JOHN HANCOCK, President.
 
 (Akbar)是包括书法在内的艺术活动的重要资
 
-175 世界设计史1
+世界设计史1
 
 ## PDF p. 18
-
-[查看此页原图](chapter-07-p017-020.jpg)
 
 助人。他为画师们修建了画室，由两位来自波
 
@@ -1583,9 +1630,15 @@ Jahan）也为纺织品、木器、珠宝、装饰性武器、
 
 他国家一样都是由皇室主导工艺品制造。在众多
 
-图7.14：泰姬陵，印度北方邦阿格拉（Agra） , 1632—1653年。
+![图 7.14](chapter-07-p018-f7-14-01.jpg)
+
+**图 7.14** · 原 PDF 第 18 页 · 左栏
+
+*原书图注首行（文字层转写）：泰姬陵，印度北方邦阿格拉（Agra） , 1632—1653年。*
 
 版权信息：David Cherepuschak/Alamy
+
+第7章 文化的交汇（1200—1750）
 
 的织物中，坚达尼的花纹图案设计更精致，带有
 
@@ -1651,13 +1704,15 @@ Jahan）也为纺织品、木器、珠宝、装饰性武器、
 
 流风格。荷兰的影响则在科罗曼德（Coromandel）
 
-第7章 文化的交汇（1200—1750） 176
+176
 
 ## PDF p. 19
 
-[查看此页原图](chapter-07-p017-020.jpg)
+![图 7.15](chapter-07-p019-f7-15-01.jpg)
 
-图7.15:置于桌子上的橱柜，黑檀木，内嵌象牙与微坳马
+**图 7.15** · 原 PDF 第 19 页 · 左栏
+
+*原书图注首行（文字层转写）：置于桌子上的橱柜，黑檀木，内嵌象牙与微坳马*
 
 赛克，古吉拉特邦，16世纪晚期/17世纪早期c
 
@@ -1688,6 +1743,8 @@ Jahan）也为纺织品、木器、珠宝、装饰性武器、
 饰性雕刻。这就让制造出来的"混血"家具不是
 
 那么令人满意，因为这些家具中突出的是手工的
+
+177
 
 精细，而不是创造力和形式的优雅。
 
@@ -1753,11 +1810,9 @@ calico的(得名自印度城市卡利卡特)国产白棉
 
 兴趣。
 
-177 世界设计史1
+世界设计史1
 
 ## PDF p. 20
-
-[查看此页原图](chapter-07-p017-020.jpg)
 
 印度第一家出版社果阿印刷厂成立在果阿，
 
@@ -1787,7 +1842,7 @@ calico的(得名自印度城市卡利卡特)国产白棉
 
 的泰米尔语《新约全书》。
 
-162 •中国：明代和清代
+•中国：明代和清代 162
 
 明代（ 1368-1644年）的装饰艺术，尤其
 
@@ -1818,6 +1873,12 @@ calico的(得名自印度城市卡利卡特)国产白棉
 随着16世纪国际贸易规模的不断扩大，中
 
 国以超越欧洲的制瓷技术和设计水平在世界陶瓷
+
+第7章 文化的交汇（1200-1750）
+
+![原书图版（图号待核）](chapter-07-p020-funk-01.jpg)
+
+**原书图版（图号待核）** · 原 PDF 第 20 页 · 右栏
 
 图7」6：青花碗，明代早期，中国，1402—1424年。
 
@@ -1867,20 +1928,9 @@ calico的(得名自印度城市卡利卡特)国产白棉
 
 更多地是为满足国内的消费需求而不销往国外。
 
-第7章 文化的交汇（1200-1750） 178
-
-### 页图 21–24
-
-<details>
-<summary>展开原书页图（PDF p. 21–24）</summary>
-
-[![原书扫描页 21–24](chapter-07-p021-024.jpg)](chapter-07-p021-024.jpg)
-
-</details>
+178
 
 ## PDF p. 21
-
-[查看此页原图](chapter-07-p021-024.jpg)
 
 供应皇室和用于出口的家具装饰或用外涂漆料，
 
@@ -1910,6 +1960,16 @@ calico的(得名自印度城市卡利卡特)国产白棉
 
 手。还有一种类似的椅子，靠背换成了圆形的曲
 
+![原书图版（图号待核）](chapter-07-p021-funk-01.jpg)
+
+**原书图版（图号待核）** · 原 PDF 第 21 页 · 左栏
+
+图7J7:明代座椅，中国，155Al600年。
+
+版权信息：Victoria and Albert Museum, London
+
+179
+
 面c这种设计关注线条和平面，传达着质朴和拒
 
 绝浮华的观念。
@@ -1937,10 +1997,6 @@ calico的(得名自印度城市卡利卡特)国产白棉
 商店。他还认为，穷人也能够装饰房屋，只要
 
 将有用之物布置得当，它们也能与富裕之家的
-
-图7J7:明代座椅，中国，155Al600年。
-
-版权信息：Victoria and Albert Museum, London
 
 奢侈品相提并论。
 
@@ -1974,11 +2030,9 @@ calico的(得名自印度城市卡利卡特)国产白棉
 
 那样掌握实权。足利尊氏（Ashikaga Takauji）
 
-179 世界设计史1
+世界设计史1
 
 ## PDF p. 22
-
-[查看此页原图](chapter-07-p021-024.jpg)
 
 将军在1338年开启了新的幕府时代——室町
 
@@ -2044,6 +2098,8 @@ calico的(得名自印度城市卡利卡特)国产白棉
 
 了商业，发布了刺激商业发展的政策，推行自由
 
+第7章 文化的交汇（1200—1750）
+
 的市场体制来取代之前强大而刻板的专业协会和
 
 行会组织。除了开放之前被关闭的行会，他通过
@@ -2104,11 +2160,9 @@ calico的(得名自印度城市卡利卡特)国产白棉
 
 纪成功抵御蒙古人侵略的同时，也提升了刀剑制
 
-第7章 文化的交汇（1200—1750） 180
+180
 
 ## PDF p. 23
-
-[查看此页原图](chapter-07-p021-024.jpg)
 
 165 作的水平。日本武士对抗蒙古人更多时候不得不
 
@@ -2168,6 +2222,10 @@ Toshiro）大约于1227年抵达中国学习陶瓷技术。
 
 中作为礼器使用以示庄重。但是，自1338年室
 
+町时代以后，瀨户陶工们开始生产茶碗、盘子、
+
+181
+
 茶碟、瓶子和其他满足国内消费需求的物件。其
 
 中一些刻有精细的雕饰，而另一些则有实用的装
@@ -2226,13 +2284,9 @@ Rikyu,约1521—1591年）是16世纪时的茶道
 
 日本家纹
 
-町时代以后，瀨户陶工们开始生产茶碗、盘子、
-
-181 世界设计史1
+世界设计史1
 
 ## PDF p. 24
-
-[查看此页原图](chapter-07-p021-024.jpg)
 
 家纹（mon,亦作 “kamon” “monsho”）
 
@@ -2264,11 +2318,17 @@ Rikyu,约1521—1591年）是16世纪时的茶道
 
 印刷与书法
 
-图7.18：德川家族家纹："Marunimitsuba-aoi" （圆环内的
+![图 7.18](chapter-07-p024-f7-18-01.jpg)
+
+**图 7.18** · 原 PDF 第 24 页 · 左栏
+
+*原书图注首行（文字层转写）：德川家族家纹："Marunimitsuba-aoi" （圆环内的*
 
 三片蜀葵叶）。
 
 版权信息：Lemon-S/Wikimedia Commons
+
+第7章 文化的交汇（1200 -1750）
 
 到11世纪，日本佛教寺院开始用木制雕版
 
@@ -2332,20 +2392,9 @@ Rodrigues ）的日语词典和语法著作。
 
 印刷业中贡献最大的是本阿弥光悦（Hon' ami
 
-第7章 文化的交汇（1200 -1750） 182
-
-### 页图 25–28
-
-<details>
-<summary>展开原书页图（PDF p. 25–28）</summary>
-
-[![原书扫描页 25–28](chapter-07-p025-028.jpg)](chapter-07-p025-028.jpg)
-
-</details>
+182
 
 ## PDF p. 25
-
-[查看此页原图](chapter-07-p025-028.jpg)
 
 Koetsu, 1558—1637 年)和角仓素庵(Simunokura
 
@@ -2373,6 +2422,12 @@ Soan, 1571—1632年)联合成立的报刊。本阿弥
 
 商也开始大量印制面向更广泛消费的廉价作品。
 
+![图 7.19](chapter-07-p025-f7-19-01.jpg)
+
+**图 7.19** · 原 PDF 第 25 页 · 左栏
+
+*原书图注首行（文字层转写）：本阿弥光悦、角仓素庵，《伊势物语》，1608年。*
+
 到了 17世纪50年代，活字印刷被废弃，而
 
 后在18世纪复兴。即便从欧洲和朝鲜舶来的印 168
@@ -2399,73 +2454,111 @@ Soan, 1571—1632年)联合成立的报刊。本阿弥
 
 工、印刷工和装订工。插图也越来越普遍，一些
 
-^ ^ ^ ^ ^ ) f ^ ^ K ^ . ^ n
-
-w-^-^f
-
-^r~p
-
-^-^^ M^v^ ^*&lt;6
-
-人
-
-0of\ 14 -
-
-古昧八
-
-/;
-
-弋
-
-z-^
-
-力
+^^\A _w ^ V I ^ ? VM n^zv'127^
 
 ^
 
-— 彼
+.mzv ^W^:?^^ -oi ^ ^ 0
 
-4
+w-^-^f
 
-乃
-
-7
-
-先上 々
-
-^^\A _w ^ V I ^ ? VM n^zv'127^
-
-VJ^-^^sih-A
-
-—
-
-^1^ «1 ^
-
-»^&gt;^^(&gt;^
-
-八 。 々 爪
-
-^- ^VEs^
+^
 
 七
 
-.mzv ^W^:?^^ -oi ^ ^ 0
+古
 
-、
+VJ^-^^sih-A
+
+»^&gt;^^(&gt;^
+
+^
+
+昧
+
+^
+
+八
+
+^r~p
+
+/;
+
+^-^^ M^v^ ^*&lt;6
+
+^ ) f
+
+z-^
+
+弋
+
+^
+
+八
+
+^
+
+^
+
+力
+
+。
+
+K
+
+^-
+
+々
+
+^
+
+^1^ «1 ^
+
+爪
+
+4
+
+—
+
+.
+
+0of\ 14 -
+
+—
+
+彼
+
+^
+
+^VEs^
+
+7
+
+人
 
 z
 
+乃
+
+n
+
+先
+
+、
+
+上
+
 1-
 
-图7.19:本阿弥光悦、角仓素庵，《伊势物语》，1608年。
+々
 
 版权信 息：National Diet Libraiy Digital Collections, Ise Mono燄tari.Vol, 1, Frame Number 15.http://www.ndl.gp.jp/en/
 
-183 世界设计史1
+183
+
+世界设计史1
 
 ## PDF p. 26
-
-[查看此页原图](chapter-07-p025-028.jpg)
 
 书籍几乎全书都是图片。雕版彩色印刷术是此时
 
@@ -2527,6 +2620,8 @@ z
 
 四艘船在1853年抵达日本，并与日本签订了《神
 
+第7章 文化的交汇(1200—1750)
+
 奈川条约》(Convention of Kanagawa ),日本
 
 由此对外国重新开放。经历了 200多年的闭关锁
@@ -2563,6 +2658,8 @@ and Soen Masters ) o 1392年，朝鲜国王设立印
 
 源于东亚。然而，在出现了排版印刷技术之后，
 
+169
+
 一些朝鲜印刷匠继续使用着木制活字进行印刷。
 
 虽然朝鲜使用中国书法作为其书写语言的基
@@ -2583,13 +2680,9 @@ and Soen Masters ) o 1392年，朝鲜国王设立印
 
 女和通俗小说作家中使用得更多。
 
-169
-
-第7章 文化的交汇(1200—1750) 184
+184
 
 ## PDF p. 27
-
-[查看此页原图](chapter-07-p025-028.jpg)
 
 •参考文献
 
@@ -2653,6 +2746,8 @@ North America:Printers and Collectors )提供了有
 
 (Technology in Medieval India c.650—1750)中
 
+185
+
 提供了很多该时期的印度科技发展信息；玛丽
 
 琳•斯托克斯塔德(Marilyn Stokstad )在《艺术
@@ -2715,11 +2810,9 @@ Smith, Alan K. Creating a World Economy:
 
 Merchant Capital, Colonialism, and World Trade,
 
-185 世界设计史1
+世界设计史1
 
 ## PDF p. 28
-
-[查看此页原图](chapter-07-p025-028.jpg)
 
 1400—1825. Boulder, San Francisco, Oxford:
 
@@ -2781,6 +2874,8 @@ Miller, Mary Ellen. The Art of Mesoamerica
 
 from Olmec to Aztec, rev. ed. ( World of Art).
 
+第7章 文化的交汇(1200-1750)
+
 London: Thames and Hudson, 1996.
 
 Miller, Rebecca Stone. Art of the Andes from
@@ -2837,20 +2932,9 @@ India. Bombay: Marathi Samshodhana Mandala,
 
 1958.
 
-第7章 文化的交汇(1200-1750) 186
-
-### 页图 29–29
-
-<details>
-<summary>展开原书页图（PDF p. 29–29）</summary>
-
-[![原书扫描页 29–29](chapter-07-p029-029.jpg)](chapter-07-p029-029.jpg)
-
-</details>
+186
 
 ## PDF p. 29
-
-[查看此页原图](chapter-07-p029-029.jpg)
 
 中国
 
@@ -2884,6 +2968,8 @@ Intercontinental Press, 2006.
 
 Kornicki, Peter Francis. The Book in Japan:
 
+187
+
 A Cultural History from the Beginnings to the
 
 Nineteenth Century. Leiden: Brill, 1998.
@@ -2914,4 +3000,4 @@ Collectors,M http;//www.reeseco.com/papers/
 
 firstlOO.htm (accessed November 18,2011).
 
-187 世界设计史1
+世界设计史1
