@@ -11,4 +11,4 @@
 
 页码默认为章节拆分 PDF 自第 1 页起的物理页，和印刷页码区分。单一教材不是独立互证；OCR 待核文字不当作经过核准的原文引语。
 
-**入口：** [章节目录](chapters/README.md) · [来源登记](02-sources/registry.yml) · [覆盖与质量记录](04-processing/reports/coverage.md)
+**入口：** [章节目录](chapters/README.md) · [来源登记](02-sources/registry.md) · [覆盖与质量记录](04-processing/reports/coverage.md)
