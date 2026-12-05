@@ -1,0 +1,45 @@
+---
+title: "普金《对照》1836 年版（Pugin’s Contrasts, 1836）"
+name_en: "Pugin’s Contrasts, 1836"
+type: publication
+sources:
+  - citation: "《世界设计史》第一卷，第 9 章〈博览会时代：英国〉"
+    location: "PDF p.5，图 9.02"
+    evidence_ref:
+      doc_id: "wdh-09"
+      chapter_id: "09"
+      source_file_status: needs_precise_source_file
+created: 2026-12-05
+updated: 2026-12-05
+confidence: low
+consensus: tentative
+source_count: 1
+evidence_status: unverified
+version: 1
+---
+
+## 描述
+
+本章用图示版本讨论普金的哥特复兴立场；出版物与作者是两类对象。 [wdh-09，PDF p.5，图 9.02]
+
+The pictured edition documents Pugin’s position in the Gothic Revival discussion, not the person as an entity. [wdh-09，PDF p.5，图 9.02]
+
+## 核心内容
+
+- **对象边界：** 著录本章展示的一个版本，不用来指未刊手稿或作者。 [wdh-09，PDF p.5，图 9.02]
+
+## 在层级体系中的位置
+
+通过原书第 9 章导航，未挂载正式学术主题。
+
+## 相关知识元
+
+未批准正式关系。
+
+## 验证状态
+
+基于原书页定位与 OCR 初读；原件图注还需复核，不作独立验证或硬门禁通过声明。没有上传原始 PDF，不虚填源文件路径和核验日期。
+
+## 参考文献
+
+1. 《世界设计史》第一卷，第 9 章〈博览会时代：英国〉，PDF p.5，图 9.02。[来源登记](../../../02-sources/registry.md) · [证据](../../quality/evidence/publications/pugin-contrasts-1836.md)
