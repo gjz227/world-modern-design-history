@@ -6,9 +6,10 @@
 
 - `chapters/`：章节导读、要点和知识卡入口
 - `02-sources/`：来源登记与页码说明
-- `03-knowledge/`：知识卡、证据和判读记录
+- `04-knowledge/`：知识卡、断言和证据
 - `04-processing/`：待核引文、候选关系、处理覆盖率
 
 页码默认为章节拆分 PDF 自第 1 页起的物理页，和印刷页码区分。单一教材不是独立互证；OCR 待核文字不当作经过核准的原文引语。
 
-**入口：** [章节目录](chapters/README.md) · [来源登记](02-sources/registry.md) · [覆盖与质量记录](04-processing/reports/coverage.md)
+**入口：** [章节目录](chapters/README.md) · [来源登记](02-sources/registry.md) · [覆盖与质量记录](04-processing/reports/coverage.md) · [统一入库规则](04-processing/workflow-profile.md)
+

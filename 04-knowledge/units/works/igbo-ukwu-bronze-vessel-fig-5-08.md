@@ -1,0 +1,47 @@
+---
+title: "伊博乌科渥青铜器皿（Igbo-Ukwu Bronze Vessel, fig. 5.08）"
+name_en: "Igbo-Ukwu Bronze Vessel, fig. 5.08"
+type: work
+sources:
+  - citation: "《世界设计史》第一卷，第 5 章〈亚洲、非洲和美洲〉"
+    location: "PDF p.13，图 5.08"
+    evidence_ref:
+      doc_id: "wdh-05"
+      chapter_id: "05"
+      source_file_status: needs_precise_source_file
+created: 2026-12-05
+updated: 2026-12-05
+confidence: low
+consensus: tentative
+source_count: 1
+evidence_status: unverified
+version: 2
+---
+
+## 描述
+
+图 5.08 所示容器的图注标为脱蜡铸造，与地名和材料一起著录。 [wdh-05，PDF p.13]
+
+The caption documents the pictured vessel’s lost-wax process alongside its locality and material. [wdh-05，PDF p.13]
+
+## 核心内容
+
+- **媒介与工艺：** 图注识别东尼日利亚伊博乌科渥青铜器皿，并标明脱蜡铸造。 [wdh-05，PDF p.13，图 5.08]
+
+## 在层级体系中的位置
+
+暂经由原书第 05 章导航；不把章节作为学术主题挂载。
+
+## 相关知识元
+
+本次未批准正式关系。
+
+## 验证状态
+
+- 已登记原书片段与源文件目录。原始扫描未随仓库发布，因此没有填写不存在的 `source_file` 路径。
+- 提炼依据含扫描识别文本；未把未校引语、外部来源或验证日期写成已有事实。此处未填写 `last_verified`、`review_due`，不宣称通过正式字段门禁。
+- [逐条证据与定位](../../quality/evidence/works/igbo-ukwu-bronze-vessel-fig-5-08.md)
+
+## 参考文献
+
+1. 《世界设计史》第一卷，第 5 章〈亚洲、非洲和美洲〉，PDF p.13，图 5.08。[底本登记](../../../02-sources/registry.md)
