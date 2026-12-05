@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The chapter distinguishes a bentwood catalogue from the individual numbered chai
 
 - **对象边界：** 著录本章具体对象，不由图注补写未载的规格。 [wdh-11，PDF p.16，图 11.08]
 
+- **构件与生产：** 正文用第14号椅说明索耐特的设计战略，强调少数构件与编号化产品。 [wdh-11，PDF p.16，图 11.08]
+
+## 历史意义
+
+曲木、部件和重复生产构成可分析的设计策略，型号、具体馆藏实物和目录页应分别指认。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+与阿尔托堆叠凳比较运输、收纳和生产各自怎样制约构件，不能仅凭弯木推影响。
+
 ## 在层级体系中的位置
 
 通过原书第 11 章导航，未挂载正式学术主题。
@@ -36,9 +46,14 @@ The chapter distinguishes a bentwood catalogue from the individual numbered chai
 
 未批准正式关系。
 
+- **比较阅读，非正式关系：** [阿尔瓦·阿尔托三腿堆叠凳](aalto-stacking-stool-fig-26-14.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 11 章知识元分析](../../../chapters/11.md#知识元分析)
+
 ## 验证状态
 
 基于原书页定位与 OCR 初读；原件图注还需复核，不作独立验证或硬门禁通过声明。没有上传原始 PDF，不虚填源文件路径和核验日期。
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

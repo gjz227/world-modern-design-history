@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 2
+version: 3
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ Figure 3.02 documents a chair depicted on a funerary stele, rather than a surviv
 
 - **媒介：** 图证是赫格索墓碑上的浮雕；可比较椅型的视觉形象，不能据此判断椅子实物存世。 [wdh-03，PDF p.5，图 3.02]
 
+- **媒介与对象：** 约公元前5世纪末的墓碑浮雕描绘克里斯莫斯椅；可见的是座椅轮廓。 [wdh-03，PDF p.5，图 3.02]
+
+## 历史意义
+
+图像能帮助比较椅背、椅腿的视觉形制，不能量出实物接合或断定材质。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+与图坦卡蒙折叠椅对读，明确出土实物与图像旁证是两种证据。
+
 ## 在层级体系中的位置
 
 暂经由原书第 03 章导航；不把章节作为学术主题挂载。
@@ -36,11 +46,16 @@ Figure 3.02 documents a chair depicted on a funerary stele, rather than a surviv
 
 本次未批准正式关系。
 
+- **比较阅读，非正式关系：** [图坦卡蒙墓出土折叠椅](tutankhamun-folding-chair-fig-2-07.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 03 章知识元分析](../../../chapters/03.md#知识元分析)
+
 ## 验证状态
 
 - 已登记原书片段与源文件目录。原始扫描未随仓库发布，因此没有填写不存在的 `source_file` 路径。
 - 提炼依据含扫描识别文本；未把未校引语、外部来源或验证日期写成已有事实。此处未填写 `last_verified`、`review_due`，不宣称通过正式字段门禁。
 - [逐条证据与定位](../../quality/evidence/works/hegeso-klismos-relief.md)
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

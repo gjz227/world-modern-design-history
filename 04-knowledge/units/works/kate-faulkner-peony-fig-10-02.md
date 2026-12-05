@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The pictured peony pattern is one documented drawing, not a proxy for the entire
 
 - **对象边界：** 著录本章具体对象，不由图注补写未载的规格。 [wdh-10，PDF p.6，图 10.02]
 
+- **题材与制作：** 卡片记录福克纳所画牡丹纹样；正文把它同莫里斯更繁密反复的图样对照。 [wdh-10，PDF p.6，图 10.02]
+
+## 历史意义
+
+评价花卉装饰时可看花叶单元、留白与重复密度；不要把画稿直接当作某套量产商品。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+要确立载体、重复版幅或量产批次，应对照实际成品或工作室记录。
+
 ## 在层级体系中的位置
 
 通过原书第 10 章导航，未挂载正式学术主题。
@@ -36,9 +46,14 @@ The pictured peony pattern is one documented drawing, not a proxy for the entire
 
 未批准正式关系。
 
+- **比较阅读，非正式关系：** [霍夫曼金属板花瓶](hoffmann-sheet-metal-vase-fig-12-22.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 10 章知识元分析](../../../chapters/10.md#知识元分析)
+
 ## 验证状态
 
 基于原书页定位与 OCR 初读；原件图注还需复核，不作独立验证或硬门禁通过声明。没有上传原始 PDF，不虚填源文件路径和核验日期。
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

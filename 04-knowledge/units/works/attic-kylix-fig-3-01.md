@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 2
+version: 3
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The chapter illustrates a terracotta drinking cup bearing a stable scene. [wdh-0
 
 - **材料与图像：** 赤陶饮杯表面绘制马厩场景；人物是器物描绘的题材，不是此卡的独立研究对象。 [wdh-03，PDF p.4，图 3.01]
 
+- **材料与题材：** 雅典赤陶饮杯，表面绘马厩和骑乘相关人物；器形承担饮用，杯面承担叙事。 [wdh-03，PDF p.4，图 3.01]
+
+## 历史意义
+
+同一器物上可以分别分析如何使用和如何看图，不能用图像题材替代杯的功能。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+和赫格索墓碑对读，比较器表叙事与纪念图像中的日常物件，注意媒介差别。
+
 ## 在层级体系中的位置
 
 暂经由原书第 03 章导航；不把章节作为学术主题挂载。
@@ -36,11 +46,16 @@ The chapter illustrates a terracotta drinking cup bearing a stable scene. [wdh-0
 
 本次未批准正式关系。
 
+- **比较阅读，非正式关系：** [赫格索墓碑浮雕中的克里斯莫斯椅](hegeso-klismos-relief.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 03 章知识元分析](../../../chapters/03.md#知识元分析)
+
 ## 验证状态
 
 - 已登记原书片段与源文件目录。原始扫描未随仓库发布，因此没有填写不存在的 `source_file` 路径。
 - 提炼依据含扫描识别文本；未把未校引语、外部来源或验证日期写成已有事实。此处未填写 `last_verified`、`review_due`，不宣称通过正式字段门禁。
 - [逐条证据与定位](../../quality/evidence/works/attic-kylix-fig-3-01.md)
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

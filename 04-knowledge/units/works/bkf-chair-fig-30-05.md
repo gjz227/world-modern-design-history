@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The caption identifies the 1938 chair; its design date is distinct from the imag
 
 **收录边界：** 这一条目指 南方集团 BKF 椅 的图示对象，不合并同名的品牌、组织或其他实物。
 
+- **结构与材料变体：** 图注标南方集团、1938年；正文写铁框悬挂皮革吊带，后续生产另有帆布。 [wdh-30，PDF p.20，图 30.05]
+
+## 历史意义
+
+框架与承托面分工清楚，材料替换也显示量产的价格约束；不要把帆布回填到原始实例。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+与瓦西里椅对照开放结构和担负重量的表面，但不推直接影响。
+
 ## 在层级体系中的位置
 
 经由原书第 30 章导航，暂未正式挂入学术主题。
@@ -36,9 +46,14 @@ The caption identifies the 1938 chair; its design date is distinct from the imag
 
 未批准正式关系。
 
+- **比较阅读，非正式关系：** [布劳耶瓦西里椅](breuer-wassily-chair.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 30 章知识元分析](../../../chapters/30.md#知识元分析)
+
 ## 验证状态
 
 根据原书页面文本层及图号定位；没有把乱码字、校勘未完成的逐字引文或外部验证写成定论。
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

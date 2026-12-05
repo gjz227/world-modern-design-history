@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The pictured 1928 Sandeman poster is a commercial graphic in the Portuguese sect
 
 **收录边界：** 这一条目指 桑德曼波特酒海报 的图示对象，不合并同名的品牌、组织或其他实物。
 
+- **作者与商品：** 图注标乔治·马斯沃特-布朗、1928年和桑德曼形象，类型为波特酒品牌海报。 [wdh-27，PDF p.57，图 27.39]
+
+## 历史意义
+
+商品广告以人物形象帮助记住品牌；图上形象是商业符号，不是作者自画像或产品外观。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+可与玛诺利、虎标比较，区分识别角色、产品图和企业身份，传播规模待补。
+
 ## 在层级体系中的位置
 
 经由原书第 27 章导航，暂未正式挂入学术主题。
@@ -36,9 +46,14 @@ The pictured 1928 Sandeman poster is a commercial graphic in the Portuguese sect
 
 未批准正式关系。
 
+- **比较阅读，非正式关系：** [伯恩哈德玛诺利海报](bernhard-manoli-poster.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 27 章知识元分析](../../../chapters/27.md#知识元分析)
+
 ## 验证状态
 
 根据原书页面文本层及图号定位；没有把乱码字、校勘未完成的逐字引文或外部验证写成定论。
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

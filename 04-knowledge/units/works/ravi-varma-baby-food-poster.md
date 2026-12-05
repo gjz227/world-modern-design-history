@@ -15,7 +15,7 @@ consensus: tentative
 confidence: low
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The caption identifies an advertisement for baby food. [wdh-16，PDF p.14，图 
 
 **对象边界：** 仅指图中 拉维·瓦尔玛婴儿食品海报，未把同类对象的属性写入本卡。
 
+- **商品与题材：** 图注标拉维·瓦尔玛及梅林牌婴儿食品；因此这件图像的用途是商品海报，而非独立绘画。 [wdh-16，PDF p.14，图 16.08]
+
+## 历史意义
+
+日常照料的图像可以承载商品诉求，区分产品承诺与视觉表现。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+和朱拉隆功巧克力广告比较各自借用的形象资源，不能由画面推断销量或健康效果。
+
 ## 在层级体系中的位置
 
 循原书第 16 章导航，未正式挂入学术主题。
@@ -36,9 +46,14 @@ The caption identifies an advertisement for baby food. [wdh-16，PDF p.14，图 
 
 本批未审定正式关系。
 
+- **比较阅读，非正式关系：** [以朱拉隆功为主题的巧克力广告](chulalongkorn-chocolate-ad.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 16 章知识元分析](../../../chapters/16.md#知识元分析)
+
 ## 验证状态
 
 依据为原书扫描 OCR 和物理页。逐字引文与外部互证未完成；不填核验日期。
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

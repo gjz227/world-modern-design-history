@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The reproduced cover is a dated example linked in the caption to Gao Qifeng. [wd
 
 **收录边界：** 这一条目指 《真相画报》1912 年图示封面 的图示对象，不合并同名的品牌、组织或其他实物。
 
+- **图像作者与期刊：** 图注列高奇峰、1912年封面；正文讨论照片叙事及其政治出版脉络。 [wdh-35，PDF p.15，图 35.09]
+
+## 历史意义
+
+封面署名与期刊编辑、照片作者是不同的责任；对实际叙事还要读内页，不以一个封面概括全刊。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+与《点石斋画报》对读印刷图像的功能变化，不建立未经证实的继承关系。
+
 ## 在层级体系中的位置
 
 经由原书第 35 章导航，暂未正式挂入学术主题。
@@ -36,9 +46,14 @@ The reproduced cover is a dated example linked in the caption to Gao Qifeng. [wd
 
 未批准正式关系。
 
+- **比较阅读，非正式关系：** [《点石斋画报》](dianshizhai-pictorial.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 35 章知识元分析](../../../chapters/35.md#知识元分析)
+
 ## 验证状态
 
 根据原书页面文本层及图号定位；没有把乱码字、校勘未完成的逐字引文或外部验证写成定论。
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

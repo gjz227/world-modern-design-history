@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The 1905 cover documents a printed publication rather than a particular performa
 
 **收录边界：** 这一条目指 《智利歌剧》1905 年图示刊本 的图示对象，不合并同名的品牌、组织或其他实物。
 
+- **图版与出版：** 图注标《智利歌剧》1905年封面；正文以同一图例讨论插画如何引入海报及仪式肖像的参照。 [wdh-30，PDF p.10，图 30.03]
+
+## 历史意义
+
+封面连接插画、大众出版与演艺话题；刊名不意味着这就是歌剧谱本。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+图注为私人收藏，期名原文、号数及具体插画署名不凭上下文补定。
+
 ## 在层级体系中的位置
 
 经由原书第 30 章导航，暂未正式挂入学术主题。
@@ -36,9 +46,14 @@ The 1905 cover documents a printed publication rather than a particular performa
 
 未批准正式关系。
 
+- **比较阅读，非正式关系：** [《新西兰图景和妇女杂志》1901 年图示期次](nz-graphic-1901-cover.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 30 章知识元分析](../../../chapters/30.md#知识元分析)
+
 ## 验证状态
 
 根据原书页面文本层及图号定位；没有把乱码字、校勘未完成的逐字引文或外部验证写成定论。
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

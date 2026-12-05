@@ -2,7 +2,7 @@
 
 本库按桌面《世界设计史.zip》中上下两卷的原书次序整理第 **1–37 章**，包括第 1–7 章。按章节查阅，同时将同一对象的知识卡集中管理。
 
-**当前版本：第 1–37 章蒸馏初稿已齐。** 共 114 张可回查的知识卡草稿，另附 8 份辅助资料的分工和用法。逐字引文、独立来源互证及正式关系仍未完成。原书 PDF 和扫描全文不上传到 GitHub。
+**当前版本：第 1–37 章蒸馏初稿已齐。** 共 114 张可回查的知识卡草稿，另附 8 份辅助资料的分工和用法。未完成全量逐字校核、独立来源互证或正式关系验收。原书 PDF 和扫描全文不上传到 GitHub。
 
 - `chapters/`：章节导读、要点和知识卡入口
 - `02-sources/`：来源登记与页码说明
@@ -14,3 +14,5 @@
 **入口：** [章节目录](chapters/README.md) · [辅助资料说明](chapters/supplementary.md) · [来源登记](02-sources/registry.md) · [覆盖与质量记录](04-processing/reports/coverage.md) · [统一入库规则](04-processing/workflow-profile.md)
 
 [原图图注抽核：每章 1 条](04-knowledge/quality/figure-review-ch01-37.md)
+
+[知识元分析：第 1–37 章、114 张卡](04-knowledge/analysis/README.md)

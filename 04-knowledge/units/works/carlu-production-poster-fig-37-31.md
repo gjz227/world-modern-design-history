@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The industrial-mobilization poster records an appeal rather than an actual produ
 
 **收录边界：** 这一条目指 让·卡吕生产动员海报 的图示对象，不合并同名的品牌、组织或其他实物。
 
+- **作者与正式题名：** 图注列让·卡吕、1942年及《美国的答案！生产！》；正文以戴手套的手和螺栓解释图像。 [wdh-37，PDF p.74，图 37.31]
+
+## 历史意义
+
+用局部动作代指集体生产，比完整肖像更集中于工业劳动这一题。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+与米勒海报对读图文如何选择主体；编号、委托和投放以可辨原件记录另核。
+
 ## 在层级体系中的位置
 
 经由原书第 37 章导航，暂未正式挂入学术主题。
@@ -36,9 +46,14 @@ The industrial-mobilization poster records an appeal rather than an actual produ
 
 未批准正式关系。
 
+- **比较阅读，非正式关系：** [米勒《我们能做到！》海报](miller-we-can-do-it-poster.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 37 章知识元分析](../../../chapters/37.md#知识元分析)
+
 ## 验证状态
 
 根据原书页面文本层及图号定位；没有把乱码字、校勘未完成的逐字引文或外部验证写成定论。
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

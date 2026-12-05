@@ -15,7 +15,7 @@ consensus: tentative
 confidence: low
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The caption identifies one numbered panel rather than the complete series. [wdh-
 
 **对象边界：** 仅指图中 马雅可夫斯基罗斯塔之窗 132 号，未把同类对象的属性写入本卡。
 
+- **编号与展示：** 图注给马雅可夫斯基、编号132和1920年；正文把这类图像放在窗面陈列语境。 [wdh-20，PDF p.6，图 20.04]
+
+## 历史意义
+
+编号把系列传播中的一个图件变成可追索实例，文字与图像如何组合也须按这一例看。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+系列所有编号、制作批次、实际看见的人群需要其他档案佐证。
+
 ## 在层级体系中的位置
 
 循原书第 20 章导航，未正式挂入学术主题。
@@ -36,9 +46,14 @@ The caption identifies one numbered panel rather than the complete series. [wdh-
 
 本批未审定正式关系。
 
+- **比较阅读，非正式关系：** [罗德琴科《电影之眼》海报](rodchenko-kino-eye.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 20 章知识元分析](../../../chapters/20.md#知识元分析)
+
 ## 验证状态
 
 依据为原书扫描 OCR 和物理页。逐字引文与外部互证未完成；不填核验日期。
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

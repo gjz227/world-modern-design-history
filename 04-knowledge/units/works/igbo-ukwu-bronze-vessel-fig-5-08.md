@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 2
+version: 3
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The caption documents the pictured vessel’s lost-wax process alongside its loc
 
 - **媒介与工艺：** 图注识别东尼日利亚伊博乌科渥青铜器皿，并标明脱蜡铸造。 [wdh-05，PDF p.13，图 5.08]
 
+- **工艺与范围：** 图注记为尼日利亚东部伊博乌科渥9世纪青铜容器，采用脱蜡铸造。 [wdh-05，PDF p.13，图 5.08]
+
+## 历史意义
+
+可将材料、成形工艺和容器形态分开分析；工艺证据比只按地区比较风格更具体。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+若讨论作坊分工或器物仪式用途，还需出土组合或同类件的记录。
+
 ## 在层级体系中的位置
 
 暂经由原书第 05 章导航；不把章节作为学术主题挂载。
@@ -36,11 +46,16 @@ The caption documents the pictured vessel’s lost-wax process alongside its loc
 
 本次未批准正式关系。
 
+- **比较阅读，非正式关系：** [尼日利亚富拉尼葫芦器皿](fulani-gourd-vessel-fig-33-01.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 05 章知识元分析](../../../chapters/05.md#知识元分析)
+
 ## 验证状态
 
 - 已登记原书片段与源文件目录。原始扫描未随仓库发布，因此没有填写不存在的 `source_file` 路径。
 - 提炼依据含扫描识别文本；未把未校引语、外部来源或验证日期写成已有事实。此处未填写 `last_verified`、`review_due`，不宣称通过正式字段门禁。
 - [逐条证据与定位](../../quality/evidence/works/igbo-ukwu-bronze-vessel-fig-5-08.md)
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

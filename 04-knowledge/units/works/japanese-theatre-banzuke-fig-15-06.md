@@ -15,7 +15,7 @@ consensus: tentative
 confidence: low
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The banzuke illustrates theatre printing through a specific printed object. [wdh
 
 **对象边界：** 仅指图中 日本剧院番付，未把同类对象的属性写入本卡。
 
+- **功能与信息量：** 正文指出番付用于剧场宣传，但与普通商品招贴相比承载更多信息。 [wdh-15，PDF p.15，图 15.06]
+
+## 历史意义
+
+它既吸引观众也协助查找演出信息，可以把栏位次序和字号当信息设计来读。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+与《茶花女》海报比较信息密度；图中具体节目与演员要从可辨原版转录。
+
 ## 在层级体系中的位置
 
 循原书第 15 章导航，未正式挂入学术主题。
@@ -36,9 +46,14 @@ The banzuke illustrates theatre printing through a specific printed object. [wdh
 
 本批未审定正式关系。
 
+- **比较阅读，非正式关系：** [穆夏《茶花女》海报](mucha-camellias-poster-fig-12-12.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 15 章知识元分析](../../../chapters/15.md#知识元分析)
+
 ## 验证状态
 
 依据为原书扫描 OCR 和物理页。逐字引文与外部互证未完成；不填核验日期。
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

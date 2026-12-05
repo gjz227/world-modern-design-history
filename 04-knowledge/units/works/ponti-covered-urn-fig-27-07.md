@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The caption identifies a dated covered ceramic vessel by Gio Ponti. [wdh-27，PD
 
 **收录边界：** 这一条目指 吉奥·庞帝带盖陶瓮 的图示对象，不合并同名的品牌、组织或其他实物。
 
+- **类型与命名：** 图注把庞帝的带盖陶瓮题为《考古漫步》，标1925年；题名提示有意借用古物语汇。 [wdh-27，PDF p.13，图 27.07]
+
+## 历史意义
+
+应分开识别器形、装饰题材与生产机构；复古命名不会把1925年的作品变成出土器物。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+与普金《对照》比较历史引用的用途，讨论商品造型与价值论述的差别。
+
 ## 在层级体系中的位置
 
 经由原书第 27 章导航，暂未正式挂入学术主题。
@@ -36,9 +46,14 @@ The caption identifies a dated covered ceramic vessel by Gio Ponti. [wdh-27，PD
 
 未批准正式关系。
 
+- **比较阅读，非正式关系：** [普金《对照》1836 年版](../publications/pugin-contrasts-1836.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 27 章知识元分析](../../../chapters/27.md#知识元分析)
+
 ## 验证状态
 
 根据原书页面文本层及图号定位；没有把乱码字、校勘未完成的逐字引文或外部验证写成定论。
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

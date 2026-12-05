@@ -1,7 +1,7 @@
-# 威廉·普莱费尔统计图：证据待核
+# 威廉·普莱费尔统计图：证据定位
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
 | evd-playfair-statistical-chart-fig-8-13-001 | playfair-statistical-chart-fig-8-13 | claim-playfair-statistical-chart-fig-8-13-01 · 对象描述 | wdh-08 | PDF p.18，图 8.13 | | source_claim | book_wdh | |
 
-逐字引语未核，不晋级。[知识卡](../../../units/works/playfair-statistical-chart-fig-8-13.md) · [断言登记](../../claims-ch08-12.md)
+已回看图 8.13 原图标题与出处图注，分清它与同页正文描述的另一张贸易图；不校录全文，也不确认各序列数据的计算口径。[知识卡](../../../units/works/playfair-statistical-chart-fig-8-13.md) · [断言登记](../../claims-ch08-12.md)

@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The 1920s cart illustrates retail service within transport infrastructure. [wdh-
 
 **收录边界：** 这一条目指 印度火车站零售车 的图示对象，不合并同名的品牌、组织或其他实物。
 
+- **载体与工作环境：** 教材图注为20世纪20年代的火车站零售车，对象是售卖设施而非车站或机车。 [wdh-34，PDF p.3，图 34.01]
+
+## 历史意义
+
+从移动设备如何在客流节点安排陈列和售卖理解零售设计；“可移动”不自动证明特定运营路线。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+与台湾推车比较公共空间里的便利性和用途，设施史另需车站或商业档案。
+
 ## 在层级体系中的位置
 
 经由原书第 34 章导航，暂未正式挂入学术主题。
@@ -36,9 +46,14 @@ The 1920s cart illustrates retail service within transport infrastructure. [wdh-
 
 未批准正式关系。
 
+- **比较阅读，非正式关系：** [20 世纪 20 年代台湾推车](taiwan-pushcart-1920s-fig-36-13.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 34 章知识元分析](../../../chapters/34.md#知识元分析)
+
 ## 验证状态
 
 根据原书页面文本层及图号定位；没有把乱码字、校勘未完成的逐字引文或外部验证写成定论。
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

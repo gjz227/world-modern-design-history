@@ -15,7 +15,7 @@ consensus: tentative
 confidence: low
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The caption identifies a 1934 wireless radio as a product-design example. [wdh-2
 
 **对象边界：** 仅指图中 威尔斯·科茨 AD-65 收音机，未把同类对象的属性写入本卡。
 
+- **型号与外壳：** 1934年图示 AD-65；正文将外壳概括为圆形扬声器造型，并谈到少部件对于制造成本的影响。 [wdh-23，PDF p.15，图 23.07]
+
+## 历史意义
+
+收音机外形既容纳部件，也给家庭空间清楚的整体识别；机壳不能提供接收性能。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+正文描述初版多种材料，不直接给图中实例指定一种；可与冷点冰箱外壳设计比较。
+
 ## 在层级体系中的位置
 
 循原书第 23 章导航，未正式挂入学术主题。
@@ -36,9 +46,14 @@ The caption identifies a 1934 wireless radio as a product-design example. [wdh-2
 
 本批未审定正式关系。
 
+- **比较阅读，非正式关系：** [瑞第欧拉 R52 收音机](radiola-r52-fig-31-03.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 23 章知识元分析](../../../chapters/23.md#知识元分析)
+
 ## 验证状态
 
 依据为原书扫描 OCR 和物理页。逐字引文与外部互证未完成；不填核验日期。
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

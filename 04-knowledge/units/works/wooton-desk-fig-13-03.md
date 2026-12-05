@@ -15,7 +15,7 @@ consensus: tentative
 confidence: low
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The desk dated 1876 is documented in the chapter’s exhibition context. [wdh-13
 
 **对象边界：** 仅指图中 伍顿秘书办公桌，未把同类对象的属性写入本卡。
 
+- **结构与用途：** 伍顿的办公桌闭合像柜子，打开露出隔间和抽屉，用内部划分组织办公物件。 [wdh-13，PDF p.7，图 13.03]
+
+## 历史意义
+
+最能解释此件的是开合前后功能的变化，不只是外观的哥特色彩。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+与法兰克福厨房比较怎样用固定分区组织日常劳动；不能据结构直接推算效率。
+
 ## 在层级体系中的位置
 
 循原书第 13 章导航，未正式挂入学术主题。
@@ -36,9 +46,14 @@ The desk dated 1876 is documented in the chapter’s exhibition context. [wdh-13
 
 本批未审定正式关系。
 
+- **比较阅读，非正式关系：** [法兰克福厨房](frankfurt-kitchen.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 13 章知识元分析](../../../chapters/13.md#知识元分析)
+
 ## 验证状态
 
 依据为原书扫描 OCR 和物理页。逐字引文与外部互证未完成；不填核验日期。
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

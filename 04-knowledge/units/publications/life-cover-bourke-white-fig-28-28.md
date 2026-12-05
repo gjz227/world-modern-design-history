@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The cover documents a use of photography in American magazine publishing. [wdh-2
 
 **收录边界：** 这一条目指 伯克-怀特的《生活》1936 年图示封面 的图示对象，不合并同名的品牌、组织或其他实物。
 
+- **图像责任：** 教材标伯克-怀特与1936年美国《生活》封面；摄影署名、杂志编辑责任与整个刊物不同。 [wdh-28，PDF p.72，图 28.28]
+
+## 历史意义
+
+封面摄影把建筑或工业景观转化为杂志的识别入口，单幅封面不代表所有图文叙事。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+对照马萨格尔的同中文名哈瓦那号，先分出版身份再谈视觉策略。
+
 ## 在层级体系中的位置
 
 经由原书第 28 章导航，暂未正式挂入学术主题。
@@ -36,9 +46,14 @@ The cover documents a use of photography in American magazine publishing. [wdh-2
 
 未批准正式关系。
 
+- **比较阅读，非正式关系：** [马萨格尔《生活》杂志哈瓦那号封面](social-havana-cover-fig-29-03.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 28 章知识元分析](../../../chapters/28.md#知识元分析)
+
 ## 验证状态
 
 根据原书页面文本层及图号定位；没有把乱码字、校勘未完成的逐字引文或外部验证写成定论。
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

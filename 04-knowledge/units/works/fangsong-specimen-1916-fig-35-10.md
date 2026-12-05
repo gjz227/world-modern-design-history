@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The figure documents a specimen dated 1916 rather than the full history of Fangs
 
 **收录边界：** 这一条目指 仿宋体字样 的图示对象，不合并同名的品牌、组织或其他实物。
 
+- **设计与印本：** 图示为1916年仿宋体字样；正文将其放入印刷字体及中华书局购用的讨论。 [wdh-35，PDF p.19，图 35.10]
+
+## 历史意义
+
+图展示一套字形在现代出版中的安排，名称指向历史书写参照，不表示样张是宋代印本。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+与新罗马字样比较各自的出版场景，先核字样版本再谈细部与传播。
+
 ## 在层级体系中的位置
 
 经由原书第 35 章导航，暂未正式挂入学术主题。
@@ -36,9 +46,14 @@ The figure documents a specimen dated 1916 rather than the full history of Fangs
 
 未批准正式关系。
 
+- **比较阅读，非正式关系：** [阿卡维新阿拉伯字母第二方案](akkawi-arabic-letter-design-fig-32-11.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 35 章知识元分析](../../../chapters/35.md#知识元分析)
+
 ## 验证状态
 
 根据原书页面文本层及图号定位；没有把乱码字、校勘未完成的逐字引文或外部验证写成定论。
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

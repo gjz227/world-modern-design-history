@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The pictured edition documents Pugin’s position in the Gothic Revival discussi
 
 - **对象边界：** 著录本章展示的一个版本，不用来指未刊手稿或作者。 [wdh-09，PDF p.5，图 9.02]
 
+- **版本与论述：** 1836年出版物图例由普金署名；正文以它讨论哥特形式背后的社会和历史立场。 [wdh-09，PDF p.5，图 9.02]
+
+## 历史意义
+
+把图像并置视作提出价值判断的论证方式，不仅登记一本有古典风格插图的书。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+与吉奥·庞帝陶瓮比较历史引用在论战书与商品造型中承担的不同角色，不推直接继承。
+
 ## 在层级体系中的位置
 
 通过原书第 9 章导航，未挂载正式学术主题。
@@ -36,9 +46,14 @@ The pictured edition documents Pugin’s position in the Gothic Revival discussi
 
 未批准正式关系。
 
+- **比较阅读，非正式关系：** [吉奥·庞帝带盖陶瓮](../works/ponti-covered-urn-fig-27-07.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 09 章知识元分析](../../../chapters/09.md#知识元分析)
+
 ## 验证状态
 
 基于原书页定位与 OCR 初读；原件图注还需复核，不作独立验证或硬门禁通过声明。没有上传原始 PDF，不虚填源文件路径和核验日期。
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

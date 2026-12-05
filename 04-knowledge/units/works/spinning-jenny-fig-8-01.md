@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ An example of mechanized British spinning, distinct from the water frame discuss
 
 - **对象边界：** 著录本章具体对象，不由图注补写未载的规格。 [wdh-08，PDF p.2，图 8.01]
 
+- **机制与用工：** 正文将珍妮纺纱机作为一人同时完成此前多人完成的纺纱工作的实例，并与水力纺纱机区别。 [wdh-08，PDF p.2，图 8.01]
+
+## 历史意义
+
+适于从动作并行和动力来源两个层面分析机械替代，不能只以机器是否大来界定工业化。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+如比较工序效率，须确认单位时间、纱线类型和生产场景，器图不提供这些数量。
+
 ## 在层级体系中的位置
 
 通过原书第 8 章导航，未挂载正式学术主题。
@@ -36,9 +46,14 @@ An example of mechanized British spinning, distinct from the water frame discuss
 
 未批准正式关系。
 
+- **比较阅读，非正式关系：** [惠特尼轧棉机](whitney-cotton-gin-fig-8-20.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 08 章知识元分析](../../../chapters/08.md#知识元分析)
+
 ## 验证状态
 
 基于原书页定位与 OCR 初读；原件图注还需复核，不作独立验证或硬门禁通过声明。没有上传原始 PDF，不虚填源文件路径和核验日期。
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

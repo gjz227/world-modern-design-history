@@ -15,7 +15,7 @@ consensus: tentative
 confidence: low
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The cover identifies issue 2 rather than the internal page shown nearby. [wdh-18
 
 **对象边界：** 仅指图中 《爆炸》第 2 期，未把同类对象的属性写入本卡。
 
+- **版次与媒介：** 图注标温德姆·刘易斯、《爆炸》第二期封面及1915年；正文强调角形线条的画面语言。 [wdh-18，PDF p.22，图 18.19]
+
+## 历史意义
+
+先锋派形式可用于组织刊物态度；封面和同页另图中的内页，都是同一刊物不同证据位置。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+和《达达》第3期比较时记录版次、字样及封面组织，非凭同为先锋断言影响。
+
 ## 在层级体系中的位置
 
 循原书第 18 章导航，未正式挂入学术主题。
@@ -36,9 +46,14 @@ The cover identifies issue 2 rather than the internal page shown nearby. [wdh-18
 
 本批未审定正式关系。
 
+- **比较阅读，非正式关系：** [布拉克《单簧管》](../works/braque-clarinet.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 18 章知识元分析](../../../chapters/18.md#知识元分析)
+
 ## 验证状态
 
 依据为原书扫描 OCR 和物理页。逐字引文与外部互证未完成；不填核验日期。
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

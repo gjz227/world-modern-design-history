@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The 1930s furniture design does not by itself document serial manufacture. [wdh-
 
 **收录边界：** 这一条目指 张光宇家具设计图 的图示对象，不合并同名的品牌、组织或其他实物。
 
+- **图稿与讨论：** 图注为张光宇20世纪30年代家具设计；同段另述他出版《近代工艺美术》并讨论新风格。 [wdh-35，PDF p.7，图 35.03]
+
+## 历史意义
+
+可据图稿考察家具形式构想和设计论述；图纸未证明实际制造、材料定案或销售。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+要核其是否量产，需同款实物、铭牌或商店目录；不要把他的书等同图稿。
+
 ## 在层级体系中的位置
 
 经由原书第 35 章导航，暂未正式挂入学术主题。
@@ -36,9 +46,14 @@ The 1930s furniture design does not by itself document serial manufacture. [wdh-
 
 未批准正式关系。
 
+- **比较阅读，非正式关系：** [戈德温餐柜](godwin-sideboard-fig-10-06.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 35 章知识元分析](../../../chapters/35.md#知识元分析)
+
 ## 验证状态
 
 根据原书页面文本层及图号定位；没有把乱码字、校勘未完成的逐字引文或外部验证写成定论。
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

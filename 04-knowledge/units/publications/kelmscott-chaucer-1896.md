@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The reproduced page identifies a Kelmscott edition, not the date when Chaucer wr
 
 - **对象边界：** 著录本章展示的一个版本，不用来指未刊手稿或作者。 [wdh-10，PDF p.26，图 10.14]
 
+- **版本与印页：** 图注标凯尔姆斯哥特印刷厂、1896年和封底标题页。 [wdh-10，PDF p.26，图 10.14]
+
+## 历史意义
+
+把题名页看成出版责任及装饰的共同载体；版本的工艺选择与乔叟原作的年代是两件事。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+对照《伊势物语》印本，分别问旧文本、字形及装饰如何进入新印制方案，不推相互影响。
+
 ## 在层级体系中的位置
 
 通过原书第 10 章导航，未挂载正式学术主题。
@@ -36,9 +46,14 @@ The reproduced page identifies a Kelmscott edition, not the date when Chaucer wr
 
 未批准正式关系。
 
+- **比较阅读，非正式关系：** [《伊势物语》1608 年印本](tales-of-ise-1608-print.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 10 章知识元分析](../../../chapters/10.md#知识元分析)
+
 ## 验证状态
 
 基于原书页定位与 OCR 初读；原件图注还需复核，不作独立验证或硬门禁通过声明。没有上传原始 PDF，不虚填源文件路径和核验日期。
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

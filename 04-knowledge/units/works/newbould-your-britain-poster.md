@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The caption identifies the 1942 poster as an individual example of British publi
 
 **收录边界：** 这一条目指 纽博尔德《你的英国，为她而战》海报 的图示对象，不合并同名的品牌、组织或其他实物。
 
+- **系列与媒介：** 图注标纽博尔德及1942年，正文将图放进《你的英国，为她而战》系列，联系他曾绘制的乡村旅游图像。 [wdh-37，PDF p.59，图 37.24]
+
+## 历史意义
+
+公共海报把熟悉的地景转化为共同体象征；此处分析的是视觉表达，不推受众反应。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+与弗拉格直呼观者的方式比较；不同图样与馆藏件需要逐件辨认。
+
 ## 在层级体系中的位置
 
 经由原书第 37 章导航，暂未正式挂入学术主题。
@@ -36,9 +46,14 @@ The caption identifies the 1942 poster as an individual example of British publi
 
 未批准正式关系。
 
+- **比较阅读，非正式关系：** [弗拉格招募海报](flagg-recruitment-poster.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 37 章知识元分析](../../../chapters/37.md#知识元分析)
+
 ## 验证状态
 
 根据原书页面文本层及图号定位；没有把乱码字、校勘未完成的逐字引文或外部验证写成定论。
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

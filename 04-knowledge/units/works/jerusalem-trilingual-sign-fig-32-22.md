@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The caption identifies a specific sign presenting information in three languages
 
 **收录边界：** 这一条目指 耶路撒冷三语路标 的图示对象，不合并同名的品牌、组织或其他实物。
 
+- **载体与现场：** 图注记大约1922年耶路撒冷三语路标；标牌在现场要容纳多套书写信息。 [wdh-32，PDF p.32，图 32.22]
+
+## 历史意义
+
+分析同一位置如何安排并列信息，与字形改革提案形成“部署中的需求／纸面的方案”对照。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+图版只支持这一实例；语言顺序、字体细目和标准范围须核高清图与当时法规档案。
+
 ## 在层级体系中的位置
 
 经由原书第 32 章导航，暂未正式挂入学术主题。
@@ -36,9 +46,14 @@ The caption identifies a specific sign presenting information in three languages
 
 未批准正式关系。
 
+- **比较阅读，非正式关系：** [戈里《伊兹密尔》海报](gorey-izmir-poster-fig-32-06.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 32 章知识元分析](../../../chapters/32.md#知识元分析)
+
 ## 验证状态
 
 根据原书页面文本层及图号定位；没有把乱码字、校勘未完成的逐字引文或外部验证写成定论。
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

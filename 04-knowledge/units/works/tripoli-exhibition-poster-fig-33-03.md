@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The caption identifies a 1930 exhibition poster, not the attendance or reception
 
 **收录边界：** 这一条目指 的黎波里展览会海报 的图示对象，不合并同名的品牌、组织或其他实物。
 
+- **展会与时间：** 图注的海报是1930年；正文另叙1927年首次贸易展与本土手工艺陈列。 [wdh-33，PDF p.17，图 33.03]
+
+## 历史意义
+
+展览方案影响什么被展示、如何被命名；海报是殖民展示的图像材料，不是中立的地方风貌记录。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+区分首次办展、该图印制和图中的历史意象，不能把三个时点混为一谈。
+
 ## 在层级体系中的位置
 
 经由原书第 33 章导航，暂未正式挂入学术主题。
@@ -36,9 +46,14 @@ The caption identifies a 1930 exhibition poster, not the attendance or reception
 
 未批准正式关系。
 
+- **比较阅读，非正式关系：** [巴拿马帽明信片](panama-hat-postcard-fig-30-07.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 33 章知识元分析](../../../chapters/33.md#知识元分析)
+
 ## 验证状态
 
 根据原书页面文本层及图号定位；没有把乱码字、校勘未完成的逐字引文或外部验证写成定论。
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

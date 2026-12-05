@@ -15,3 +15,7 @@
 4. **关系与结构：** 关系类型以配套包 `relation-types.yml` 为准；正式边还要求可解析端点、方向和关系专属证据。章节共现与相似不是关系；有待核事项就不上正式图谱。设计史领域层级另做语义论证，不套用信息图表史主题。
 
 依据：配套包的 `REUSE.md`、`distillation-system-contract.md`、`knowledge-unit-field-contract.md`、`claim-evidence-governance.md`、`relation-governance.md`。未将包内脚本、先前机器配置或测试报告当作本库的生产代码或验收结果。
+
+## 知识元分析
+
+新增《知识元分析.zip》用作正文写法参考：INFO-KU 帮助展开类型专有内容和历史比较，PNP-KU 帮助区分元数据、可读属性和关系证据。保留本库既定八类，不移植示例域的类型或字段值。新增解释与问题不自动生成正式关系。参见[知识元分析索引](../04-knowledge/analysis/README.md)。

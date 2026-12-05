@@ -15,7 +15,7 @@ consensus: tentative
 confidence: low
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The caption documents one Canadian Russell automobile. [wdh-14，PDF p.6，图 1
 
 **对象边界：** 仅指图中 罗素汽车，未把同类对象的属性写入本卡。
 
+- **企业与车型：** 正文以罗素汽车公司生产自己的车型为加拿大汽车工业的个案；图例是一辆车，不是公司沿革。 [wdh-14，PDF p.6，图 14.02]
+
+## 历史意义
+
+适于比较当地制造、美国先例和产品选型，不能由美学相似直接认定技术依赖。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+精确款号、国产零部件比例及技术来源须查公司或车辆档案。
+
 ## 在层级体系中的位置
 
 循原书第 14 章导航，未正式挂入学术主题。
@@ -36,9 +46,14 @@ The caption documents one Canadian Russell automobile. [wdh-14，PDF p.6，图 1
 
 本批未审定正式关系。
 
+- **比较阅读，非正式关系：** [布加蒂 13 型车](bugatti-type-13.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 14 章知识元分析](../../../chapters/14.md#知识元分析)
+
 ## 验证状态
 
 依据为原书扫描 OCR 和物理页。逐字引文与外部互证未完成；不填核验日期。
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

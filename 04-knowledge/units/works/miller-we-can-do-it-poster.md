@@ -9,13 +9,16 @@ sources:
       doc_id: "wdh-37"
       chapter_id: "37"
       source_file_status: needs_precise_source_file
+  - citation: "U.S. National Archives. We can do it!, NAID 535413."
+    url: "https://www.archives.gov/research/still-pictures/highlights/we-can-do-it"
+    location: "作品记录、年代及初期使用语境"
 created: 2026-12-05
 updated: 2026-12-05
 confidence: low
 consensus: tentative
-source_count: 1
-evidence_status: unverified
-version: 1
+source_count: 2
+evidence_status: partially_verified
+version: 2
 ---
 
 ## 描述
@@ -28,6 +31,16 @@ The poster offers evidence of a representation of industrial labor without estab
 
 **收录边界：** 这一条目指 米勒《我们能做到！》海报 的图示对象，不合并同名的品牌、组织或其他实物。
 
+- **图文与年代：** 教材图注标1942年；美国国家档案馆藏件记录为约1942–1943年。档案说明初期只在西屋电气内部使用，后来才广泛同“铆工罗茜”形象联系。 [wdh-37，PDF p.72，图 37.29；S2]
+
+## 历史意义
+
+短标语与工人形象把劳动集中到一位可辨人物身上；后来如何读这张图是另一段传播史。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+与卡吕的手势特写对读，区分人物肖像与局部动作的表达。档案馆可支持初期内部使用，但尚不提供完整张贴批次、人数或接受效果。
+
 ## 在层级体系中的位置
 
 经由原书第 37 章导航，暂未正式挂入学术主题。
@@ -36,10 +49,16 @@ The poster offers evidence of a representation of industrial labor without estab
 
 未批准正式关系。
 
+- **比较阅读，非正式关系：** [让·卡吕生产动员海报](carlu-production-poster-fig-37-31.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 37 章知识元分析](../../../chapters/37.md#知识元分析)
+
 ## 验证状态
 
-根据原书页面文本层及图号定位；没有把乱码字、校勘未完成的逐字引文或外部验证写成定论。
+根据原书页面文本层及图号定位；S2 已核对藏件指认、年代范围和初期使用语境；精确张贴日期、完整分发和接受史未核。此项外部补充不扩大旧断言表的核验状态。
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 
 1. 《世界设计史》第二卷，第 37 章〈二战时期〉，PDF p.72，图 37.29。[来源登记](../../../02-sources/registry.md) · [证据定位](../../quality/evidence/works/miller-we-can-do-it-poster.md)
+2. [美国国家档案馆藏件说明（NAID 535413）](https://www.archives.gov/research/still-pictures/highlights/we-can-do-it)，年代、最初使用范围及后世接受史摘要，2026-12-05 核读。

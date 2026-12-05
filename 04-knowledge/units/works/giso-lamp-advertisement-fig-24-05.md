@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The 1928 caption identifies an advertisement for Giso lamps, not the luminaire i
 
 **收录边界：** 这一条目指 Giso 灯具海报 的图示对象，不合并同名的品牌、组织或其他实物。
 
+- **品牌与媒介：** 同页正文介绍以 Giso 作商品名的灯具及批量生产；卡片对象是广告图而非灯具本身。 [wdh-24，PDF p.9，图 24.05]
+
+## 历史意义
+
+广告把技术构成翻译成商品可见的品牌形象；技术规格应从实物或产品目录取得。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+要把海报同具体型号绑定，应核对图中文字与原厂目录，不把同品牌产品视成同件。
+
 ## 在层级体系中的位置
 
 经由原书第 24 章导航，暂未正式挂入学术主题。
@@ -36,9 +46,14 @@ The 1928 caption identifies an advertisement for Giso lamps, not the luminaire i
 
 未批准正式关系。
 
+- **比较阅读，非正式关系：** [尤克尔与华根菲尔德台灯](jucker-wagenfeld-table-lamp.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 24 章知识元分析](../../../chapters/24.md#知识元分析)
+
 ## 验证状态
 
 根据原书页面文本层及图号定位；没有把乱码字、校勘未完成的逐字引文或外部验证写成定论。
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

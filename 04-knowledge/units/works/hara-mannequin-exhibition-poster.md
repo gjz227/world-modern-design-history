@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The 1935 poster publicizes an exhibition and is not the exhibited mannequin. [wd
 
 **收录边界：** 这一条目指 原弘人体模特展海报 的图示对象，不合并同名的品牌、组织或其他实物。
 
+- **媒介与构图：** 教材标原弘1935年人体模特展海报，并描述模特图像与颈部手绘彩色围巾结合。 [wdh-36，PDF p.33，图 36.11]
+
+## 历史意义
+
+摄影和插绘不是彼此替代；绘制的小部件可以在机械复制图像中改变语调和视觉焦点。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+可与卡桑德拉海报比较不同图像手段；准确印制工艺须另证。
+
 ## 在层级体系中的位置
 
 经由原书第 36 章导航，暂未正式挂入学术主题。
@@ -36,9 +46,14 @@ The 1935 poster publicizes an exhibition and is not the exhibited mannequin. [wd
 
 未批准正式关系。
 
+- **比较阅读，非正式关系：** [卡桑德拉《北部之星》海报](cassandre-etoile-du-nord.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 36 章知识元分析](../../../chapters/36.md#知识元分析)
+
 ## 验证状态
 
 根据原书页面文本层及图号定位；没有把乱码字、校勘未完成的逐字引文或外部验证写成定论。
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

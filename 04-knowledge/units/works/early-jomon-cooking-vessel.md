@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 2
+version: 3
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ A ceramic cooking vessel from the Early Jōmon period, pictured in figure 1.05. 
 
 - **媒介与用途：** 图注标识一件陶制炊具；目前保留早期绳文归属，不采录 OCR 易误读的精确年代。 [wdh-01，PDF p.8，图 1.05]
 
+- **材料与功能：** 图示为早期绳文陶制炊具；书中把同类陶器与烹饪、贮藏及绳压装饰的传统联系。 [wdh-01，PDF p.8，图 1.05]
+
+## 历史意义
+
+陶坯可同时形成稳定容器和表面纹理，容器用途与纹饰含义须分开判断。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+图示个体所用纹饰工序仍需比对实物或馆藏说明；不能只靠类型名。
+
 ## 在层级体系中的位置
 
 暂经由原书第 01 章导航；不把章节作为学术主题挂载。
@@ -36,11 +46,16 @@ A ceramic cooking vessel from the Early Jōmon period, pictured in figure 1.05. 
 
 本次未批准正式关系。
 
+- **比较阅读，非正式关系：** [磁州窑瓷枕](cizhou-ceramic-pillow-fig-5-03.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 01 章知识元分析](../../../chapters/01.md#知识元分析)
+
 ## 验证状态
 
 - 已登记原书片段与源文件目录。原始扫描未随仓库发布，因此没有填写不存在的 `source_file` 路径。
 - 提炼依据含扫描识别文本；未把未校引语、外部来源或验证日期写成已有事实。此处未填写 `last_verified`、`review_due`，不宣称通过正式字段门禁。
 - [逐条证据与定位](../../quality/evidence/works/early-jomon-cooking-vessel.md)
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The R52 is one domestic radio in the Australian section, rather than the entire 
 
 **收录边界：** 这一条目指 瑞第欧拉 R52 收音机 的图示对象，不合并同名的品牌、组织或其他实物。
 
+- **型号与视觉参照：** 图注为1936年 Radiola R52“帝国大厦”型；型号与建筑关联性的命名是辨识线索。 [wdh-31，PDF p.27，图 31.03]
+
+## 历史意义
+
+家用收音机不仅处理音响部件，也给家具化外壳套用建筑意象；命名不是形源已证。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+与 AD-65 对比机壳体量、装饰与家庭陈设，区分型号与后来的变体。
+
 ## 在层级体系中的位置
 
 经由原书第 31 章导航，暂未正式挂入学术主题。
@@ -36,9 +46,14 @@ The R52 is one domestic radio in the Australian section, rather than the entire 
 
 未批准正式关系。
 
+- **比较阅读，非正式关系：** [威尔斯·科茨 AD-65 收音机](coates-ad65-radio.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 31 章知识元分析](../../../chapters/31.md#知识元分析)
+
 ## 验证状态
 
 根据原书页面文本层及图号定位；没有把乱码字、校勘未完成的逐字引文或外部验证写成定论。
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

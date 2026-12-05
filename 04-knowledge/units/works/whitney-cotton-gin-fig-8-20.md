@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The pictured cotton gin illustrates mechanization in cotton production, not a su
 
 - **对象边界：** 著录本章具体对象，不由图注补写未载的规格。 [wdh-08，PDF p.29，图 8.20]
 
+- **功能与解释：** 1793年图示轧棉机用于分离棉籽和棉纤维。书中把效率提升与棉花经济及奴隶制延续并读。 [wdh-08，PDF p.29，图 8.20]
+
+## 历史意义
+
+局部加工效率与劳动制度的后果是两层问题；机器图可支持前者的功能分析，不能独自证明后者的因果。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+可与珍妮机对读分属纺织链的不同工序；社会效果另需生产与劳动史材料。
+
 ## 在层级体系中的位置
 
 通过原书第 8 章导航，未挂载正式学术主题。
@@ -36,9 +46,14 @@ The pictured cotton gin illustrates mechanization in cotton production, not a su
 
 未批准正式关系。
 
+- **比较阅读，非正式关系：** [珍妮纺纱机](spinning-jenny-fig-8-01.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 08 章知识元分析](../../../chapters/08.md#知识元分析)
+
 ## 验证状态
 
 基于原书页定位与 OCR 初读；原件图注还需复核，不作独立验证或硬门禁通过声明。没有上传原始 PDF，不虚填源文件路径和核验日期。
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

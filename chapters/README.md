@@ -41,3 +41,5 @@
 - 第 37 章：[二战时期](37.md)
 
 [原书 8 份辅助资料的说明与页定位](supplementary.md)
+
+[知识元分析总索引：第 1–37 章](../04-knowledge/analysis/README.md)

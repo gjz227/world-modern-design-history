@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The pictured pushcart is an individual transport object, not a complete history 
 
 **收录边界：** 这一条目指 20 世纪 20 年代台湾推车 的图示对象，不合并同名的品牌、组织或其他实物。
 
+- **年代与类别：** 图注只将图例标作20世纪20年代台湾推车；不是区域运输制度或车型谱系。 [wdh-36，PDF p.37，图 36.13]
+
+## 历史意义
+
+将它视为有关日常运输与街面空间的图像资料；所在殖民时期说明需要问图像是谁记录的。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+与印度车站零售车比较移动设施，图注没有提供售卖功能，不能移植这一属性。
+
 ## 在层级体系中的位置
 
 经由原书第 36 章导航，暂未正式挂入学术主题。
@@ -36,9 +46,14 @@ The pictured pushcart is an individual transport object, not a complete history 
 
 未批准正式关系。
 
+- **比较阅读，非正式关系：** [印度火车站零售车](indian-station-retail-cart-fig-34-01.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 36 章知识元分析](../../../chapters/36.md#知识元分析)
+
 ## 验证状态
 
 根据原书页面文本层及图号定位；没有把乱码字、校勘未完成的逐字引文或外部验证写成定论。
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

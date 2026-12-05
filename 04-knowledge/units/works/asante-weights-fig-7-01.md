@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 2
+version: 3
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ Figure 7.01 illustrates Asante weights from Ghana as material evidence of trade 
 
 - **对象范围：** 对象只指图 7.01 所呈现的加纳阿桑特砝码组，而非同类砝码的总称。 [wdh-07，PDF p.3，图 7.01]
 
+- **器物与交易：** 图为加纳阿桑特砝码；正文把交易、税收与动物人物造型及谚语的文化背景并置。 [wdh-07，PDF p.3，图 7.01]
+
+## 历史意义
+
+同一套砝码可以计量，也可以让选用者表达身份或趣味；数字功能不排除造型意义。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+每枚是什么重量、指哪条谚语需逐件核对，不能把整组的说明分派给单件。
+
 ## 在层级体系中的位置
 
 暂经由原书第 07 章导航；不把章节作为学术主题挂载。
@@ -36,11 +46,16 @@ Figure 7.01 illustrates Asante weights from Ghana as material evidence of trade 
 
 本次未批准正式关系。
 
+- **比较阅读，非正式关系：** [达戈贝特王座](dagobert-throne.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 07 章知识元分析](../../../chapters/07.md#知识元分析)
+
 ## 验证状态
 
 - 已登记原书片段与源文件目录。原始扫描未随仓库发布，因此没有填写不存在的 `source_file` 路径。
 - 提炼依据含扫描识别文本；未把未校引语、外部来源或验证日期写成已有事实。此处未填写 `last_verified`、`review_due`，不宣称通过正式字段门禁。
 - [逐条证据与定位](../../quality/evidence/works/asante-weights-fig-7-01.md)
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

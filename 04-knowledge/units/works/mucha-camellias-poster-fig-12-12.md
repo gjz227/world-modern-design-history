@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The reproduced theatre poster is distinct from the play, a performance event, or
 
 - **对象边界：** 著录本章具体对象，不由图注补写未载的规格。 [wdh-12，PDF p.17，图 12.12]
 
+- **用途与版式：** 图注标穆夏、1896年与《茶花女》剧场海报；正文分析字体、边饰与装饰曲线。 [wdh-12，PDF p.17，图 12.12]
+
+## 历史意义
+
+海报组织剧名与人物形象以便公共观看；复现所用装饰语汇不等于证明观众购买或演出日期。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+与潘菲尔德海报比较剧场与期刊的宣传对象，再区分原印、重印及图版。
+
 ## 在层级体系中的位置
 
 通过原书第 12 章导航，未挂载正式学术主题。
@@ -36,9 +46,14 @@ The reproduced theatre poster is distinct from the play, a performance event, or
 
 未批准正式关系。
 
+- **比较阅读，非正式关系：** [潘菲尔德《哈珀杂志》海报](penfield-harpers-poster-fig-13-25.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 12 章知识元分析](../../../chapters/12.md#知识元分析)
+
 ## 验证状态
 
 基于原书页定位与 OCR 初读；原件图注还需复核，不作独立验证或硬门禁通过声明。没有上传原始 PDF，不虚填源文件路径和核验日期。
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

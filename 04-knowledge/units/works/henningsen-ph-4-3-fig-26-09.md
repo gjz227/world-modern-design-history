@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The caption identifies the pictured PH 4-3 table lamp with a 1927 date. [wdh-26�
 
 **收录边界：** 这一条目指 亨宁森 PH 4-3 台灯 的图示对象，不合并同名的品牌、组织或其他实物。
 
+- **部件与光：** 图注列亨宁森 PH 4-3 台灯及1927年。可从多层罩体与光源遮挡的关系理解造型。 [wdh-26，PDF p.11，图 26.09]
+
+## 历史意义
+
+把照明效果与装饰轮廓分开，灯罩的叠层可以视为调节光分布的视觉线索。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+与尤克尔、华根菲尔德台灯比较遮光策略；具体配光须原图、技术资料或实测。
+
 ## 在层级体系中的位置
 
 经由原书第 26 章导航，暂未正式挂入学术主题。
@@ -36,9 +46,14 @@ The caption identifies the pictured PH 4-3 table lamp with a 1927 date. [wdh-26�
 
 未批准正式关系。
 
+- **比较阅读，非正式关系：** [尤克尔与华根菲尔德台灯](jucker-wagenfeld-table-lamp.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 26 章知识元分析](../../../chapters/26.md#知识元分析)
+
 ## 验证状态
 
 根据原书页面文本层及图号定位；没有把乱码字、校勘未完成的逐字引文或外部验证写成定论。
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

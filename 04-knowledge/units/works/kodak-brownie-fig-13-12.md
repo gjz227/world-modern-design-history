@@ -15,7 +15,7 @@ consensus: tentative
 confidence: low
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The caption identifies the Kodak Brownie camera in 1900 as an example of consume
 
 **对象边界：** 仅指图中 布朗尼相机，未把同类对象的属性写入本卡。
 
+- **型号与使用：** 图注的1900年布朗尼相机属伊士曼柯达；正文以早期盒式外形同后来对外形的专业设计区分。 [wdh-13，PDF p.29，图 13.12]
+
+## 历史意义
+
+盒式机身适合观察家用摄影器物如何围绕操作而简化；大众化还涉及胶卷、冲印服务。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+与1931年柯达手册对读可分清产品实物和产品所构造的用户形象。
+
 ## 在层级体系中的位置
 
 循原书第 13 章导航，未正式挂入学术主题。
@@ -36,9 +46,14 @@ The caption identifies the Kodak Brownie camera in 1900 as an example of consume
 
 本批未审定正式关系。
 
+- **比较阅读，非正式关系：** [柯达 1931 年手册](../publications/kodak-manual-1931-fig-34-07.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 13 章知识元分析](../../../chapters/13.md#知识元分析)
+
 ## 验证状态
 
 依据为原书扫描 OCR 和物理页。逐字引文与外部互证未完成；不填核验日期。
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

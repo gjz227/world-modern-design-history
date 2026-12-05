@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 2
+version: 3
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The chapter uses the figure to illustrate a distinctive Ottoman court calligraph
 
 - **视觉形态：** 图示苏莱曼的图格拉是宫廷书写标识的特定图例；不用它代表所有图格拉。 [wdh-06，PDF p.38，图 6.17]
 
+- **字形与制度：** 同页把图格拉放在官方公文语境，说明苏莱曼式样以花体阿拉伯文字表现统治者称号。 [wdh-06，PDF p.38，图 6.17]
+
+## 历史意义
+
+文字还能作为可识别的权力标识；装饰与公文功能并存，不是字体单纯变得更好看。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+和阿育王铭刻比较制度性文字的媒介和部署，不能据此建立直接谱系。
+
 ## 在层级体系中的位置
 
 暂经由原书第 06 章导航；不把章节作为学术主题挂载。
@@ -36,11 +46,16 @@ The chapter uses the figure to illustrate a distinctive Ottoman court calligraph
 
 本次未批准正式关系。
 
+- **比较阅读，非正式关系：** [图 5.07 阿育王石柱婆罗米铭刻](ashoka-pillar-brahmi-fig-5-07.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 06 章知识元分析](../../../chapters/06.md#知识元分析)
+
 ## 验证状态
 
 - 已登记原书片段与源文件目录。原始扫描未随仓库发布，因此没有填写不存在的 `source_file` 路径。
 - 提炼依据含扫描识别文本；未把未校引语、外部来源或验证日期写成已有事实。此处未填写 `last_verified`、`review_due`，不宣称通过正式字段门禁。
 - [逐条证据与定位](../../quality/evidence/works/suleiman-tughra-fig-6-17.md)
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 

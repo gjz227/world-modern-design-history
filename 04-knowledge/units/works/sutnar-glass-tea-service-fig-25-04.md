@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -28,6 +28,16 @@ The caption identifies a 1931 glass tea service by Ladislav Sutnar. [wdh-25，PD
 
 **收录边界：** 这一条目指 苏特纳尔玻璃茶具 的图示对象，不合并同名的品牌、组织或其他实物。
 
+- **材料与类型：** 图注记苏特纳尔玻璃茶具、1931年，及布拉格装饰艺术博物馆的图版出处。 [wdh-25，PDF p.9，图 25.04]
+
+## 历史意义
+
+玻璃的透明与器件配置给茶具组合提供辨识，不宜只用“功能主义”代替对盖、把和壶嘴的观察。（基于上述底本的分析，不作独立事实证据。）
+
+## 比较与研究问题
+
+与德雷瑟茶具对照材质和可用性；产量、制厂与实际用途仍待查。
+
 ## 在层级体系中的位置
 
 经由原书第 25 章导航，暂未正式挂入学术主题。
@@ -36,9 +46,14 @@ The caption identifies a 1931 glass tea service by Ladislav Sutnar. [wdh-25，PD
 
 未批准正式关系。
 
+- **比较阅读，非正式关系：** [德雷瑟电镀茶具](dresser-nickel-tea-service-fig-9-04.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- [第 25 章知识元分析](../../../chapters/25.md#知识元分析)
+
 ## 验证状态
 
 根据原书页面文本层及图号定位；没有把乱码字、校勘未完成的逐字引文或外部验证写成定论。
+
+新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
 ## 参考文献
 
