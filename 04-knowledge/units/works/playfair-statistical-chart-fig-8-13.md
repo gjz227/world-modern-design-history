@@ -8,7 +8,7 @@ sources:
     evidence_ref:
       doc_id: "wdh-08"
       chapter_id: "08"
-      source_file: "02-sources/original-pdfs/chapter-08.pdf"
+      source_file: "02-sources/original-markdown/chapter-08.md"
 created: 2026-12-05
 updated: 2026-12-05
 confidence: low
@@ -51,7 +51,7 @@ The chapter uses the chart as a published visual form for statistics; it is dist
 
 ## 验证状态
 
-基于原书页定位与 OCR 初读；已对照图题和出处图注；其余解释和外部来源未作全量核验。[底本 PDF](../../../02-sources/original-pdfs/chapter-08.pdf)现已归档。核验日期仍按实际核验范围登记。
+基于原书页定位与 OCR 初读；已对照图题和出处图注；其余解释和外部来源未作全量核验。[底本图文 Markdown](../../../02-sources/original-markdown/chapter-08.md#pdf-p-18)现已归档。核验日期仍按实际核验范围登记。
 
 增补时查看了图 8.13 原图标题及图形，不采信相邻段落对其他统计图的描述作为此图题名。
 

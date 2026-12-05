@@ -8,7 +8,7 @@ sources:
     evidence_ref:
       doc_id: "wdh-31"
       chapter_id: "31"
-      source_file: "02-sources/original-pdfs/chapter-31.pdf"
+      source_file: "02-sources/original-markdown/chapter-31.md"
 created: 2026-12-05
 updated: 2026-12-05
 confidence: low

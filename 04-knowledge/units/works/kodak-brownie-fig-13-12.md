@@ -8,7 +8,7 @@ sources:
     evidence_ref:
       doc_id: "wdh-13"
       chapter_id: "13"
-      source_file: "02-sources/original-pdfs/chapter-13.pdf"
+      source_file: "02-sources/original-markdown/chapter-13.md"
 created: 2026-12-05
 updated: 2026-12-05
 consensus: tentative

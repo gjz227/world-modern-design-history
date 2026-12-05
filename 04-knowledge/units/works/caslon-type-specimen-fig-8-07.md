@@ -8,7 +8,7 @@ sources:
     evidence_ref:
       doc_id: "wdh-08"
       chapter_id: "08"
-      source_file: "02-sources/original-pdfs/chapter-08.pdf"
+      source_file: "02-sources/original-markdown/chapter-08.md"
 created: 2026-12-05
 updated: 2026-12-05
 confidence: low
@@ -51,7 +51,7 @@ The page shows a printed specimen bearing W. Caslon’s name, not a catalogue of
 
 ## 验证状态
 
-基于原书页定位与 OCR 初读；原件图注还需复核，不作独立验证或硬门禁通过声明。[底本 PDF](../../../02-sources/original-pdfs/chapter-08.pdf)现已归档。核验日期仍按实际核验范围登记。
+基于原书页定位与 OCR 初读；原件图注还需复核，不作独立验证或硬门禁通过声明。[底本图文 Markdown](../../../02-sources/original-markdown/chapter-08.md#pdf-p-12)现已归档。核验日期仍按实际核验范围登记。
 
 新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 

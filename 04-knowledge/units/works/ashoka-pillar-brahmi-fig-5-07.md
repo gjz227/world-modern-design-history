@@ -8,7 +8,7 @@ sources:
     evidence_ref:
       doc_id: "wdh-05"
       chapter_id: "05"
-      source_file: "02-sources/original-pdfs/chapter-05.pdf"
+      source_file: "02-sources/original-markdown/chapter-05.md"
 created: 2026-12-05
 updated: 2026-12-05
 confidence: low
@@ -51,7 +51,7 @@ The caption locates the Brahmi text on the remains of an Ashokan pillar in India
 
 ## 验证状态
 
-- 已登记原书片段与源文件目录。原书扫描已归档，当前可打开[底本 PDF](../../../02-sources/original-pdfs/chapter-05.pdf)回查。
+- 已登记原书片段与源文件目录。扫描页已转换并归档，当前可打开[底本图文 Markdown](../../../02-sources/original-markdown/chapter-05.md#pdf-p-12)回查。
 - 提炼依据含扫描识别文本；未把未校引语、外部来源或验证日期写成已有事实。此处未填写 `last_verified`、`review_due`，不宣称通过正式字段门禁。
 - [逐条证据与定位](../../quality/evidence/works/ashoka-pillar-brahmi-fig-5-07.md)
 

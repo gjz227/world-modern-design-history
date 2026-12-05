@@ -8,7 +8,7 @@ sources:
     evidence_ref:
       doc_id: "wdh-20"
       chapter_id: "20"
-      source_file: "02-sources/original-pdfs/chapter-20.pdf"
+      source_file: "02-sources/original-markdown/chapter-20.md"
 created: 2026-12-05
 updated: 2026-12-05
 consensus: tentative
