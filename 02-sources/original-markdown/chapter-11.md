@@ -656,9 +656,11 @@ Cheret, 1836—1932年)的作品获得了新生，人
 
 板上绘画并产生了以前从没见过的效果。谢雷特
 
-![原书图版（图号待核）](chapter-11-p007-funk-01.jpg)
+![图 11.03](chapter-11-p007-funk-01.jpg)
 
-**原书图版（图号待核）** · 原 PDF 第 7 页 · 右栏
+**图 11.03** · 原 PDF 第 7 页 · 右栏
+
+*图注（据原书简录）：托尼·约翰诺：《堂·吉诃德》石版海报，1836 年。*
 
 ® 11.03：托尼•约翰诺，《堂•吉诃德》，石版海报，1836年。
 
@@ -2840,9 +2842,6 @@ Teiegrauhlc Mdreea : " MirROTOlT.^TCWKHOLM? ST^OCK^IO^lB®.
 
 —MAKERS OF
 
-![原书图版（图号待核）](chapter-11-p027-funk-02.jpg)
-
-**原书图版（图号待核）** · 原 PDF 第 27 页 · 右栏
 
 Fire-alarn) Apparatus,
 
@@ -2856,7 +2855,7 @@ CATALOGUE IN ENGLISH AND GERMAN FREE OF CHARGE.
 
 ![图 11.15](chapter-11-p027-f11-15-01.jpg)
 
-**图 11.15** · 原 PDF 第 27 页 · 左栏
+**图 11.15** · 原 PDF 第 27 页 · 跨栏
 
 *原书图注首行（文字层转写）：爱立信电话机，广告传单，1893年。*
 

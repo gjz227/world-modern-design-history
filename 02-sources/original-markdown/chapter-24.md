@@ -2302,9 +2302,11 @@ Scale and Cutting Machine Factory )。和范内尔
 
 蒙太奇照片放在了重要位置上(图24.11 ) O正
 
-![原书图版（图号待核）](chapter-24-p021-funk-01.jpg)
+![图 24.11](chapter-24-p021-funk-01.jpg)
 
-**原书图版（图号待核）** · 原 PDF 第 21 页 · 右栏
+**图 24.11** · 原 PDF 第 21 页 · 右栏
+
+*图注（据原书简录）：保罗·舒特马：加克尔公司的企业简介。*
 
 图24J1：保罗•舒特马，加克尔公司，企业简介。 版权信息：2014. Digital image, The Museum of Modem Art,
 
@@ -2448,13 +2450,7 @@ Itten)的信徒，伊顿设置了包豪斯基础课程并将
 
 ## PDF p. 23
 
-![原书图版（图号待核）](chapter-24-p023-funk-02.jpg)
 
-**原书图版（图号待核）** · 原 PDF 第 23 页 · 跨栏
-
-![原书图版（图号待核）](chapter-24-p023-funk-03.jpg)
-
-**原书图版（图号待核）** · 原 PDF 第 23 页 · 左栏
 
 J n a e p I P J g p u o
 

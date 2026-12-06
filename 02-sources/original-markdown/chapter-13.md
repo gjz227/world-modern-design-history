@@ -762,14 +762,6 @@ Manufacturing Company ）,厂址也在费城。怀
 
 Internal view.
 
-![图 13.04](chapter-13-p008-f13-04-01.jpg)
-
-**图 13.04** · 原 PDF 第 8 页 · 左栏
-
-*原书图注首行（文字层转写）：弗兰克•帕尔默，假腿专利，1846年。*
-
-版权信息：Smithsonian Libraries
-
 第 13 章 美国(1840—1900)
 
 科手术椅以及被称为“口腔科电动机"的设备，
@@ -804,11 +796,16 @@ Internal view.
 
 PALMER'S PATENT
 
-![原书图版（图号待核）](chapter-13-p008-funk-02.jpg)
-
-**原书图版（图号待核）** · 原 PDF 第 8 页 · 右栏
 
 Internal view, Somi-flexed.
+
+![图 13.04](chapter-13-p008-f13-04-01.jpg)
+
+**图 13.04** · 原 PDF 第 8 页 · 跨栏
+
+*原书图注首行（文字层转写）：弗兰克•帕尔默，假腿专利，1846年。*
+
+版权信息：Smithsonian Libraries
 
 378
 
@@ -2788,9 +2785,11 @@ Lloyd Wright, 1867—1959 年)做题为“机器的
 
 36&#93; 工艺美术"演讲的地方，这篇1901年3月6日
 
-![原书图版（图号待核）](chapter-13-p025-funk-01.jpg)
+![图 13.11](chapter-13-p025-funk-01.jpg)
 
-**原书图版（图号待核）** · 原 PDF 第 25 页 · 左栏
+**图 13.11** · 原 PDF 第 25 页 · 左栏
+
+*图注（据原书简录）：弗兰克·劳埃德·赖特：罗比住宅餐厅家具，芝加哥，1908–1910 年。*
 
 图13」1：弗兰克♦劳埃德•赖特，餐厅家具，罗比住宅，芝加哥，1908 - 1910年。
 
@@ -4508,9 +4507,11 @@ Brothers)是在1833年以书籍出版起家的，但
 
 杂志。《哈珀新月刊》(Harper's New Monthly
 
-![原书图版（图号待核）](chapter-13-p040-funk-01.jpg)
+![图 13.19](chapter-13-p040-funk-01.jpg)
 
-**原书图版（图号待核）** · 原 PDF 第 40 页 · 左栏
+**图 13.19** · 原 PDF 第 40 页 · 左栏
+
+*图注（据原书简录）：《哈珀周刊》封面，1867 年 11 月 16 日。*
 
 第 13 章 美国(1840—1900)
 
@@ -4676,13 +4677,12 @@ London News)的启示。它的创建者弗雷德里克•格
 
 辣的木刻插图。另一个表现突出的画刊是《弗
 
-![原书图版（图号待核）](chapter-13-p042-funk-01.jpg)
+![图 13.21](chapter-13-p042-funk-01.jpg)
 
-**原书图版（图号待核）** · 原 PDF 第 42 页 · 左栏
+**图 13.21** · 原 PDF 第 42 页 · 左栏
 
-![原书图版（图号待核）](chapter-13-p042-funk-02.jpg)
+*图注（据原书简录）：《弗兰克·莱斯利图报》关于“猪食牛奶生意”丑闻的报道，1858 年 5 月 22 日。*
 
-**原书图版（图号待核）** · 原 PDF 第 42 页 · 左栏
 
 图132:《弗兰克•莱斯利图报》，1858年5月22日，关于"猪食牛奶生
 
@@ -5014,9 +5014,6 @@ from il* rcsvijjblaiK't' U&gt; 述 hur“ in xize aiulcolor.
 
 cub-Mi^ and K»wst1wv« uunuebs as guardians »A^ &amp;u 雌&amp;献16$.
 
-![原书图版（图号待核）](chapter-13-p044-funk-02.jpg)
-
-**原书图版（图号待核）** · 原 PDF 第 44 页 · 右栏
 
 - Seraglio# »in#, ftwt &gt;«然細號 dance for toy, 6 噂》r* Anti -Thelyptliora, L108. \3. A sabred place5 either of the holy eitiea Nsev^ an@ MedinaK 衣圖&#93;*丘 the two harems, «s plfttw prohibited tv in窿强h. &#91;Rare.&#93; Ksrs-WLltf (hiF'm*d% «. ^lad as a March hare. See麻?匕1.
 
@@ -5084,9 +5081,6 @@ genus of si.-a-&lt;lufki£t us th・ family Anatidrv ami
 
 having G标rwte personate leaves, the aurielcd base ¢^11^ round thd stew. Also eallv(l
 
-![原书图版（图号待核）](chapter-13-p044-funk-03.jpg)
-
-**原书图版（图号待核）** · 原 PDF 第 44 页 · 右栏
 
 法呐驚也科郡雖.一A. A T&gt;1阿傳of the cmciferoufl M«vu« Conrittgia^ st either of the species C. ^««&gt; /»■#♦«!«,» a®&amp; V,敏*僦M?, having similar auric- Mate 场財H?3,i8agrd dLr«'s-«»r. Phylli» «Mo, n "aMvx”# 旬滲 tM»ary Islanfls,粧Ian銀ni; to the SvlriaeetB^ hare's-foot thii尸'stit£ 设.1. The imr^s-foot
 
