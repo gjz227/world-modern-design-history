@@ -10,12 +10,12 @@ sources:
       chapter_id: "23"
       source_file: "02-sources/original-markdown/chapter-23.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 consensus: tentative
 confidence: low
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The caption identifies a 1934 wireless radio as a product-design example. [wdh-2
 **对象边界：** 仅指图中 威尔斯·科茨 AD-65 收音机，未把同类对象的属性写入本卡。
 
 - **型号与外壳：** 1934年图示 AD-65；正文将外壳概括为圆形扬声器造型，并谈到少部件对于制造成本的影响。 [wdh-23，PDF p.15，图 23.07]
+
+## 精读补充
+
+原书定位：[PDF p.15／印刷页 147／左栏／图 23.07](../../../02-sources/original-markdown/chapter-23.md#pdf-p-15)。
+
+**图注与正文。** 图注确认为科茨红犀牛 AD-65 无线收音机，1934 年。正文提到初期胡桃木或黑色人造树胶，并将简化小部件造型与降低成本联系起来；不能凭图替具体藏品择一材料。
+
+**图面、比较与可知范围。** 正面用同心弧组织上半面，整体为圆盘轮廓，以短足支撑，主要视觉边界由外壳而不是木柜框出。可讨论家电与柜体的形式区分，但不能确定旋钮细节、声学表现或成本数字。
+
+**证据边界。** 同一原书的图注、图面和正文互相定位，不是独立外证。比较仅用于研究，不登记为已经审定的正式关系。[证据账](../../quality/evidence/works/coates-ad65-radio.md)。
 
 ## 历史意义
 
@@ -51,7 +61,7 @@ The caption identifies a 1934 wireless radio as a product-design example. [wdh-2
 
 ## 验证状态
 
-依据为原书扫描 OCR 和物理页。逐字引文与外部互证未完成；不填核验日期。
+依据为原书扫描 OCR 和物理页。旧记录未全面核引；本节仅核新增记录，外部互证仍未完成。
 
 新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 

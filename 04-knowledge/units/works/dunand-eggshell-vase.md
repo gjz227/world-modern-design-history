@@ -10,12 +10,12 @@ sources:
       chapter_id: "22"
       source_file: "02-sources/original-markdown/chapter-22.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 consensus: tentative
 confidence: low
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The caption documents an eggshell-lacquer vase, distinct from the nearby furnitu
 **对象边界：** 仅指图中 杜南蛋壳漆艺花瓶，未把同类对象的属性写入本卡。
 
 - **材料与表面：** 图注明确蛋壳漆艺花瓶及1923–1924年；蛋壳形成表面效果而不是容器的主要承力材料。 [wdh-22，PDF p.5，图 22.02]
+
+## 精读补充
+
+原书定位：[PDF p.5／印刷页 101／右栏图、跨栏正文／图 22.02](../../../02-sources/original-markdown/chapter-22.md#pdf-p-5)。
+
+**图注与正文。** 图注给让·杜南及 1923–1924 年。正文从左栏末跨到右栏，明确讲碎蛋壳嵌入漆面形成装饰；左栏图 22.01 的五斗橱材质不能套到这件花瓶。
+
+**图面、比较与可知范围。** 图示圆鼓腹上有环带，细小亮点聚成较宽花纹带，颈部较小。可以观察颗粒与环带的两种尺度，但黑白图不能确定漆底颜色、花纹的全部图题、蛋壳品种或基胎。
+
+**证据边界。** 同一原书的图注、图面和正文互相定位，不是独立外证。比较仅用于研究，不登记为已经审定的正式关系。[证据账](../../quality/evidence/works/dunand-eggshell-vase.md)。
 
 ## 历史意义
 
@@ -51,7 +61,7 @@ The caption documents an eggshell-lacquer vase, distinct from the nearby furnitu
 
 ## 验证状态
 
-依据为原书扫描 OCR 和物理页。逐字引文与外部互证未完成；不填核验日期。
+依据为原书扫描 OCR 和物理页。旧记录未全面核引；本节仅核新增记录，外部互证仍未完成。
 
 新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 

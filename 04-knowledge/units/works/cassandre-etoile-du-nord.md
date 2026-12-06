@@ -10,12 +10,12 @@ sources:
       chapter_id: "22"
       source_file: "02-sources/original-markdown/chapter-22.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 consensus: tentative
 confidence: low
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ This card concerns transport publicity, not the service itself. [wdh-22，PDF p.
 **对象边界：** 仅指图中 卡桑德拉《北部之星》海报，未把同类对象的属性写入本卡。
 
 - **图形与速度意象：** 正文说《北部之星》海报线条汇向消失点，以退去的轨道意象表示速度。 [wdh-22，PDF p.26，图 22.17]
+
+## 精读补充
+
+原书定位：[PDF p.26／印刷页 122／右栏图、左栏正文／图 22.17](../../../02-sources/original-markdown/chapter-22.md#pdf-p-26)。
+
+**图注与正文。** 图注标 A. M. 卡桑德拉、1927 年；正文用《北部之星》说明轨道线向消失点聚合来暗示速度，并另举有车体的《北线快车》。两件不能共享图版和证据。
+
+**图面、比较与可知范围。** 海报把星放在透视汇聚处，轨道线向前景张开，底端列巴黎、布鲁塞尔、阿姆斯特丹。它用轨迹代替车体，城市名才是明确文字信息，不能把海报当作列车时刻表或线路地图。
+
+**证据边界。** 同一原书的图注、图面和正文互相定位，不是独立外证。比较仅用于研究，不登记为已经审定的正式关系。[证据账](../../quality/evidence/works/cassandre-etoile-du-nord.md)。
 
 ## 历史意义
 
@@ -51,7 +61,7 @@ This card concerns transport publicity, not the service itself. [wdh-22，PDF p.
 
 ## 验证状态
 
-依据为原书扫描 OCR 和物理页。逐字引文与外部互证未完成；不填核验日期。
+依据为原书扫描 OCR 和物理页。旧记录未全面核引；本节仅核新增记录，外部互证仍未完成。
 
 新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 

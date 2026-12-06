@@ -10,12 +10,12 @@ sources:
       chapter_id: "23"
       source_file: "02-sources/original-markdown/chapter-23.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 consensus: tentative
 confidence: low
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The caption identifies a 1939 poster, not a network map. [wdh-23，PDF p.6，图
 **对象边界：** 仅指图中 曼·雷伦敦地铁海报，未把同类对象的属性写入本卡。
 
 - **媒介与识别：** 图注给曼·雷1939年伦敦地铁海报。画面把交通系统当作可被宣传的整体品牌，而不是某一站地图。 [wdh-23，PDF p.6，图 23.04]
+
+## 精读补充
+
+原书定位：[PDF p.6／印刷页 138／左栏／图 23.04](../../../02-sources/original-markdown/chapter-23.md#pdf-p-6)。
+
+**图注与正文。** 图注标曼·雷、伦敦地铁海报、1939 年。图面底部直接标语强调地铁让城市运转；同页右栏另讲车站售票处、钟表等系统细节，不能因此认定海报也由车站设计者完成。
+
+**图面、比较与可知范围。** 暗底中上方的小圆环系统标识与下方较大的行星状圆环隔出大片空间，形状呼应但角色不同。这个天体比拟可以和第 17 章字样样本作媒介比较，不是站牌标准、线路图或运行说明。
+
+**证据边界。** 同一原书的图注、图面和正文互相定位，不是独立外证。比较仅用于研究，不登记为已经审定的正式关系。[证据账](../../quality/evidence/works/man-ray-underground-poster.md)。
 
 ## 历史意义
 
@@ -51,7 +61,7 @@ The caption identifies a 1939 poster, not a network map. [wdh-23，PDF p.6，图
 
 ## 验证状态
 
-依据为原书扫描 OCR 和物理页。逐字引文与外部互证未完成；不填核验日期。
+依据为原书扫描 OCR 和物理页。旧记录未全面核引；本节仅核新增记录，外部互证仍未完成。
 
 新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 

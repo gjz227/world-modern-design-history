@@ -10,12 +10,12 @@ sources:
       chapter_id: "21"
       source_file: "02-sources/original-markdown/chapter-21.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 consensus: tentative
 confidence: low
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The pictured chair is one design discussed in the Dessau context. [wdh-21，PDF 
 **对象边界：** 仅指图中 布劳耶瓦西里椅，未把同类对象的属性写入本卡。
 
 - **对象与年代：** 图注标布劳耶、1925年及瓦西里椅；可比较管状骨架和张拉/支撑座面的分工。 [wdh-21，PDF p.20，图 21.17]
+
+## 精读补充
+
+原书定位：[PDF p.20／印刷页 072／左栏图／图 21.17](../../../02-sources/original-markdown/chapter-21.md#pdf-p-20)；[前页正文：PDF p.19／印刷页 071／右栏](../../../02-sources/original-markdown/chapter-21.md#pdf-p-19)。
+
+**图注与正文。** 图注给布劳耶、瓦西里、1925 年；前页右栏对早期镀镍钢管和织物以及后来以皮革替换织物分开叙述。前页也明说不在包豪斯家具工作室创作，后来由柏林公司引入市场。
+
+**图面、比较与可知范围。** 图中管形框架在左右形成开敞边界，承托面为相隔的深色条带，组装关系比连续包覆的椅体更外显。黑白照不足以分辨该件条带材料、镀层或具体版本，不把两代材料写成一件。
+
+**证据边界。** 同一原书的图注、图面和正文互相定位，不是独立外证。比较仅用于研究，不登记为已经审定的正式关系。[证据账](../../quality/evidence/works/breuer-wassily-chair.md)。
 
 ## 历史意义
 
@@ -51,7 +61,7 @@ The pictured chair is one design discussed in the Dessau context. [wdh-21，PDF 
 
 ## 验证状态
 
-依据为原书扫描 OCR 和物理页。逐字引文与外部互证未完成；不填核验日期。
+依据为原书扫描 OCR 和物理页。旧记录未全面核引；本节仅核新增记录，外部互证仍未完成。
 
 新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 

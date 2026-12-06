@@ -10,12 +10,12 @@ sources:
       chapter_id: "18"
       source_file: "02-sources/original-markdown/chapter-18.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 consensus: tentative
 confidence: low
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The caption identifies one work dated 1913. [wdh-18，PDF p.8，图 18.04]
 **对象边界：** 仅指图中 布拉克《单簧管》，未把同类对象的属性写入本卡。
 
 - **作品与时代语境：** 书中标布拉克《单簧管》作于1913年，置于立体主义及视觉构图如何处理文字、物体的讨论。 [wdh-18，PDF p.8，图 18.04]
+
+## 精读补充
+
+原书定位：[PDF p.8／印刷页 592／左栏图、左栏正文／图 18.04](../../../02-sources/original-markdown/chapter-18.md#pdf-p-8)。
+
+**图注与正文。** 图注题为布拉克《单簧管》，1913 年。左栏把综合立体主义这一阶段的开端定在 1912 年，并用对象片段与线性结构解释这组作品的可识别性；右栏的《苏士酒的酒瓶》是另一件作品。
+
+**图面、比较与可知范围。** 横纵深色块交搭在浅色画面中，细线或轮廓只揭示局部，不能像实物照那样连成完整的乐器。这幅复现适合看形体压叠，不足以辨认每块的实物来源、用色和粘贴材料。
+
+**证据边界。** 同一原书的图注、图面和正文互相定位，不是独立外证。比较仅用于研究，不登记为已经审定的正式关系。[证据账](../../quality/evidence/works/braque-clarinet.md)。
 
 ## 历史意义
 
@@ -51,7 +61,7 @@ The caption identifies one work dated 1913. [wdh-18，PDF p.8，图 18.04]
 
 ## 验证状态
 
-依据为原书扫描 OCR 和物理页。逐字引文与外部互证未完成；不填核验日期。
+依据为原书扫描 OCR 和物理页。旧记录未全面核引；本节仅核新增记录，外部互证仍未完成。
 
 新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 

@@ -10,12 +10,12 @@ sources:
       chapter_id: "21"
       source_file: "02-sources/original-markdown/chapter-21.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 consensus: tentative
 confidence: low
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The pictured design is a kitchen interior rather than the entire housing policy.
 **对象边界：** 仅指图中 法兰克福厨房，未把同类对象的属性写入本卡。
 
 - **作者与环境：** 图 21.20 标许特·利霍茨基和1926年。这一设计以厨房整体及其分区为对象，不是一件独立家具。 [wdh-21，PDF p.26，图 21.20]
+
+## 精读补充
+
+原书定位：[PDF p.26／印刷页 078／左栏图／图 21.20](../../../02-sources/original-markdown/chapter-21.md#pdf-p-26)；[前页正文：PDF p.25／印刷页 077／右栏](../../../02-sources/original-markdown/chapter-21.md#pdf-p-25)。
+
+**图注与正文。** 图注给许特·利霍茨基及 1926 年；前页右栏明确以船上厨房为参照，并提到连续柜体、常用食物金属抽屉和工厂制独立组件。原书译注提示名字写法问题，不能把译注争议当成两位设计师。
+
+**图面、比较与可知范围。** 图中两侧工作区夹着较窄的中间通道，末端开窗，中段见座具和悬挂灯。可据图看紧凑布置而非测量生活改善，实际移动、收纳顺序和不同住户的使用需要另找证据。
+
+**证据边界。** 同一原书的图注、图面和正文互相定位，不是独立外证。比较仅用于研究，不登记为已经审定的正式关系。[证据账](../../quality/evidence/works/frankfurt-kitchen.md)。
 
 ## 历史意义
 
@@ -51,7 +61,7 @@ The pictured design is a kitchen interior rather than the entire housing policy.
 
 ## 验证状态
 
-依据为原书扫描 OCR 和物理页。逐字引文与外部互证未完成；不填核验日期。
+依据为原书扫描 OCR 和物理页。旧记录未全面核引；本节仅核新增记录，外部互证仍未完成。
 
 新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 

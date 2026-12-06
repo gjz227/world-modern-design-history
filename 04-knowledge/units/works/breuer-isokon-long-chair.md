@@ -10,12 +10,12 @@ sources:
       chapter_id: "23"
       source_file: "02-sources/original-markdown/chapter-23.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 consensus: tentative
 confidence: low
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The Isokon long chair is distinct from other Breuer seating in the book. [wdh-23
 **对象边界：** 仅指图中 布劳耶 Isokon 斜躺长椅，未把同类对象的属性写入本卡。
 
 - **构造与版本：** 正文称长椅经样品调整后采用胶合板框架和填充软垫，与布劳耶的金属管家具区别。 [wdh-23，PDF p.12，图 23.05]
+
+## 精读补充
+
+原书定位：[PDF p.12／印刷页 144／左栏／图 23.05](../../../02-sources/original-markdown/chapter-23.md#pdf-p-12)。
+
+**图注与正文。** 图注标 Isokon 长椅、1936 年；正文分述普里查德对悬臂设计的要求、铝制模型与后续胶合板框架及软垫。以设计过程来解释材料更替，不把早期模型材质当成图示实物材质。
+
+**图面、比较与可知范围。** 曲线承托结构从靠背延伸到腿部抬升区，侧面另见开口形的支架轮廓。可与第 22 章分离底架的躺椅比较承托方式；照片不能证明木皮层数、工艺参数或批次。
+
+**证据边界。** 同一原书的图注、图面和正文互相定位，不是独立外证。比较仅用于研究，不登记为已经审定的正式关系。[证据账](../../quality/evidence/works/breuer-isokon-long-chair.md)。
 
 ## 历史意义
 
@@ -51,7 +61,7 @@ The Isokon long chair is distinct from other Breuer seating in the book. [wdh-23
 
 ## 验证状态
 
-依据为原书扫描 OCR 和物理页。逐字引文与外部互证未完成；不填核验日期。
+依据为原书扫描 OCR 和物理页。旧记录未全面核引；本节仅核新增记录，外部互证仍未完成。
 
 新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 

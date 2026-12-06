@@ -10,12 +10,12 @@ sources:
       chapter_id: "20"
       source_file: "02-sources/original-markdown/chapter-20.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 consensus: tentative
 confidence: low
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The caption identifies one numbered panel rather than the complete series. [wdh-
 **对象边界：** 仅指图中 马雅可夫斯基罗斯塔之窗 132 号，未把同类对象的属性写入本卡。
 
 - **编号与展示：** 图注给马雅可夫斯基、编号132和1920年；正文把这类图像放在窗面陈列语境。 [wdh-20，PDF p.6，图 20.04]
+
+## 精读补充
+
+原书定位：[PDF p.6／印刷页 024／左栏图、右栏正文／图 20.04](../../../02-sources/original-markdown/chapter-20.md#pdf-p-6)。
+
+**图注与正文。** 图注标 1920 年第 132 号；正文写这一类窗贴借夸张人物和连续小画面传达时事，并把简洁图像与识字程度不一的读者联系起来。这个阅读目的不是已经测量的识读率。
+
+**图面、比较与可知范围。** 图版用三排两列组织六幅小画，人物多以剪影和姿态区分，每幅配较短的西里尔字行。有连续叙事和单格图文的双层组织；扫图不能逐字校出全套题词，也不宜据它指定此件的具体印版。
+
+**证据边界。** 同一原书的图注、图面和正文互相定位，不是独立外证。比较仅用于研究，不登记为已经审定的正式关系。[证据账](../../quality/evidence/works/rosta-window-132.md)。
 
 ## 历史意义
 
@@ -51,7 +61,7 @@ The caption identifies one numbered panel rather than the complete series. [wdh-
 
 ## 验证状态
 
-依据为原书扫描 OCR 和物理页。逐字引文与外部互证未完成；不填核验日期。
+依据为原书扫描 OCR 和物理页。旧记录未全面核引；本节仅核新增记录，外部互证仍未完成。
 
 新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 

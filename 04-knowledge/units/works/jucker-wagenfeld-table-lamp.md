@@ -10,12 +10,12 @@ sources:
       chapter_id: "21"
       source_file: "02-sources/original-markdown/chapter-21.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 consensus: tentative
 confidence: low
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The caption names both designers without resolving their individual roles. [wdh-
 **对象边界：** 仅指图中 尤克尔与华根菲尔德台灯，未把同类对象的属性写入本卡。
 
 - **组成与协作：** 正文列环形金属底座、管状柱、半球灯罩；卡中保留尤克尔与华根菲尔德署名。 [wdh-21，PDF p.12，图 21.10]
+
+## 精读补充
+
+原书定位：[PDF p.12／印刷页 064／右栏图、左栏正文／图 21.10](../../../02-sources/original-markdown/chapter-21.md#pdf-p-12)。
+
+**图注与正文。** 正文把尤克尔与华根菲尔德的合作置于包豪斯金属工作室的几何练习中，列出环形金属底座、管状灯柱和半球灯罩；图注年为 1924 年。不借右栏布劳耶及索末菲尔德项目替这盏灯定量产关系。
+
+**图面、比较与可知范围。** 正面轮廓中半球罩、细竖柱和低平圆底形成三个清楚分层，右侧还见末端带小坠的拉线。照片可核几何组合，不能从黑白光泽定玻璃品级、各版材料、功率或照明效果。
+
+**证据边界。** 同一原书的图注、图面和正文互相定位，不是独立外证。比较仅用于研究，不登记为已经审定的正式关系。[证据账](../../quality/evidence/works/jucker-wagenfeld-table-lamp.md)。
 
 ## 历史意义
 
@@ -51,7 +61,7 @@ The caption names both designers without resolving their individual roles. [wdh-
 
 ## 验证状态
 
-依据为原书扫描 OCR 和物理页。逐字引文与外部互证未完成；不填核验日期。
+依据为原书扫描 OCR 和物理页。旧记录未全面核引；本节仅核新增记录，外部互证仍未完成。
 
 新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
