@@ -10,12 +10,12 @@ sources:
       chapter_id: "33"
       source_file: "02-sources/original-markdown/chapter-33.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The caption identifies a 1930 exhibition poster, not the attendance or reception
 **收录边界：** 这一条目指 的黎波里展览会海报 的图示对象，不合并同名的品牌、组织或其他实物。
 
 - **展会与时间：** 图注的海报是1930年；正文另叙1927年首次贸易展与本土手工艺陈列。 [wdh-33，PDF p.17，图 33.03]
+
+## 精读补充
+
+原书定位：[PDF p.17／印刷页 789／左栏图、双栏正文／图 33.03](../../../02-sources/original-markdown/chapter-33.md#pdf-p-17)。
+
+**图注与正文。** 图注将展览会海报标为 1930 年，正文则谈 1927 年首次贸易博览会以及殖民机构的年度展览语境。1930 年版不是首届的图证。
+
+**图面、比较与可知范围。** 画面用宽大的暗色前景压住较亮的远景，底部以粗字列 FIERA DI TRIPOLI 和会议信息，边框又有重复图形。能区分招贴召唤与制度背景，不能保证画面指明了某处具体展馆。
+
+**证据边界。** 本节核对图注、正文和图面，三者同属一个底本，不得重复计为独立来源；比较不登记为已核正式关系。[证据账](../../quality/evidence/works/tripoli-exhibition-poster-fig-33-03.md)。
 
 ## 历史意义
 

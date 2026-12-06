@@ -10,12 +10,12 @@ sources:
       chapter_id: "30"
       source_file: "02-sources/original-markdown/chapter-30.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The postcard depicts a Panama hat; its name alone does not establish production 
 **收录边界：** 这一条目指 巴拿马帽明信片 的图示对象，不合并同名的品牌、组织或其他实物。
 
 - **生产、商品与图像：** 图注标1908年明信片；章节在此谈编织劳动和出口，照片（或印图）上方用标题引出帽子，下方文字指向运河与纪念品商店；明信片在这里兼作商品流通的图像。 [wdh-30，PDF p.26，图 30.07]
+
+## 精读补充
+
+原书定位：[PDF p.26／印刷页 602／跨栏图、右栏正文／图 30.07](../../../02-sources/original-markdown/chapter-30.md#pdf-p-26)。
+
+**图注与正文。** 图注写巴拿马帽明信片、1908 年。正文讨论哥伦比亚小作坊和当地纤维手编；印面则将帽子与盖拉德水道和纪念品店相连，须分记手工生产和旅游营销。
+
+**图面、比较与可知范围。** 帽子由近到远重复在水道画面里，上下文字一头说在路上，一头点出目的地。能看出夸张尺寸与透视制造玩笑，不能拿这张画面当作真实运货照片或单一原产地证据。
+
+**证据边界。** 本节核对图注、正文和图面，三者同属一个底本，不得重复计为独立来源；比较不登记为已核正式关系。[证据账](../../quality/evidence/works/panama-hat-postcard-fig-30-07.md)。
 
 ## 历史意义
 

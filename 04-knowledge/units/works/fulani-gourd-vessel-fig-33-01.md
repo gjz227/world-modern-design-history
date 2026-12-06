@@ -10,12 +10,12 @@ sources:
       chapter_id: "33"
       source_file: "02-sources/original-markdown/chapter-33.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The caption associates the pictured gourd vessel with dairy storage without gene
 **收录边界：** 这一条目指 尼日利亚富拉尼葫芦器皿 的图示对象，不合并同名的品牌、组织或其他实物。
 
 - **材料与纹样：** 正文讨论葫芦器皿的几何纹饰及村落间差异，图例指尼日利亚富拉尼器皿。 [wdh-33，PDF p.7，图 33.01]
+
+## 精读补充
+
+原书定位：[PDF p.7／印刷页 779／左栏图、右栏正文／图 33.01](../../../02-sources/original-markdown/chapter-33.md#pdf-p-7)。
+
+**图注与正文。** 图注指尼日利亚富拉尼妇女用以盛放奶制品的葫芦器。正文另说葫芦轻、器形多，且装饰随村庄而有异；此件用途不等于全部器皿用途。
+
+**图面、比较与可知范围。** 照片中可见开口附近的密集横带及下部较开阔的纹面，局部高光和暗背景压低了细节。图能看纹饰分区，不能据此归至单一村落或认定每条线的制作法。
+
+**证据边界。** 本节核对图注、正文和图面，三者同属一个底本，不得重复计为独立来源；比较不登记为已核正式关系。[证据账](../../quality/evidence/works/fulani-gourd-vessel-fig-33-01.md)。
 
 ## 历史意义
 

@@ -10,12 +10,12 @@ sources:
       chapter_id: "35"
       source_file: "02-sources/original-markdown/chapter-35.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The figure documents a specimen dated 1916 rather than the full history of Fangs
 **收录边界：** 这一条目指 仿宋体字样 的图示对象，不合并同名的品牌、组织或其他实物。
 
 - **设计与印本：** 图示为1916年仿宋体字样；正文将其放入印刷字体及中华书局购用的讨论。 [wdh-35，PDF p.19，图 35.10]
+
+## 精读补充
+
+原书定位：[PDF p.19／印刷页 867／左栏图、右栏正文／图 35.10](../../../02-sources/original-markdown/chapter-35.md#pdf-p-19)。
+
+**图注与正文。** 图注给仿宋体字样、1916 年及周波收藏；右栏把它放在传教士宋体调整与本地排印者探索之后，并记中华书局购买使用。藏者不是造字者。
+
+**图面、比较与可知范围。** 图中两样页均为直排细列，正文构形明显受栏线限定，黑白反差使部分字面轮廓可辨。可比字面与竖栏密度，不从小幅复现补定字号、铅字批次或设计署名。
+
+**证据边界。** 本节核对图注、正文和图面，三者同属一个底本，不得重复计为独立来源；比较不登记为已核正式关系。[证据账](../../quality/evidence/works/fangsong-specimen-1916-fig-35-10.md)。
 
 ## 历史意义
 

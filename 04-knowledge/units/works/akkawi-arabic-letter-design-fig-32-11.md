@@ -10,12 +10,12 @@ sources:
       chapter_id: "32"
       source_file: "02-sources/original-markdown/chapter-32.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The illustration shows a second proposal, not proof of an adopted standard. [wdh
 **收录边界：** 这一条目指 阿卡维新阿拉伯字母第二方案 的图示对象，不合并同名的品牌、组织或其他实物。
 
 - **方案与政策：** 图注标阿卡维、第二方案及约1943年；正文提到多版提议，也说实际字母没有相应大改。 [wdh-32，PDF p.18，图 32.11]
+
+## 精读补充
+
+原书定位：[PDF p.18／印刷页 710／左栏／图 32.11](../../../02-sources/original-markdown/chapter-32.md#pdf-p-18)。
+
+**图注与正文。** 图注指阿卡维的新字母设计第二方案、约 1943 年；正文将增加元音符号和减少字形数的主张放在改字讨论中，并称 1943–1944 年曾发布推荐使用的字母表，变动不多。提案不等于通行标准。
+
+**图面、比较与可知范围。** 图示上方有两种写法并置，下方细符形与传统连写感较强的字样分行排列。可观察对照字表的表达方式，不能由此补齐全部音值、拼写规则或推广范围。
+
+**证据边界。** 本节核对图注、正文和图面，三者同属一个底本，不得重复计为独立来源；比较不登记为已核正式关系。[证据账](../../quality/evidence/works/akkawi-arabic-letter-design-fig-32-11.md)。
 
 ## 历史意义
 

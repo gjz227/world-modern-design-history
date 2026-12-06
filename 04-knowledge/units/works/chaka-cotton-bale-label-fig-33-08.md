@@ -10,12 +10,12 @@ sources:
       chapter_id: "33"
       source_file: "02-sources/original-markdown/chapter-33.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The 1920s label documents packaging imagery, not a verified origin for the cotto
 **收录边界：** 这一条目指 查卡棉花包标签 的图示对象，不合并同名的品牌、组织或其他实物。
 
 - **商品标识与图案：** 图为用于棉花包的标签；正文把盾形原型和进口英国面料图案的传播联系在一起。 [wdh-33，PDF p.31，图 33.08]
+
+## 精读补充
+
+原书定位：[PDF p.31／印刷页 803／左栏图及上方正文／图 33.08](../../../02-sources/original-markdown/chapter-33.md#pdf-p-31)。
+
+**图注与正文。** 图注称查卡棉花包标签，归于 20 世纪 20 年代。上方接前页论述进口面料图案，说明它属于贸易标签语境，而非对祖鲁人物或生活的现场记录。
+
+**图面、比较与可知范围。** CHAKA PRINT 在上方，人物与山形在中央，2 PERFECT SELVEDGES 在下方两侧。商业文字和人物形象并置，不能把标签视觉当作产地鉴定或历史人物肖像证件。
+
+**证据边界。** 本节核对图注、正文和图面，三者同属一个底本，不得重复计为独立来源；比较不登记为已核正式关系。[证据账](../../quality/evidence/works/chaka-cotton-bale-label-fig-33-08.md)。
 
 ## 历史意义
 

@@ -10,12 +10,12 @@ sources:
       chapter_id: "35"
       source_file: "02-sources/original-markdown/chapter-35.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The reproduced cover is a dated example linked in the caption to Gao Qifeng. [wd
 **收录边界：** 这一条目指 《真相画报》1912 年图示封面 的图示对象，不合并同名的品牌、组织或其他实物。
 
 - **图像作者与期刊：** 图注列高奇峰、1912年封面；正文讨论照片叙事及其政治出版脉络。 [wdh-35，PDF p.15，图 35.09]
+
+## 精读补充
+
+原书定位：[PDF p.15／印刷页 863／左栏图／图 35.09](../../../02-sources/original-markdown/chapter-35.md#pdf-p-15)；[前页正文：PDF p.14／印刷页 862／右栏](../../../02-sources/original-markdown/chapter-35.md#pdf-p-14)。
+
+**图注与正文。** 图注署高奇峰，标 1912 年《真相画报》封面；前页右栏说刊物在上海发行，讨论揭示真相的编辑主旨与刊头变化。前页另举的题写刊名封面不自动等同于图示狮面。
+
+**图面、比较与可知范围。** 大幅正面狮首几乎填满版面，目光处为亮点，上方中文刊头叠在深底。可对照同章《良友画报》讨论刊头与图像的关系，但不能以此图确定期次、纸张或原印色。
+
+**证据边界。** 本节核对图注、正文和图面，三者同属一个底本，不得重复计为独立来源；比较不登记为已核正式关系。[证据账](../../quality/evidence/publications/true-record-1912-cover-fig-35-09.md)。
 
 ## 历史意义
 

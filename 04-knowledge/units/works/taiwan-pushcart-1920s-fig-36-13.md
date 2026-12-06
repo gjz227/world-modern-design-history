@@ -10,12 +10,12 @@ sources:
       chapter_id: "36"
       source_file: "02-sources/original-markdown/chapter-36.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The pictured pushcart is an individual transport object, not a complete history 
 **收录边界：** 这一条目指 20 世纪 20 年代台湾推车 的图示对象，不合并同名的品牌、组织或其他实物。
 
 - **年代与类别：** 图注只将图例标作20世纪20年代台湾推车；不是区域运输制度或车型谱系。 [wdh-36，PDF p.37，图 36.13]
+
+## 精读补充
+
+原书定位：[PDF p.37／印刷页 917／跨栏图注／图 36.13](../../../02-sources/original-markdown/chapter-36.md#pdf-p-37)。
+
+**图注与正文。** 图注只给台湾推车与 20 世纪 20 年代；正文在同页谈民俗运动、地方工艺与后来的工艺组织，不能据并排就把车归给旁文艺术家或厂商。
+
+**图面、比较与可知范围。** 推车和两人横在较亮的山地轮廓前，下方道路呈横带，构成接近侧影的劳动场景。能与印度站台售货车比较媒介如何交代使用场所，不推断车辆制造法、载货内容或精确地点。
+
+**证据边界。** 本节核对图注、正文和图面，三者同属一个底本，不得重复计为独立来源；比较不登记为已核正式关系。[证据账](../../quality/evidence/works/taiwan-pushcart-1920s-fig-36-13.md)。
 
 ## 历史意义
 

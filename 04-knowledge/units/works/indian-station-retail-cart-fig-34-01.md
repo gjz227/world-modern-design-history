@@ -10,12 +10,12 @@ sources:
       chapter_id: "34"
       source_file: "02-sources/original-markdown/chapter-34.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The 1920s cart illustrates retail service within transport infrastructure. [wdh-
 **收录边界：** 这一条目指 印度火车站零售车 的图示对象，不合并同名的品牌、组织或其他实物。
 
 - **载体与工作环境：** 教材图注为20世纪20年代的火车站零售车，对象是售卖设施而非车站或机车。 [wdh-34，PDF p.3，图 34.01]
+
+## 精读补充
+
+原书定位：[PDF p.3／印刷页 821／左栏图、右栏正文／图 34.01](../../../02-sources/original-markdown/chapter-34.md#pdf-p-3)。
+
+**图注与正文。** 图注给火车站售货车、20 世纪 20 年代；印面底字说甜食摊贩与浦那站台，正文另列糖果、雪茄、香烟为该类用途，并说明木、金属、玻璃结合。类目不等于这摊卖过所有商品。
+
+**图面、比较与可知范围。** 照片中柜体下可见轮组，柜上是可接近的陈列面，站台和售卖者交代使用现场。可讨论移动与陈列结合，不从照片认定玻璃厚度、载货量或铁路统一采购。
+
+**证据边界。** 本节核对图注、正文和图面，三者同属一个底本，不得重复计为独立来源；比较不登记为已核正式关系。[证据账](../../quality/evidence/works/indian-station-retail-cart-fig-34-01.md)。
 
 ## 历史意义
 

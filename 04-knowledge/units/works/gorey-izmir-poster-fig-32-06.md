@@ -10,12 +10,12 @@ sources:
       chapter_id: "32"
       source_file: "02-sources/original-markdown/chapter-32.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The caption identifies an İzmir poster dated around 1940. [wdh-32，PDF p.11，
 **收录边界：** 这一条目指 戈里《伊兹密尔》海报 的图示对象，不合并同名的品牌、组织或其他实物。
 
 - **作者与地名：** 图注列戈里、《伊兹密尔》、海报及约1940年；城市是图像主题，不是设计者身份。 [wdh-32，PDF p.11，图 32.06]
+
+## 精读补充
+
+原书定位：[PDF p.11／印刷页 703／整版图注／图 32.06](../../../02-sources/original-markdown/chapter-32.md#pdf-p-11)。
+
+**图注与正文。** 图注给伊哈伯·胡鲁斯·戈里、《伊兹密尔》海报、大约 1940 年。约年保留，不能把章名阶段的 1939 年当作刊印上限。
+
+**图面、比较与可知范围。** 地景及弧形海湾在中远处，深色柱形遮住右侧较大面积，底部城市名和成簇果实并置。能分析取景与地方标识的层次，不能从图注确定主办单位、具体投放地点或广告效果。
+
+**证据边界。** 本节核对图注、正文和图面，三者同属一个底本，不得重复计为独立来源；比较不登记为已核正式关系。[证据账](../../quality/evidence/works/gorey-izmir-poster-fig-32-06.md)。
 
 ## 历史意义
 

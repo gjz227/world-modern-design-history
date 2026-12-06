@@ -10,12 +10,12 @@ sources:
       chapter_id: "34"
       source_file: "02-sources/original-markdown/chapter-34.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The figure documents branding and packaging rather than the formulation or effec
 **收录边界：** 这一条目指 虎标万金油商标及包装 的图示对象，不合并同名的品牌、组织或其他实物。
 
 - **标识与多语部署：** 图注为1909年商标及包装；正文说跃虎是广告核心，同时举出随市场变化的语言。 [wdh-34，PDF p.21，图 34.09]
+
+## 精读补充
+
+原书定位：[PDF p.21／印刷页 839／跨栏图、右栏正文／图 34.09](../../../02-sources/original-markdown/chapter-34.md#pdf-p-21)。
+
+**图注与正文。** 图注给胡文虎、虎标万金油商标及包装、1909 年。右栏说明跃虎是商标核心，并另谈后来按市场选择多种语言投放；不能把整个后期广告史推回图示年份。
+
+**图面、比较与可知范围。** 图面把跃虎置于上方，两个人像位于中间，两端各见罐形和不同文字，右侧可读 TIGER BALM。可研究多语识别和人像背书，不据包装宣称疗效、配方或这一版的实际销售地区。
+
+**证据边界。** 本节核对图注、正文和图面，三者同属一个底本，不得重复计为独立来源；比较不登记为已核正式关系。[证据账](../../quality/evidence/works/tiger-balm-brand-package-fig-34-09.md)。
 
 ## 历史意义
 

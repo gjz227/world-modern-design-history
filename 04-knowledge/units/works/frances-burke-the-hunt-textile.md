@@ -10,12 +10,12 @@ sources:
       chapter_id: "31"
       source_file: "02-sources/original-markdown/chapter-31.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The caption identifies a textile design dated around 1940. [wdh-31，PDF p.36，
 **收录边界：** 这一条目指 弗朗西斯·伯克《狩猎》纺织品设计 的图示对象，不合并同名的品牌、组织或其他实物。
 
 - **媒介与争议：** 图注为伯克约1940年的《狩猎》纺织品设计；同页把图案转用放在土著艺术与澳大利亚现代设计的争议中。 [wdh-31，PDF p.36，图 31.07]
+
+## 精读补充
+
+原书定位：[PDF p.36／印刷页 656／左栏图、右栏正文／图 31.07](../../../02-sources/original-markdown/chapter-31.md#pdf-p-36)。
+
+**图注与正文。** 图注明确《狩猎》为伯克的纺织品设计，约 1940 年；右栏把她创作首批织物的 1937 年和翌年设工作室分别记述，另讲 1941 年土著艺术展。三者不能取代此件估年。
+
+**图面、比较与可知范围。** 图为狭长带状图案，连续小人形以较浅线条在深底重复，两端与上下缘均保留边框。可研究重复单元的间距，不能辨认具体原住民社群、原作图像授权、织法或原配色。
+
+**证据边界。** 本节核对图注、正文和图面，三者同属一个底本，不得重复计为独立来源；比较不登记为已核正式关系。[证据账](../../quality/evidence/works/frances-burke-the-hunt-textile.md)。
 
 ## 历史意义
 

@@ -10,12 +10,12 @@ sources:
       chapter_id: "31"
       source_file: "02-sources/original-markdown/chapter-31.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The caption gives a 1937 snow vehicle as an example of transport designed for lo
 **收录边界：** 这一条目指 庞巴迪 B-7 雪地车 的图示对象，不合并同名的品牌、组织或其他实物。
 
 - **年代与型号：** 图 31.02 标约瑟夫-阿曼德·庞巴迪、B-7及1937年；不同于段落随后讨论的B12。 [wdh-31，PDF p.15，图 31.02]
+
+## 精读补充
+
+原书定位：[PDF p.15／印刷页 635／左栏图／图 31.02](../../../02-sources/original-markdown/chapter-31.md#pdf-p-15)；[前页正文：PDF p.14／印刷页 634／右栏](../../../02-sources/original-markdown/chapter-31.md#pdf-p-14)。
+
+**图注与正文。** 图注标 B-7 雪地车及 1937 年；前页在说明积雪条件和封闭车身后，另提 1941 年推出更大 B12。下一页续文所述的其他用途不改写这张照片的车型。
+
+**图面、比较与可知范围。** 侧视图可见封闭客舱、前端雪板轮廓和后部履带轮组，背景上的店招与车辆成像是两类信息。照片不能证明售出数量、速度或同名改型都用同一配置。
+
+**证据边界。** 本节核对图注、正文和图面，三者同属一个底本，不得重复计为独立来源；比较不登记为已核正式关系。[证据账](../../quality/evidence/works/bombardier-b7-snow-vehicle-fig-31-02.md)。
 
 ## 历史意义
 

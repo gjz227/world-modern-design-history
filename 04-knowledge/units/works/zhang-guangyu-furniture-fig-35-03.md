@@ -10,12 +10,12 @@ sources:
       chapter_id: "35"
       source_file: "02-sources/original-markdown/chapter-35.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The 1930s furniture design does not by itself document serial manufacture. [wdh-
 **收录边界：** 这一条目指 张光宇家具设计图 的图示对象，不合并同名的品牌、组织或其他实物。
 
 - **图稿与讨论：** 图注为张光宇20世纪30年代家具设计；同段另述他出版《近代工艺美术》并讨论新风格。 [wdh-35，PDF p.7，图 35.03]
+
+## 精读补充
+
+原书定位：[PDF p.7／印刷页 855／右栏图、左栏正文／图 35.03](../../../02-sources/original-markdown/chapter-35.md#pdf-p-7)。
+
+**图注与正文。** 图注只写张光宇家具设计、20 世纪 30 年代及收藏。左栏把设计放入摩登上海家具语境，并另列 1932 年《近代工艺美术》。书的出版年份不能定为本图年份。
+
+**图面、比较与可知范围。** 图中高竖体与较低的横向体块错开，中间留有明显空隙；可从轮廓辨几何体量。图面不像带尺寸和节点的工程图，不能据此断定材料、制成件数或已量产。
+
+**证据边界。** 本节核对图注、正文和图面，三者同属一个底本，不得重复计为独立来源；比较不登记为已核正式关系。[证据账](../../quality/evidence/works/zhang-guangyu-furniture-fig-35-03.md)。
 
 ## 历史意义
 

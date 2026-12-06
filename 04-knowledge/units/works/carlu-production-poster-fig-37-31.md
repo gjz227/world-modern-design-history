@@ -10,12 +10,12 @@ sources:
       chapter_id: "37"
       source_file: "02-sources/original-markdown/chapter-37.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The industrial-mobilization poster records an appeal rather than an actual produ
 **收录边界：** 这一条目指 让·卡吕生产动员海报 的图示对象，不合并同名的品牌、组织或其他实物。
 
 - **作者与正式题名：** 图注列让·卡吕、1942年及《美国的答案！生产！》；正文以戴手套的手和螺栓解释图像。 [wdh-37，PDF p.74，图 37.31]
+
+## 精读补充
+
+原书定位：[PDF p.74／印刷页 1004／跨栏图、右栏正文／图 37.31](../../../02-sources/original-markdown/chapter-37.md#pdf-p-74)。
+
+**图注与正文。** 图注标让·卡吕、1942 年及《美国的答案！生产！》。右栏把作品放在设计者留美和宣传图形的叙述中，另列他为其他海报所作的艺术指导；不同项目的责任不并记。
+
+**图面、比较与可知范围。** 对角方向上以放大的手和扳手为主体，PRODUCTION 的大字在下，另一句标语随斜向手臂展开。可与米勒整个人物形象比较，不能从工具形象推出特定工种、真实生产现场或成效。
+
+**证据边界。** 本节核对图注、正文和图面，三者同属一个底本，不得重复计为独立来源；比较不登记为已核正式关系。[证据账](../../quality/evidence/works/carlu-production-poster-fig-37-31.md)。
 
 ## 历史意义
 

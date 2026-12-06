@@ -10,12 +10,12 @@ sources:
       chapter_id: "30"
       source_file: "02-sources/original-markdown/chapter-30.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The caption identifies the 1938 chair; its design date is distinct from the imag
 **收录边界：** 这一条目指 南方集团 BKF 椅 的图示对象，不合并同名的品牌、组织或其他实物。
 
 - **结构与材料变体：** 图注标南方集团、1938年；正文写铁框悬挂皮革吊带，后续生产另有帆布。 [wdh-30，PDF p.20，图 30.05]
+
+## 精读补充
+
+原书定位：[PDF p.20／印刷页 596／右栏图、左栏正文／图 30.05](../../../02-sources/original-markdown/chapter-30.md#pdf-p-20)。
+
+**图注与正文。** 图注写南方集团及 1938 年；正文称博内特、法拉利-哈达伊与库昌 1938–1939 年共同设计，并分述皮革吊带及广泛生产后采用的帆布。图注年和设计时段同时保留。
+
+**图面、比较与可知范围。** 承托面几处尖角向上延伸，下方细杆交叉，形成框架与悬垂座面两个可见层次。照片可用于区别此椅和固定板面的坐具，不确认图中实物吊带材质或特定版次。
+
+**证据边界。** 本节核对图注、正文和图面，三者同属一个底本，不得重复计为独立来源；比较不登记为已核正式关系。[证据账](../../quality/evidence/works/bkf-chair-fig-30-05.md)。
 
 ## 历史意义
 
