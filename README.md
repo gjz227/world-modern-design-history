@@ -2,7 +2,7 @@
 
 本库按桌面《世界设计史.zip》中上下两卷的原书次序整理第 **1–37 章**，包括第 1–7 章。按章节查阅，同时将同一对象的知识卡集中管理。
 
-**当前版本：第 1–37 章蒸馏初稿已齐。** 共 127 张可回查的知识卡草稿，另附 8 份辅助资料的分工和用法。已有第 1–3 章的精读补证记录；[第 2–3 章本轮记录](04-processing/reports/close-reading-ch02-03.md)。未完成全量逐字校核、独立来源互证或正式关系验收。原书第 1–37 章和 8 份辅助资料已转换为可搜索的图文 Markdown，独立插图、封面和图表放回原页、原栏及对应图注处，不再显示整页扫描。主分支不再保留扫描 PDF，原件仍有私人备份。可按原图号查看[全书 713 项图版索引](02-sources/original-markdown/figure-index.md)。
+**当前版本：第 1–37 章蒸馏初稿已齐。** 共 140 张可回查的知识卡草稿，另附 8 份辅助资料的分工和用法。原有 114 张卡已完成第 1–37 章首轮精读；[全书精读与补漏报告](04-processing/reports/close-reading-index.md)。未完成全量逐字校核、独立来源互证或正式关系验收。原书第 1–37 章和 8 份辅助资料已转换为可搜索的图文 Markdown，独立插图、封面和图表放回原页、原栏及对应图注处，不再显示整页扫描。主分支不再保留扫描 PDF，原件仍有私人备份。可按原图号查看[全书 713 项图版索引](02-sources/original-markdown/figure-index.md)。
 
 - `chapters/`：章节导读、要点和知识卡入口
 - `02-sources/`：原书图文 Markdown、来源登记与页码说明
@@ -15,6 +15,6 @@
 
 [原图图注抽核：每章 1 条](04-knowledge/quality/figure-review-ch01-37.md)
 
-[知识元分析：第 1–37 章、114 张卡](04-knowledge/analysis/README.md)
+[知识元分析与章节目录](04-knowledge/analysis/README.md)
 
 [按配套文件做的合规审核与补录结果](04-processing/reports/requirements-audit.md)
