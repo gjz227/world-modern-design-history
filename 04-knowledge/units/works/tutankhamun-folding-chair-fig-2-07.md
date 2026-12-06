@@ -4,59 +4,45 @@ name_en: "Folding Chair from Tutankhamun’s Tomb"
 type: work
 sources:
   - citation: "《世界设计史》第一卷，第 2 章〈早期文明〉"
-    location: "PDF p.11，图 2.07"
+    location: "原 PDF p.11、p.10；详见证据账"
     evidence_ref:
       doc_id: "wdh-02"
       chapter_id: "02"
       source_file: "02-sources/original-markdown/chapter-02.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 4
+version: 5
 ---
 
 ## 描述
 
-图 2.07 展示的折叠椅是本章所据古埃及家具实物之一。 [wdh-02，PDF p.11]
+图 2.07 所示是图坦卡蒙墓中出土的折叠椅，底本用它展示可折合的家具结构。
 
-The folding chair in figure 2.07 is a surviving example used in the chapter’s account of Egyptian furniture. [wdh-02，PDF p.11]
+The folding chair in fig. 2.07 was found in Tutankhamun's tomb. The book uses it to illustrate a folding furniture structure.
 
 ## 核心内容
 
-- **器型与出土语境：** 图注标示从图坦卡蒙墓中出土的折叠椅；出自王室墓葬，不宜直接推至民间所有坐具。 [wdh-02，PDF p.11，图 2.07]
-
-- **器型与出土：** 王室墓葬中的折叠椅，身体支撑与折叠动作都是可从器型提出的问题。 [wdh-02，PDF p.11，图 2.07]
+| 原书位置 | 对象知识与证据边界 |
+|---|---|
+| [PDF p.11／051 左栏，图 2.07 图注](../../../02-sources/original-markdown/chapter-02.md#pdf-p-11) | 图注明确墓葬归属，年代印为前 1333–1323 年；不把墓葬语境扩张为所有埃及人的生活条件。 |
+| [PDF p.10／050 右栏，折椅段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-10) | 底本说明交叉框架的折合结构；图可观察交叉腿和弧形座面，不能据此估计尺寸、承重或各部件材种。 |
+| [PDF p.10／050 右栏，折椅段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-10) | 便携是正文明确提及的设计性质；军旅空间是正文的可能用途解释，不是对这件墓葬椅实用经历的证明。 |
 
 ## 历史意义
 
-与墓碑上的椅形不同，此卡起点是出土家具；墓葬情境却限制它代表实际日常的程度。（基于上述底本的分析，不作独立事实证据。）
-
-## 比较与研究问题
-
-核对同类实物的转轴和磨损，再谈搬运、座次或生活常例。
-
-## 在层级体系中的位置
-
-暂经由原书第 02 章导航；不把章节作为学术主题挂载。
+可同赫格索墓碑上的椅子比较交叉结构与弯腿轮廓，但这里有一个出土家具个案，后者只是浮雕中表现的座椅，证据性质不一样。
 
 ## 相关知识元
 
-本次未批准正式关系。
-
 - **比较阅读，非正式关系：** [赫格索墓碑浮雕中的克里斯莫斯椅](hegeso-klismos-relief.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
-- [第 02 章知识元分析](../../../chapters/02.md#知识元分析)
+- [第 2 章知识元分析](../../../chapters/02.md#知识元分析)（阅读导航，不是正式关系）。
 
-## 验证状态
+## 验证状态与剩余问题
 
-- 已登记原书片段与源文件目录。扫描页已转换并归档，当前可打开[底本图文 Markdown](../../../02-sources/original-markdown/chapter-02.md#pdf-p-11)回查。
-- 提炼依据含扫描识别文本；未把未校引语、外部来源或验证日期写成已有事实。此处未填写 `last_verified`、`review_due`，不宣称通过正式字段门禁。
-- [逐条证据与定位](../../quality/evidence/works/tutankhamun-folding-chair-fig-2-07.md)
+2026-12-06 对照原书核查上表定位及证据账中的短引；只确认原书直接支持的范围。图像观察不是原典释读，比较问题不是事实断言。同一底本不算独立互证，保留草稿状态，不因本轮更新自动升级。
 
-新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
-
-## 参考文献
-
-1. 《世界设计史》第一卷，第 2 章〈早期文明〉，PDF p.11，图 2.07。[底本登记](../../../02-sources/registry.md)
+[逐条证据账](../../quality/evidence/works/tutankhamun-folding-chair-fig-2-07.md) · [底本登记](../../../02-sources/registry.md)

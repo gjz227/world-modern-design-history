@@ -4,59 +4,45 @@ name_en: "Cuneiform"
 type: term
 sources:
   - citation: "《世界设计史》第一卷，第 2 章〈早期文明〉"
-    location: "PDF p.4，楔形文字段"
+    location: "原 PDF p.4；详见证据账"
     evidence_ref:
       doc_id: "wdh-02"
       chapter_id: "02"
       source_file: "02-sources/original-markdown/chapter-02.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 4
+version: 5
 ---
 
 ## 定义
 
-本章追踪文字由象形形式趋向抽象，并以湿泥版和芦苇笔解释书写媒介。 [wdh-02，PDF p.4]
+楔形文字是以带楔状笔痕的字形为辨识线索的书写系统。原书用苏美尔地区泥板说明字形如何抽象、书写如何服务行政和商业。
 
-The chapter traces increasing abstraction and describes writing on moist clay with a reed stylus. [wdh-02，PDF p.4]
+Cuneiform is a writing system identified by wedge-shaped signs. The book relates its increasing abstraction to clay-tablet writing and the growth of administrative and commercial records.
 
 ## 核心内容
 
-- **书写载体：** 该段讨论以芦苇笔在湿黏土上刻写，并说明字形从早期象形趋于抽象。 [wdh-02，PDF p.4，楔形文字段]
-
-- **记号与载体：** 正文把楔形文字从较具象的符号到抽象、表音用法的变化，与芦苇笔写入湿黏土及商业、行政记录联系起来。 [wdh-02，PDF p.4，楔形文字段]
+| 原书位置 | 对象知识与证据边界 |
+|---|---|
+| [PDF p.4／044 左栏，字形段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-4) | 原书从象形来源讲到字形抽象化；不要把图 2.02 上的字形当作最初阶段。 |
+| [PDF p.4／044 左栏末，书写载体段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-4) | 工具、湿黏土与字形是不同分析层面；这里证实底本所述载体和刻写工具，不从照片还原每笔书写顺序。 |
+| [PDF p.4／044 右栏首段，泥板记录](../../../02-sources/original-markdown/chapter-02.md#pdf-p-4) | 底本把商业与行政列为重要用途，也提到练习等其他用途，不把泥板限定为账本。 |
 
 ## 历史意义
 
-字形、书写工具和记录制度是三个层面，不宜把一种文字只解释为一套好看的形状。（基于上述底本的分析，不作独立事实证据。）
-
-## 比较与研究问题
-
-与甲骨文比较载体和用途，不据字形相似推断文字谱系。
-
-## 在层级体系中的位置
-
-暂经由原书第 02 章导航；不把章节作为学术主题挂载。
+一套字形可被不同语言使用；图 2.02 是双语铭文的实例，不等于两个不同的文字系统。与甲骨文可比较书写表面和记录机构，不能据相似用途推定共同字源。
 
 ## 相关知识元
 
-本次未批准正式关系。
-
 - **比较阅读，非正式关系：** [甲骨文](oracle-bone-script.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
-- [第 02 章知识元分析](../../../chapters/02.md#知识元分析)
+- [第 2 章知识元分析](../../../chapters/02.md#知识元分析)（阅读导航，不是正式关系）。
 
-## 验证状态
+## 验证状态与剩余问题
 
-- 已登记原书片段与源文件目录。扫描页已转换并归档，当前可打开[底本图文 Markdown](../../../02-sources/original-markdown/chapter-02.md#pdf-p-4)回查。
-- 提炼依据含扫描识别文本；未把未校引语、外部来源或验证日期写成已有事实。此处未填写 `last_verified`、`review_due`，不宣称通过正式字段门禁。
-- [逐条证据与定位](../../quality/evidence/terms/cuneiform.md)
+2026-12-06 对照原书核查上表定位及证据账中的短引；只确认原书直接支持的范围。图像观察不是原典释读，比较问题不是事实断言。同一底本不算独立互证，保留草稿状态，不因本轮更新自动升级。
 
-新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
-
-## 参考文献
-
-1. 《世界设计史》第一卷，第 2 章〈早期文明〉，PDF p.4，楔形文字段。[底本登记](../../../02-sources/registry.md)
+[逐条证据账](../../quality/evidence/terms/cuneiform.md) · [底本登记](../../../02-sources/registry.md)
