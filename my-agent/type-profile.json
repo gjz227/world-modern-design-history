@@ -1,0 +1,1439 @@
+{
+  "profile": "world-modern-design-history/type-adaptation/v1",
+  "stage": 1,
+  "roles": {
+    "admissible": [
+      "subject",
+      "actor",
+      "context",
+      "source_document"
+    ],
+    "excluded": [
+      "mention_only",
+      "subject_matter",
+      "apparatus"
+    ]
+  },
+  "crosswalk": [
+    {
+      "key": "person",
+      "label": "人物",
+      "target": "person",
+      "rule": "单个自然人，而不是以人名命名的机构。",
+      "alternatives": []
+    },
+    {
+      "key": "family",
+      "label": "家族",
+      "target": null,
+      "rule": "亲缘是家族边界；不能改成机构或把同姓合并。",
+      "alternatives": []
+    },
+    {
+      "key": "institution",
+      "label": "机构",
+      "target": "institution",
+      "rule": "章程、职务或组织成员制；需与同名地址和实体建筑消歧。",
+      "alternatives": []
+    },
+    {
+      "key": "political_entity",
+      "label": "政治主体",
+      "target": null,
+      "rule": "主权或公权力是焦点，不能直接按 PNP 的宽口径并入机构。",
+      "alternatives": []
+    },
+    {
+      "key": "civilization",
+      "label": "文明",
+      "target": null,
+      "rule": "文明整体不等于国家机构、地点或单一对象。",
+      "alternatives": []
+    },
+    {
+      "key": "culture",
+      "label": "文化／流派",
+      "target": null,
+      "rule": "弥散传统或运动整体不自动等于术语、机构或事件。",
+      "alternatives": [
+        {
+          "type": "term",
+          "focus": "仅评估有定义的名称词义"
+        },
+        {
+          "type": "institution",
+          "focus": "仅评估可辨认且有组织边界的团体"
+        },
+        {
+          "type": "event",
+          "focus": "仅评估有明确边界的一次具体活动"
+        }
+      ]
+    },
+    {
+      "key": "place",
+      "label": "地点",
+      "target": "place",
+      "rule": "空间范围有据，且研究问题问的是地点而非组织。",
+      "alternatives": []
+    },
+    {
+      "key": "building",
+      "label": "建筑",
+      "target": null,
+      "rule": "若焦点是建筑本体，保留候选；PNP 把建筑空间列在地点下，不等于本库已启用 building 子类。",
+      "alternatives": [
+        {
+          "type": "place",
+          "focus": "仅评估可区别的场址或空间位置"
+        }
+      ]
+    },
+    {
+      "key": "work",
+      "label": "作品／器物",
+      "target": "work",
+      "rule": "具体可辨认的设计对象，与复制品、版本或承载文本的图页区分。",
+      "alternatives": []
+    },
+    {
+      "key": "publication",
+      "label": "出版物",
+      "target": "publication",
+      "rule": "具有实际刊行的书目身份，按有据版本著录。",
+      "alternatives": []
+    },
+    {
+      "key": "archive",
+      "label": "档案",
+      "target": null,
+      "rule": "未刊文献原件不能自动按出版物处理；档案馆组织另归机构。",
+      "alternatives": [
+        {
+          "type": "work",
+          "focus": "仅评估可独立辨认的图稿、图像或册页"
+        },
+        {
+          "type": "publication",
+          "focus": "仅评估另有书目身份的已刊版本"
+        }
+      ]
+    },
+    {
+      "key": "term",
+      "label": "术语",
+      "target": "term",
+      "rule": "问题指向一个有据定义的词义；同词异义分别记录。",
+      "alternatives": []
+    },
+    {
+      "key": "concept",
+      "label": "观念",
+      "target": null,
+      "rule": "思想整体不自动缩减为一个词或当作已成立关系。",
+      "alternatives": [
+        {
+          "type": "term",
+          "focus": "仅评估有稳定用法的名称及其词义"
+        }
+      ]
+    },
+    {
+      "key": "event",
+      "label": "事件",
+      "target": "event",
+      "rule": "一件有边界的发生项，而不是长期背景或一个规程。",
+      "alternatives": []
+    },
+    {
+      "key": "procedure",
+      "label": "工序",
+      "target": "procedure",
+      "rule": "可操作、可重复；不能以一件成品倒推出通用步骤。",
+      "alternatives": []
+    }
+  ],
+  "types": {
+    "person": {
+      "label": "人物",
+      "folder": "persons",
+      "subject": "单个可辨认的人；写其生平、职责、贡献及来源限定。",
+      "boundary": "署名、致谢或作品题材本身不足以支持人物卡。",
+      "subtypes": [
+        "designer",
+        "scholar",
+        "artist",
+        "engineer",
+        "architect",
+        "philosopher",
+        "explorer",
+        "other"
+      ],
+      "aliases": {
+        "key_works": "representative_works"
+      },
+      "fields": [
+        {
+          "key": "birth_death",
+          "layer": "核心内容（有据才写）",
+          "rule": "生卒分开，保留精度及历法",
+          "priority": true
+        },
+        {
+          "key": "nationality",
+          "layer": "核心内容（有据才写）",
+          "rule": "国籍、政治归属与文化背景不可互换",
+          "priority": true
+        },
+        {
+          "key": "occupation",
+          "layer": "核心内容（有据才写）",
+          "rule": "有据职业或职务",
+          "priority": true
+        },
+        {
+          "key": "contribution_scope",
+          "layer": "核心内容（有据才写）",
+          "rule": "贡献范围与后续应用边界",
+          "priority": true
+        },
+        {
+          "key": "representative_works",
+          "layer": "关系线索／待第三步",
+          "rule": "代表作与责任归属",
+          "priority": true
+        },
+        {
+          "key": "associated_institutions",
+          "layer": "关系线索／待第三步",
+          "rule": "明确任职、就读或参与的性质",
+          "priority": true
+        },
+        {
+          "key": "name_original",
+          "layer": "名称／元数据",
+          "rule": "原语名称，别把描述性译名当原名",
+          "priority": false
+        },
+        {
+          "key": "aliases",
+          "layer": "名称／元数据",
+          "rule": "同一对象有据异名",
+          "priority": false
+        },
+        {
+          "key": "birthplace",
+          "layer": "核心内容（有据才写）",
+          "rule": "出生地并区分古今地名",
+          "priority": false
+        },
+        {
+          "key": "deathplace",
+          "layer": "核心内容（有据才写）",
+          "rule": "去世地及其历史定位",
+          "priority": false
+        },
+        {
+          "key": "period",
+          "layer": "核心内容（有据才写）",
+          "rule": "时期不得替代确切日期",
+          "priority": false
+        },
+        {
+          "key": "domain",
+          "layer": "核心内容（有据才写）",
+          "rule": "实际专业领域，不填知识库主题编号",
+          "priority": false
+        },
+        {
+          "key": "education",
+          "layer": "核心内容（有据才写）",
+          "rule": "就学、毕业和获得学位分别记",
+          "priority": false
+        },
+        {
+          "key": "major_contributions",
+          "layer": "核心内容（有据才写）",
+          "rule": "逐项区分贡献内容和归属",
+          "priority": false
+        },
+        {
+          "key": "key_publications",
+          "layer": "核心内容（有据才写）",
+          "rule": "真实出版物及版本",
+          "priority": false
+        },
+        {
+          "key": "education_and_associations",
+          "layer": "关系线索／待第三步",
+          "rule": "师承、合作和受教不是同义",
+          "priority": false
+        },
+        {
+          "key": "awards",
+          "layer": "核心内容（有据才写）",
+          "rule": "奖项、年份、授奖者分开",
+          "priority": false
+        },
+        {
+          "key": "influenced_by",
+          "layer": "关系线索／待第三步",
+          "rule": "有证据的影响及方向",
+          "priority": false
+        },
+        {
+          "key": "influences",
+          "layer": "关系线索／待第三步",
+          "rule": "直接影响须与相似和后世评价分开",
+          "priority": false
+        },
+        {
+          "key": "family",
+          "layer": "关系线索／待第三步",
+          "rule": "有实质意义且可证的亲缘",
+          "priority": false
+        },
+        {
+          "key": "research_boundary",
+          "layer": "内容／分析分开",
+          "rule": "说明对象边界及其证据",
+          "priority": false
+        }
+      ]
+    },
+    "institution": {
+      "label": "机构",
+      "folder": "institutions",
+      "subject": "有组织边界和职能的组织；记录其存续、职能与组织变化。",
+      "boundary": "同名校舍不是学校组织；制度规则不是组织；公权力主体单列候选。",
+      "subtypes": [
+        "museum",
+        "library",
+        "archive",
+        "school",
+        "university",
+        "publisher",
+        "newspaper",
+        "research_institute",
+        "government_agency",
+        "other"
+      ],
+      "aliases": {
+        "period_active": "active_period"
+      },
+      "fields": [
+        {
+          "key": "official_name",
+          "layer": "名称／元数据",
+          "rule": "组织正式名称",
+          "priority": true
+        },
+        {
+          "key": "institution_type",
+          "layer": "核心内容（有据才写）",
+          "rule": "实际组织性质",
+          "priority": true
+        },
+        {
+          "key": "location",
+          "layer": "核心内容（有据才写）",
+          "rule": "地点及时期，不等于组织或建筑实体",
+          "priority": true
+        },
+        {
+          "key": "active_period",
+          "layer": "核心内容（有据才写）",
+          "rule": "成立、运行、迁址或关闭所对应期间",
+          "priority": true
+        },
+        {
+          "key": "parent_institution",
+          "layer": "关系线索／待第三步",
+          "rule": "分时期标注隶属",
+          "priority": true
+        },
+        {
+          "key": "collections",
+          "layer": "核心内容（有据才写）",
+          "rule": "馆藏领域与具体馆藏对象分开",
+          "priority": true
+        },
+        {
+          "key": "name_zh",
+          "layer": "名称／元数据",
+          "rule": "中文规范名称与译名情况",
+          "priority": false
+        },
+        {
+          "key": "founding_year",
+          "layer": "核心内容（有据才写）",
+          "rule": "成立、开放和改组不可互换",
+          "priority": false
+        },
+        {
+          "key": "functions",
+          "layer": "核心内容（有据才写）",
+          "rule": "机构实际职能",
+          "priority": false
+        },
+        {
+          "key": "representative_holdings",
+          "layer": "关系线索／待第三步",
+          "rule": "具体馆藏品及版本",
+          "priority": false
+        },
+        {
+          "key": "catalogue_identifiers",
+          "layer": "核心内容（有据才写）",
+          "rule": "对应具体条目或实物的编号",
+          "priority": false
+        },
+        {
+          "key": "publishing_roles",
+          "layer": "关系线索／待第三步",
+          "rule": "出版职责区别于馆藏",
+          "priority": false
+        },
+        {
+          "key": "access_conditions",
+          "layer": "核心内容（有据才写）",
+          "rule": "仅记录查到的条件与核对时间",
+          "priority": false
+        },
+        {
+          "key": "digital_access",
+          "layer": "核心内容（有据才写）",
+          "rule": "在线目录、图片和全文覆盖不同",
+          "priority": false
+        },
+        {
+          "key": "associated_persons",
+          "layer": "关系线索／待第三步",
+          "rule": "人物及有据的联系类型",
+          "priority": false
+        },
+        {
+          "key": "associated_works",
+          "layer": "关系线索／待第三步",
+          "rule": "逐件说明联系，不由共现生成",
+          "priority": false
+        },
+        {
+          "key": "preservation_role",
+          "layer": "核心内容（有据才写）",
+          "rule": "保存、编目或传播的具体作用",
+          "priority": false
+        },
+        {
+          "key": "geographic_boundary",
+          "layer": "核心内容（有据才写）",
+          "rule": "组织范围和实际地址分开",
+          "priority": false
+        },
+        {
+          "key": "academic_significance",
+          "layer": "内容／分析分开",
+          "rule": "说明是有出处的学者评价还是研究问题",
+          "priority": false
+        }
+      ]
+    },
+    "place": {
+      "label": "地点",
+      "folder": "places",
+      "subject": "研究焦点是可定位的地理或空间单位；写清时期、范围与行政语境。",
+      "boundary": "空间不等于运营机构；不可移动建筑本体待决，不将建筑结构属性写成地名属性。",
+      "subtypes": [
+        "archaeological_site",
+        "design_institution",
+        "city",
+        "geographical_region",
+        "museum",
+        "school"
+      ],
+      "aliases": {},
+      "fields": [
+        {
+          "key": "modern_name",
+          "layer": "名称／元数据",
+          "rule": "今名及相应范围",
+          "priority": true
+        },
+        {
+          "key": "historical_names",
+          "layer": "名称／元数据",
+          "rule": "逐条注明异名的时代和范围",
+          "priority": true
+        },
+        {
+          "key": "coordinates",
+          "layer": "核心内容（有据才写）",
+          "rule": "记录原精度，区域不随意折成点",
+          "priority": true
+        },
+        {
+          "key": "spatial_scope",
+          "layer": "核心内容（有据才写）",
+          "rule": "实际边界和所用口径",
+          "priority": true
+        },
+        {
+          "key": "administrative_context",
+          "layer": "核心内容（有据才写）",
+          "rule": "时期及行政体系",
+          "priority": true
+        },
+        {
+          "key": "related_events",
+          "layer": "关系线索／待第三步",
+          "rule": "有实质联系的事件",
+          "priority": true
+        },
+        {
+          "key": "place_type",
+          "layer": "核心内容（有据才写）",
+          "rule": "地理空间性质",
+          "priority": false
+        },
+        {
+          "key": "country",
+          "layer": "核心内容（有据才写）",
+          "rule": "注明具体时代适用的行政归属",
+          "priority": false
+        },
+        {
+          "key": "subregions",
+          "layer": "核心内容（有据才写）",
+          "rule": "子区域和划分依据",
+          "priority": false
+        },
+        {
+          "key": "historical_context",
+          "layer": "核心内容（有据才写）",
+          "rule": "可定位的时代和使用情境",
+          "priority": false
+        },
+        {
+          "key": "period_active",
+          "layer": "核心内容（有据才写）",
+          "rule": "地点字段须说明所指活动或研究时段",
+          "priority": false
+        },
+        {
+          "key": "associated_persons",
+          "layer": "关系线索／待第三步",
+          "rule": "人物及有据的联系类型",
+          "priority": false
+        },
+        {
+          "key": "associated_works",
+          "layer": "关系线索／待第三步",
+          "rule": "逐件说明联系，不由共现生成",
+          "priority": false
+        },
+        {
+          "key": "data_context",
+          "layer": "核心内容（有据才写）",
+          "rule": "图示数据或统计口径",
+          "priority": false
+        },
+        {
+          "key": "map_boundary",
+          "layer": "核心内容（有据才写）",
+          "rule": "图所画区域与实际地理边界分开",
+          "priority": false
+        },
+        {
+          "key": "academic_significance",
+          "layer": "内容／分析分开",
+          "rule": "说明是有出处的学者评价还是研究问题",
+          "priority": false
+        }
+      ]
+    },
+    "work": {
+      "label": "作品／器物",
+      "folder": "works",
+      "subject": "可独立辨认的具体设计对象或实物；区分原件、图稿、翻制、系列及版式。",
+      "boundary": "整部书目实体归出版物；独立图像不能替代整部手稿，也不能从图像反推未载属性。",
+      "subtypes": [],
+      "aliases": {
+        "material_medium": "medium",
+        "date_range": "date"
+      },
+      "fields": [
+        {
+          "key": "title_original",
+          "layer": "名称／元数据",
+          "rule": "作品或出版物原题",
+          "priority": true
+        },
+        {
+          "key": "creator",
+          "layer": "关系线索／待第三步",
+          "rule": "创作、设计、绘制职责分别归属",
+          "priority": true
+        },
+        {
+          "key": "year",
+          "layer": "核心内容（有据才写）",
+          "rule": "时间简写，不提升证据精度",
+          "priority": true
+        },
+        {
+          "key": "medium",
+          "layer": "核心内容（有据才写）",
+          "rule": "材料、媒介和具体版本",
+          "priority": true
+        },
+        {
+          "key": "format",
+          "layer": "核心内容（有据才写）",
+          "rule": "形制、版面或载体",
+          "priority": true
+        },
+        {
+          "key": "collection",
+          "layer": "关系线索／待第三步",
+          "rule": "实物保管关系随版本和时间区分",
+          "priority": true
+        },
+        {
+          "key": "image_assets",
+          "layer": "来源／证据",
+          "rule": "图号、位置、真实图像路径与版本；不挪用邻图",
+          "priority": true
+        },
+        {
+          "key": "visual_features",
+          "layer": "核心内容（有据才写）",
+          "rule": "直接可见构成，不等于用途或动机",
+          "priority": true
+        },
+        {
+          "key": "aliases",
+          "layer": "名称／元数据",
+          "rule": "同一对象有据异名",
+          "priority": false
+        },
+        {
+          "key": "commissioner",
+          "layer": "关系线索／待第三步",
+          "rule": "委托、赞助、批准不合并",
+          "priority": false
+        },
+        {
+          "key": "date",
+          "layer": "核心内容（有据才写）",
+          "rule": "年代或事件时点，说明是哪一种日期",
+          "priority": false
+        },
+        {
+          "key": "dimensions",
+          "layer": "核心内容（有据才写）",
+          "rule": "数值、单位和量测对象",
+          "priority": false
+        },
+        {
+          "key": "mass",
+          "layer": "核心内容（有据才写）",
+          "rule": "质量及单位，对应具体件",
+          "priority": false
+        },
+        {
+          "key": "current_location",
+          "layer": "核心内容（有据才写）",
+          "rule": "实际所见保存地及记录时点",
+          "priority": false
+        },
+        {
+          "key": "encoding",
+          "layer": "核心内容（有据才写）",
+          "rule": "信息如何映射成形式，非信息图不强套",
+          "priority": false
+        },
+        {
+          "key": "depicted_subject",
+          "layer": "核心内容（有据才写）",
+          "rule": "图像题材，不等于创作目的",
+          "priority": false
+        },
+        {
+          "key": "intended_audience",
+          "layer": "核心内容（有据才写）",
+          "rule": "预期受众不冒充实测读者",
+          "priority": false
+        },
+        {
+          "key": "cultural_context",
+          "layer": "核心内容（有据才写）",
+          "rule": "有据的创作与传播条件",
+          "priority": false
+        },
+        {
+          "key": "design_analysis",
+          "layer": "内容／分析分开",
+          "rule": "观察与解释分开并注明位置",
+          "priority": false
+        },
+        {
+          "key": "academic_significance",
+          "layer": "内容／分析分开",
+          "rule": "说明是有出处的学者评价还是研究问题",
+          "priority": false
+        },
+        {
+          "key": "critiques",
+          "layer": "内容／分析分开",
+          "rule": "具名批评和自拟问题分开",
+          "priority": false
+        },
+        {
+          "key": "instance_boundary",
+          "layer": "核心内容（有据才写）",
+          "rule": "区分单件、系列、印本和复制品",
+          "priority": false
+        }
+      ]
+    },
+    "publication": {
+      "label": "出版物",
+      "folder": "publications",
+      "subject": "具有刊行书目身份的作品、版本、卷期；写清内容与出版责任。",
+      "boundary": "成文年不是刊行年，图示页不是整刊，未刊原件不自动归这里。",
+      "subtypes": [
+        "monograph",
+        "journal_article",
+        "manifesto",
+        "report",
+        "textbook",
+        "edited_volume"
+      ],
+      "aliases": {},
+      "fields": [
+        {
+          "key": "title_original",
+          "layer": "名称／元数据",
+          "rule": "作品或出版物原题",
+          "priority": true
+        },
+        {
+          "key": "author",
+          "layer": "关系线索／待第三步",
+          "rule": "著作责任者及角色",
+          "priority": true
+        },
+        {
+          "key": "publication_year",
+          "layer": "核心内容（有据才写）",
+          "rule": "刊行时间，区别于成文或数字化",
+          "priority": true
+        },
+        {
+          "key": "publisher",
+          "layer": "关系线索／待第三步",
+          "rule": "出版责任，不等于印刷或编制",
+          "priority": true
+        },
+        {
+          "key": "doi",
+          "layer": "核心内容（有据才写）",
+          "rule": "只填已核版本的 DOI",
+          "priority": true
+        },
+        {
+          "key": "isbn",
+          "layer": "核心内容（有据才写）",
+          "rule": "只填已核版 ISBN",
+          "priority": true
+        },
+        {
+          "key": "worldcat",
+          "layer": "核心内容（有据才写）",
+          "rule": "对应真实记录的书目标识",
+          "priority": true
+        },
+        {
+          "key": "archive_url",
+          "layer": "来源／证据",
+          "rule": "对应版本或馆藏记录的实际链接",
+          "priority": true
+        },
+        {
+          "key": "edition",
+          "layer": "核心内容（有据才写）",
+          "rule": "确知版本和卷期身份",
+          "priority": true
+        },
+        {
+          "key": "publication_type",
+          "layer": "核心内容（有据才写）",
+          "rule": "出版物种类",
+          "priority": false
+        },
+        {
+          "key": "editor",
+          "layer": "关系线索／待第三步",
+          "rule": "编辑责任，不能默认作者",
+          "priority": false
+        },
+        {
+          "key": "publication_place",
+          "layer": "核心内容（有据才写）",
+          "rule": "对应版次的出版地",
+          "priority": false
+        },
+        {
+          "key": "language",
+          "layer": "核心内容（有据才写）",
+          "rule": "具体版本的语言",
+          "priority": false
+        },
+        {
+          "key": "volume_issue",
+          "layer": "核心内容（有据才写）",
+          "rule": "卷号期号，不据相邻图推全册",
+          "priority": false
+        },
+        {
+          "key": "pages",
+          "layer": "核心内容（有据才写）",
+          "rule": "页数、图版数和具体引用页不能混用",
+          "priority": false
+        },
+        {
+          "key": "contents",
+          "layer": "核心内容（有据才写）",
+          "rule": "实际内容或图版组织",
+          "priority": false
+        },
+        {
+          "key": "core_arguments",
+          "layer": "核心内容（有据才写）",
+          "rule": "作者表达的论点，不为图集硬造",
+          "priority": false
+        },
+        {
+          "key": "methodology",
+          "layer": "核心内容（有据才写）",
+          "rule": "明确作者自述还是后人分析",
+          "priority": false
+        },
+        {
+          "key": "key_concepts_introduced",
+          "layer": "核心内容（有据才写）",
+          "rule": "相关不等于首创",
+          "priority": false
+        },
+        {
+          "key": "impact",
+          "layer": "内容／分析分开",
+          "rule": "有来源的接受和传播，不等于直接因果",
+          "priority": false
+        },
+        {
+          "key": "citation_count",
+          "layer": "核心内容（有据才写）",
+          "rule": "仅有指定平台、取数时间和口径才填",
+          "priority": false
+        },
+        {
+          "key": "related_ku",
+          "layer": "关系线索／待第三步",
+          "rule": "导航不是正式边",
+          "priority": false
+        },
+        {
+          "key": "chicago_citation",
+          "layer": "来源／证据",
+          "rule": "据实际核对的出版项",
+          "priority": false
+        },
+        {
+          "key": "apa_citation",
+          "layer": "来源／证据",
+          "rule": "未见出版项不补造",
+          "priority": false
+        },
+        {
+          "key": "bibliographic_boundary",
+          "layer": "核心内容（有据才写）",
+          "rule": "区分系列、卷期、原版和再版",
+          "priority": false
+        },
+        {
+          "key": "chapter_contributor",
+          "layer": "核心内容（有据才写）",
+          "rule": "章节贡献不能改为全书作者",
+          "priority": false
+        },
+        {
+          "key": "journal",
+          "layer": "核心内容（有据才写）",
+          "rule": "文章实际所属期刊",
+          "priority": false
+        }
+      ]
+    },
+    "term": {
+      "label": "术语",
+      "folder": "terms",
+      "subject": "来源可定义的词义、概念名或设计原则名；说明语境、范围及辨析。",
+      "boundary": "词义不等于一次事件或可操作步骤；不能吞并复杂思想、群体或流派史。",
+      "subtypes": [
+        "concept_name",
+        "design_principle",
+        "theoretical_framework",
+        "methodology",
+        "classification",
+        "other"
+      ],
+      "aliases": {},
+      "fields": [
+        {
+          "key": "term_original",
+          "layer": "名称／元数据",
+          "rule": "术语原词",
+          "priority": true
+        },
+        {
+          "key": "term_zh",
+          "layer": "名称／元数据",
+          "rule": "中文术语与适用范围",
+          "priority": true
+        },
+        {
+          "key": "definition",
+          "layer": "核心内容（有据才写）",
+          "rule": "带时代语境的定义与必要特征",
+          "priority": true
+        },
+        {
+          "key": "scope_note",
+          "layer": "核心内容（有据才写）",
+          "rule": "应用范围与排除边界",
+          "priority": true
+        },
+        {
+          "key": "broader_terms",
+          "layer": "关系线索／待第三步",
+          "rule": "有据的上位概念",
+          "priority": true
+        },
+        {
+          "key": "narrower_terms",
+          "layer": "关系线索／待第三步",
+          "rule": "有据的下位概念",
+          "priority": true
+        },
+        {
+          "key": "related_terms",
+          "layer": "关系线索／待第三步",
+          "rule": "说明关联性质，不能仅凭相似",
+          "priority": true
+        },
+        {
+          "key": "term_original_language",
+          "layer": "名称／元数据",
+          "rule": "原词语言",
+          "priority": false
+        },
+        {
+          "key": "academic_translation_status",
+          "layer": "名称／元数据",
+          "rule": "译名状态，不是知识验证状态",
+          "priority": false
+        },
+        {
+          "key": "domain",
+          "layer": "核心内容（有据才写）",
+          "rule": "实际专业领域，不填知识库主题编号",
+          "priority": false
+        },
+        {
+          "key": "characteristics",
+          "layer": "核心内容（有据才写）",
+          "rule": "常见特征不等于定义条件",
+          "priority": false
+        },
+        {
+          "key": "proposed_by",
+          "layer": "关系线索／待第三步",
+          "rule": "提出者需直接依据",
+          "priority": false
+        },
+        {
+          "key": "proposed_period",
+          "layer": "核心内容（有据才写）",
+          "rule": "首次看到不等于首次出现",
+          "priority": false
+        },
+        {
+          "key": "distinctions",
+          "layer": "核心内容（有据才写）",
+          "rule": "逐项说明与近邻术语的差别",
+          "priority": false
+        },
+        {
+          "key": "examples",
+          "layer": "核心内容（有据才写）",
+          "rule": "有据实例不能代替定义",
+          "priority": false
+        },
+        {
+          "key": "applications",
+          "layer": "核心内容（有据才写）",
+          "rule": "实际用法和可能用法分开",
+          "priority": false
+        },
+        {
+          "key": "theoretical_lineage",
+          "layer": "内容／分析分开",
+          "rule": "比较与真实传承分开",
+          "priority": false
+        },
+        {
+          "key": "critiques",
+          "layer": "内容／分析分开",
+          "rule": "具名批评和自拟问题分开",
+          "priority": false
+        },
+        {
+          "key": "historical_context",
+          "layer": "核心内容（有据才写）",
+          "rule": "可定位的时代和使用情境",
+          "priority": false
+        },
+        {
+          "key": "reading_method",
+          "layer": "核心内容（有据才写）",
+          "rule": "实质解读方法而非操作日志",
+          "priority": false
+        },
+        {
+          "key": "source_interpretation",
+          "layer": "来源／证据",
+          "rule": "注明来源作者的解释；不当成已证实事实",
+          "priority": false
+        }
+      ]
+    },
+    "procedure": {
+      "label": "工序／规程",
+      "folder": "procedures",
+      "subject": "可重复的做法，有实际步骤、条件或作用机制；按来源保留顺序与适用边界。",
+      "boundary": "一次实施是事件；工艺名称或成品图不能自动补全做法。",
+      "subtypes": [
+        "manufacturing",
+        "design_method",
+        "process",
+        "workflow",
+        "analytical_method",
+        "other"
+      ],
+      "aliases": {
+        "process_steps": "steps",
+        "predecessor_techniques": "predecessor_procedures",
+        "successor_techniques": "successor_procedures"
+      },
+      "fields": [
+        {
+          "key": "action_name",
+          "layer": "名称／元数据",
+          "rule": "方法的名称与目的",
+          "priority": true
+        },
+        {
+          "key": "steps",
+          "layer": "核心内容（有据才写）",
+          "rule": "有序动作及结果，来源缺的步骤留空",
+          "priority": true
+        },
+        {
+          "key": "inputs",
+          "layer": "核心内容（有据才写）",
+          "rule": "来源所载材料或前提",
+          "priority": true
+        },
+        {
+          "key": "outputs",
+          "layer": "核心内容（有据才写）",
+          "rule": "产出物及其适用边界",
+          "priority": true
+        },
+        {
+          "key": "constraints",
+          "layer": "核心内容（有据才写）",
+          "rule": "条件及局限，不补造参数",
+          "priority": true
+        },
+        {
+          "key": "example_works",
+          "layer": "关系线索／待第三步",
+          "rule": "有据的实际方法应用",
+          "priority": true
+        },
+        {
+          "key": "historical_context",
+          "layer": "核心内容（有据才写）",
+          "rule": "可定位的时代和使用情境",
+          "priority": true
+        },
+        {
+          "key": "name_en",
+          "layer": "名称／元数据",
+          "rule": "英文规范名或明确标注的有据转写",
+          "priority": false
+        },
+        {
+          "key": "term_zh",
+          "layer": "名称／元数据",
+          "rule": "中文术语与适用范围",
+          "priority": false
+        },
+        {
+          "key": "period_developed",
+          "layer": "核心内容（有据才写）",
+          "rule": "出现、成熟和流行分期",
+          "priority": false
+        },
+        {
+          "key": "developed_by",
+          "layer": "关系线索／待第三步",
+          "rule": "记录已知贡献者而非自动认定发明者",
+          "priority": false
+        },
+        {
+          "key": "materials_used",
+          "layer": "核心内容（有据才写）",
+          "rule": "材料和工具及适用时期",
+          "priority": false
+        },
+        {
+          "key": "step_attribution",
+          "layer": "核心内容（有据才写）",
+          "rule": "分开来源明载与研究者重排",
+          "priority": false
+        },
+        {
+          "key": "operating_mechanism",
+          "layer": "核心内容（有据才写）",
+          "rule": "来源支持的输入、动作和结果联系",
+          "priority": false
+        },
+        {
+          "key": "quality_checks",
+          "layer": "核心内容（有据才写）",
+          "rule": "工艺自身质量检查，不是库门禁",
+          "priority": false
+        },
+        {
+          "key": "roles",
+          "layer": "核心内容（有据才写）",
+          "rule": "流程角色及实际分工",
+          "priority": false
+        },
+        {
+          "key": "predecessor_procedures",
+          "layer": "关系线索／待第三步",
+          "rule": "传播或传承需证据",
+          "priority": false
+        },
+        {
+          "key": "successor_procedures",
+          "layer": "关系线索／待第三步",
+          "rule": "继承、替代和近似分开",
+          "priority": false
+        },
+        {
+          "key": "significance",
+          "layer": "核心内容（有据才写）",
+          "rule": "说明方法带来的变化及依据",
+          "priority": false
+        }
+      ]
+    },
+    "event": {
+      "label": "事件",
+      "folder": "events",
+      "subject": "一次可定位的实际发生项；分开时间、过程、参与角色与结果。",
+      "boundary": "反复发生的常规做法不是单一事件；无界限的流派史不套用事件。",
+      "subtypes": [
+        "historical_occurrence",
+        "movement",
+        "exhibition",
+        "discovery",
+        "experiment",
+        "other"
+      ],
+      "aliases": {
+        "date_range": "date",
+        "key_participants": "participants",
+        "outcome": "result"
+      },
+      "fields": [
+        {
+          "key": "date",
+          "layer": "核心内容（有据才写）",
+          "rule": "年代或事件时点，说明是哪一种日期",
+          "priority": true
+        },
+        {
+          "key": "location",
+          "layer": "核心内容（有据才写）",
+          "rule": "地点及时期，不等于组织或建筑实体",
+          "priority": true
+        },
+        {
+          "key": "participants",
+          "layer": "关系线索／待第三步",
+          "rule": "实际参与者，与预定名单分开",
+          "priority": true
+        },
+        {
+          "key": "cause",
+          "layer": "核心内容（有据才写）",
+          "rule": "注明因果论断的来源与限度",
+          "priority": true
+        },
+        {
+          "key": "result",
+          "layer": "核心内容（有据才写）",
+          "rule": "实际结果，不把计划写成结果",
+          "priority": true
+        },
+        {
+          "key": "associated_works",
+          "layer": "关系线索／待第三步",
+          "rule": "逐件说明联系，不由共现生成",
+          "priority": true
+        },
+        {
+          "key": "source_basis",
+          "layer": "来源／证据",
+          "rule": "标明所支持的具体断言与位置",
+          "priority": true
+        },
+        {
+          "key": "event_original",
+          "layer": "名称／元数据",
+          "rule": "原名或注明自拟名称",
+          "priority": false
+        },
+        {
+          "key": "participant_roles",
+          "layer": "关系线索／待第三步",
+          "rule": "逐人或组织记参与范围",
+          "priority": false
+        },
+        {
+          "key": "process",
+          "layer": "核心内容（有据才写）",
+          "rule": "实际发生过程和阶段",
+          "priority": false
+        },
+        {
+          "key": "key_dates",
+          "layer": "核心内容（有据才写）",
+          "rule": "独立记每一有据节点",
+          "priority": false
+        },
+        {
+          "key": "inputs",
+          "layer": "核心内容（有据才写）",
+          "rule": "来源所载材料或前提",
+          "priority": false
+        },
+        {
+          "key": "associated_publications",
+          "layer": "关系线索／待第三步",
+          "rule": "文献与事件的实际联系",
+          "priority": false
+        },
+        {
+          "key": "outputs",
+          "layer": "核心内容（有据才写）",
+          "rule": "产出物及其适用边界",
+          "priority": false
+        },
+        {
+          "key": "outcome_boundary",
+          "layer": "核心内容（有据才写）",
+          "rule": "结果覆盖范围",
+          "priority": false
+        },
+        {
+          "key": "causation_boundary",
+          "layer": "核心内容（有据才写）",
+          "rule": "先后顺序不是因果证据",
+          "priority": false
+        },
+        {
+          "key": "academic_significance",
+          "layer": "内容／分析分开",
+          "rule": "说明是有出处的学者评价还是研究问题",
+          "priority": false
+        }
+      ]
+    }
+  },
+  "metadata": [
+    {
+      "key": "title",
+      "policy": "必要",
+      "rule": "规范显示名；名称不明不造。"
+    },
+    {
+      "key": "name_en",
+      "policy": "必要",
+      "rule": "来自原文、权威来源或注明依据的转写；不从 slug 静默生成。"
+    },
+    {
+      "key": "type",
+      "policy": "必要",
+      "rule": "只接受八类单数代码。"
+    },
+    {
+      "key": "sources",
+      "policy": "必要",
+      "rule": "真实 citation、location 与 evidence_ref；定位章、物理页＋栏／段／图。"
+    },
+    {
+      "key": "created",
+      "policy": "必要",
+      "rule": "实际创建日。"
+    },
+    {
+      "key": "updated",
+      "policy": "必要",
+      "rule": "实际修订日；本库不照搬手册的多行更新日志。"
+    },
+    {
+      "key": "confidence",
+      "policy": "正式必需；禁止占位",
+      "rule": "low / medium / high；机器适配器不填。"
+    },
+    {
+      "key": "consensus",
+      "policy": "正式必需；禁止占位",
+      "rule": "confirmed / disputed / tentative；不得由机械检测宣称确认。"
+    },
+    {
+      "key": "source_count",
+      "policy": "正式必需；按实计算",
+      "rule": "对来源绑定去重计数，不把同一教材分章当成独立互证。"
+    },
+    {
+      "key": "last_verified",
+      "policy": "正式必需；未核不造",
+      "rule": "记录真实验证日；缺失即不达到正式契约。"
+    },
+    {
+      "key": "review_due",
+      "policy": "正式必需；未定不造",
+      "rule": "真实排定复核任务后才能填日期。"
+    },
+    {
+      "key": "version",
+      "policy": "必要",
+      "rule": "实际知识元版本；本阶段没有新知识元。"
+    },
+    {
+      "key": "sub_type",
+      "policy": "按证据启用",
+      "rule": "受控子类，不代替主类型；不照搬手册、PNP 枚举。"
+    },
+    {
+      "key": "tags",
+      "policy": "推荐",
+      "rule": "有据才用，不用来代替范围定义。"
+    },
+    {
+      "key": "evidence_status",
+      "policy": "推荐／派生",
+      "rule": "unverified / source_backed / partially_verified / externally_verified / model_supported；第一步不填。"
+    },
+    {
+      "key": "verification_level",
+      "policy": "条件必需",
+      "rule": "consensus 不为 tentative 时需有真实 L1–L7 验证；本阶段不设置。"
+    },
+    {
+      "key": "disambiguation",
+      "policy": "可选",
+      "rule": "限定哪个人、组织、地点、版本或作品。"
+    },
+    {
+      "key": "doc_id",
+      "policy": "可选",
+      "rule": "来源可核对时采用登记 ID，不取代 sources。"
+    },
+    {
+      "key": "names_and_translation",
+      "policy": "字段组，非键名",
+      "rule": "name_original、language_original、script_original、name_latinized、name_ascii、name_zh、aliases、authority_sources、translation_status、translation_note。"
+    },
+    {
+      "key": "verification_methods",
+      "policy": "可选",
+      "rule": "仅记录真实使用方法。"
+    },
+    {
+      "key": "hierarchy",
+      "policy": "字段组，非键名",
+      "rule": "primary_domain、secondary_domains、primary_dimension、secondary_dimensions、primary_theme、secondary_themes、role_in_theme、topic_memberships、hierarchy_scope_note；不移植旧域。"
+    },
+    {
+      "key": "relations",
+      "policy": "正式关系另审",
+      "rule": "不在本阶段生成，未来只从有据关系索引回写。"
+    },
+    {
+      "key": "weak_associations",
+      "policy": "可选",
+      "rule": "仅弱线索，不计作正式边。"
+    },
+    {
+      "key": "related / conflicts",
+      "policy": "历史兼容",
+      "rule": "导航不能代替正式关联；冲突保留出处及差异。"
+    }
+  ],
+  "sections": [
+    {
+      "title": "描述／定义",
+      "rule": "描述对象边界，采用手册和 PNP 的对应双语要求；术语可用“定义”。"
+    },
+    {
+      "title": "核心内容",
+      "rule": "按类型看字段；只有来源支持才填写。姓名和外部对象的职责不擅自写为元数据互相覆盖。"
+    },
+    {
+      "title": "来源语境（按需）",
+      "rule": "分开书中说法、图像可见内容、该段背景及适用边界。"
+    },
+    {
+      "title": "评价与争议（按需）",
+      "rule": "分别注明评价归属和证据；正文与图注冲突不替来源裁决。"
+    },
+    {
+      "title": "在层级体系中的位置",
+      "rule": "未来有真实归属再写，不预建主题层级。"
+    },
+    {
+      "title": "相关知识元",
+      "rule": "兼容导航；正式关系独立审查，不在第一步生成。"
+    },
+    {
+      "title": "验证状态、参考文献",
+      "rule": "仅在真有验证、文献和可回查定位时填写。"
+    }
+  ],
+  "provenance": {
+    "manual": "知识蒸馏系统搭建手册(1)(2).md §4.1–4.5、§5.1–5.6",
+    "copys": "COPYS(2).zip v5.3.0：knowledge-unit-field-contract.md v2.0、body-template.md v4.0、taxonomy.md",
+    "analysis": "知识元分析(2).zip：INFO-KU《知识元内容与字段详细说明》§4–6、PNP-KU knowledge-unit-writing-guide.md §2–6",
+    "repo": "gjz227/world-modern-design-history：04-processing/workflow-profile.md、02-sources/registry.md、既有四类草稿样本；本轮不读取章节正文或生成新卡",
+    "assignment": "作业两张截图，任务一第 1–4 项；本阶段仅落地第 3 项中的知识切分、类型和属性字段。"
+  }
+}
