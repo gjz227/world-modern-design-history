@@ -10,12 +10,12 @@ sources:
       chapter_id: "08"
       source_file: "02-sources/original-markdown/chapter-08.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,14 @@ The pictured cotton gin illustrates mechanization in cotton production, not a su
 - **对象边界：** 著录本章具体对象，不由图注补写未载的规格。 [wdh-08，PDF p.29，图 8.20]
 
 - **功能与解释：** 1793年图示轧棉机用于分离棉籽和棉纤维。书中把效率提升与棉花经济及奴隶制延续并读。 [wdh-08，PDF p.29，图 8.20]
+
+## 精读补充
+
+[原书 PDF p.29／印刷页 217／左栏／图 8.20](../../../02-sources/original-markdown/chapter-08.md#pdf-p-29)
+
+**图注与正文：** 图注明确1793年与伊莱·惠特尼；图中英文指依原模型。右栏谈装置分离棉纤维与籽，以及种植园奴役劳动扩张的历史语境，两者须同时看。
+
+**图面、比较与可知范围：** 图像以斜视方式露出箱内部分，并画出手柄与外侧圆形件；是认识呈现方式的证据，不能从画面算工作效率、产量或棉业增长幅度。
 
 ## 历史意义
 
@@ -51,6 +59,7 @@ The pictured cotton gin illustrates mechanization in cotton production, not a su
 
 ## 验证状态
 
+- 2026-12-06 对照原扫描核对本次精读补充。图注、正文和可见图面分别读，不将单一底本当作外部互证。
 基于原书页定位与 OCR 初读；原件图注还需复核，不作独立验证或硬门禁通过声明。[底本图文 Markdown](../../../02-sources/original-markdown/chapter-08.md#pdf-p-29)现已归档。核验日期仍按实际核验范围登记。
 
 新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。

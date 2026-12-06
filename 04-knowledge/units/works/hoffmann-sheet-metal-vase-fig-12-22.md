@@ -10,12 +10,12 @@ sources:
       chapter_id: "12"
       source_file: "02-sources/original-markdown/chapter-12.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,14 @@ The caption identifies a sheet-metal vase as one object in Viennese decorative d
 - **对象边界：** 著录本章具体对象，不由图注补写未载的规格。 [wdh-12，PDF p.33，图 12.22]
 
 - **材料与几何：** 正文把花瓶的方格与切制金属板相连，并将方块视为霍夫曼的装饰单位。 [wdh-12，PDF p.33，图 12.22]
+
+## 精读补充
+
+[原书 PDF p.33／印刷页 349／右栏／图 12.22](../../../02-sources/original-markdown/chapter-12.md#pdf-p-33)
+
+**图注与正文：** 图注指霍夫曼的金属板花瓶及1905年；正文将金属片格纹放入维也纳工作室产品讨论。不把照片当成合金或具体加工工艺的检测结果。
+
+**图面、比较与可知范围：** 方形格构集中于下部，细长矩形轮廓向上延伸，装饰同时形成器形的视觉秩序。可与吉玛德入口比较网格与曲线怎样控制视线，不将二者统成一种风格。
 
 ## 历史意义
 
@@ -51,6 +59,7 @@ The caption identifies a sheet-metal vase as one object in Viennese decorative d
 
 ## 验证状态
 
+- 2026-12-06 对照原扫描核对本次精读补充。图注、正文和可见图面分别读，不将单一底本当作外部互证。
 基于原书页定位与 OCR 初读；原件图注还需复核，不作独立验证或硬门禁通过声明。[底本图文 Markdown](../../../02-sources/original-markdown/chapter-12.md#pdf-p-33)现已归档。核验日期仍按实际核验范围登记。
 
 新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。

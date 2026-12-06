@@ -10,12 +10,12 @@ sources:
       chapter_id: "10"
       source_file: "02-sources/original-markdown/chapter-10.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,14 @@ The pictured sideboard exemplifies furniture practice; the card does not infer a
 - **对象边界：** 著录本章具体对象，不由图注补写未载的规格。 [wdh-10，PDF p.13，图 10.06]
 
 - **结构与装饰：** 正文明确餐柜有宽台面、抽屉、直线框架及分隔柜体的蓝白瓷片；此处不另定木种。 [wdh-10，PDF p.13，图 10.06]
+
+## 精读补充
+
+[原书 PDF p.13／印刷页 261／左栏／图 10.06](../../../02-sources/original-markdown/chapter-10.md#pdf-p-13)
+
+**图注与正文：** 图注与正文将餐柜联系到戈德温与1867年；正文说从自用设计转入威廉·瓦特批量生产，并将其纳入英日式兴趣语境。不是日本原产的证据。
+
+**图面、比较与可知范围：** 上部垂直窄架与下部伸出的横面形成疏密对比，在深色框架间留有透空。图和段落都支持读结构层次，不能由黑白图判木材处理过程。
 
 ## 历史意义
 
@@ -51,6 +59,7 @@ The pictured sideboard exemplifies furniture practice; the card does not infer a
 
 ## 验证状态
 
+- 2026-12-06 对照原扫描核对本次精读补充。图注、正文和可见图面分别读，不将单一底本当作外部互证。
 基于原书页定位与 OCR 初读；原件图注还需复核，不作独立验证或硬门禁通过声明。[底本图文 Markdown](../../../02-sources/original-markdown/chapter-10.md#pdf-p-13)现已归档。核验日期仍按实际核验范围登记。
 
 新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。

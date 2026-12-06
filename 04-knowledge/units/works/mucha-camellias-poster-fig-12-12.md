@@ -10,12 +10,12 @@ sources:
       chapter_id: "12"
       source_file: "02-sources/original-markdown/chapter-12.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,14 @@ The reproduced theatre poster is distinct from the play, a performance event, or
 - **对象边界：** 著录本章具体对象，不由图注补写未载的规格。 [wdh-12，PDF p.17，图 12.12]
 
 - **用途与版式：** 图注标穆夏、1896年与《茶花女》剧场海报；正文分析字体、边饰与装饰曲线。 [wdh-12，PDF p.17，图 12.12]
+
+## 精读补充
+
+[原书 PDF p.17／印刷页 333／左栏／图 12.12](../../../02-sources/original-markdown/chapter-12.md#pdf-p-17)
+
+**图注与正文：** 图注将《茶花女》剧场海报归阿方斯·穆夏并标1896年；题名、人物和剧场属于该张海报，不能拿相同剧名识别所有版本。
+
+**图面、比较与可知范围：** 顶部剧名与人名、中央站立人物、底部剧场字样构成纵向层级，窄版面把字、人物与光环状边界联起来。只从黑白底本读构图，不复原原有印色。
 
 ## 历史意义
 
@@ -51,6 +59,7 @@ The reproduced theatre poster is distinct from the play, a performance event, or
 
 ## 验证状态
 
+- 2026-12-06 对照原扫描核对本次精读补充。图注、正文和可见图面分别读，不将单一底本当作外部互证。
 基于原书页定位与 OCR 初读；原件图注还需复核，不作独立验证或硬门禁通过声明。[底本图文 Markdown](../../../02-sources/original-markdown/chapter-12.md#pdf-p-17)现已归档。核验日期仍按实际核验范围登记。
 
 新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。

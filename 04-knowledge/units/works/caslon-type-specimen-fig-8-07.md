@@ -10,12 +10,12 @@ sources:
       chapter_id: "08"
       source_file: "02-sources/original-markdown/chapter-08.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,14 @@ The page shows a printed specimen bearing W. Caslon’s name, not a catalogue of
 - **对象边界：** 著录本章具体对象，不由图注补写未载的规格。 [wdh-08，PDF p.12]
 
 - **版面证据：** 印刷页署 W. Caslon，陈列罗马体、斜体与不同字号的样张。 [wdh-08，PDF p.12]
+
+## 精读补充
+
+[原书 PDF p.12／印刷页 200／跨栏／图 8.07](../../../02-sources/original-markdown/chapter-08.md#pdf-p-12)
+
+**图注与正文：** 图注记威廉·卡斯隆与1734年；印样上另见 W. CASLON。原书图注所称「第一份」限于所述样张，不是印刷史上的第一份字样。
+
+**图面、比较与可知范围：** 大号字展示字母轮廓，密排段落展示连续阅读的效果，多列让不同字样和字号并排。样张自身就是产品比较界面，不把每列都归为同一字种。
 
 ## 历史意义
 
@@ -51,6 +59,7 @@ The page shows a printed specimen bearing W. Caslon’s name, not a catalogue of
 
 ## 验证状态
 
+- 2026-12-06 对照原扫描核对本次精读补充。图注、正文和可见图面分别读，不将单一底本当作外部互证。
 基于原书页定位与 OCR 初读；原件图注还需复核，不作独立验证或硬门禁通过声明。[底本图文 Markdown](../../../02-sources/original-markdown/chapter-08.md#pdf-p-12)现已归档。核验日期仍按实际核验范围登记。
 
 新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。

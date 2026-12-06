@@ -10,12 +10,12 @@ sources:
       chapter_id: "09"
       source_file: "02-sources/original-markdown/chapter-09.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,14 @@ The illustrated tea service is an example of everyday product design described i
 - **对象边界：** 著录本章具体对象，不由图注补写未载的规格。 [wdh-09，PDF p.11，图 9.04]
 
 - **工艺与组合：** 正文明确1880年一套电镀茶具，由茶壶、奶壶和糖碗组成，且讨论把手角度与不同部件选择。 图注原写「镀镍银茶具」，译文不宜简化为镀镍。 [wdh-09，PDF p.11，图 9.04]
+
+## 精读补充
+
+[原书 PDF p.11／印刷页 237／左栏／图 9.04](../../../02-sources/original-markdown/chapter-09.md#pdf-p-11)
+
+**图注与正文：** 图注给德雷瑟及1880年；同页正文说一套电镀茶具由茶壶、奶壶和糖碗组成。镀层具体成分保留旧审核的限制，不从原图或有歧义的图注定金属。
+
+**图面、比较与可知范围：** 照片可比较三件器身的圆弧与壶嘴、把手等向外伸出的部件；正文把手角度与使用相联。不仅是承认装饰，还能问手怎么接近器物，但不据图定隔热性能。
 
 ## 历史意义
 
@@ -55,6 +63,7 @@ The illustrated tea service is an example of everyday product design described i
 
 ## 验证状态
 
+- 2026-12-06 对照原扫描核对本次精读补充。图注、正文和可见图面分别读，不将单一底本当作外部互证。
 基于原书页定位与 OCR 初读；原件图注还需复核，不作独立验证或硬门禁通过声明。[底本图文 Markdown](../../../02-sources/original-markdown/chapter-09.md#pdf-p-11)现已归档。核验日期仍按实际核验范围登记。
 
 增补时查看了图 9.04 的原图图注与同页讨论；标题改用「电镀」，旧文件名保留以维持链接。

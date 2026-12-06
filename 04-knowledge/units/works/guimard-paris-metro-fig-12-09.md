@@ -10,12 +10,12 @@ sources:
       chapter_id: "12"
       source_file: "02-sources/original-markdown/chapter-12.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,14 @@ The card concerns the entrance design shown, distinct from the lettering example
 - **对象边界：** 著录本章具体对象，不由图注补写未载的规格。 [wdh-12，PDF p.13，图 12.09]
 
 - **结构与街景：** 正文描述巴黎地铁部分入口带顶盖，另有植物般的铁制拱形构件，并另述站名标志。 [wdh-12，PDF p.13，图 12.09]
+
+## 精读补充
+
+[原书 PDF p.13／印刷页 329／左栏／图 12.09](../../../02-sources/original-markdown/chapter-12.md#pdf-p-13)
+
+**图注与正文：** 图注标巴黎巴特多分与1900年，正文另谈系列化构件和不同入口的组合。1900年为图示入口的定位，不是所有入口的建造年。
+
+**图面、比较与可知范围：** 图见放射状上部线条跨越开口，「MÉTROPOLITAIN」横牌与入口结构结合。公共识别和围护可以一起看；不能从单张图列出全部材料或模块。
 
 ## 历史意义
 
@@ -51,6 +59,7 @@ The card concerns the entrance design shown, distinct from the lettering example
 
 ## 验证状态
 
+- 2026-12-06 对照原扫描核对本次精读补充。图注、正文和可见图面分别读，不将单一底本当作外部互证。
 基于原书页定位与 OCR 初读；原件图注还需复核，不作独立验证或硬门禁通过声明。[底本图文 Markdown](../../../02-sources/original-markdown/chapter-12.md#pdf-p-13)现已归档。核验日期仍按实际核验范围登记。
 
 新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。

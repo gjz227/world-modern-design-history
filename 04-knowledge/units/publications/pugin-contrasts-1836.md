@@ -10,12 +10,12 @@ sources:
       chapter_id: "09"
       source_file: "02-sources/original-markdown/chapter-09.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,14 @@ The pictured edition documents Pugin’s position in the Gothic Revival discussi
 - **对象边界：** 著录本章展示的一个版本，不用来指未刊手稿或作者。 [wdh-09，PDF p.5，图 9.02]
 
 - **版本与论述：** 1836年出版物图例由普金署名；正文以它讨论哥特形式背后的社会和历史立场。 [wdh-09，PDF p.5，图 9.02]
+
+## 精读补充
+
+[原书 PDF p.5／印刷页 231／跨栏／图 9.02](../../../02-sources/original-markdown/chapter-09.md#pdf-p-5)
+
+**图注与正文：** 图注把图版归普金的1836年《对照》。正文另谈1841年的另一部建筑著作，不混入本版的版本日期。
+
+**图面、比较与可知范围：** 用成对图像以两幅近似等大的画面呈现同类公共设施，并在图下分别标名。并排用来组织读者的判断，不当作两处设施的中性技术测绘。
 
 ## 历史意义
 
@@ -51,6 +59,7 @@ The pictured edition documents Pugin’s position in the Gothic Revival discussi
 
 ## 验证状态
 
+- 2026-12-06 对照原扫描核对本次精读补充。图注、正文和可见图面分别读，不将单一底本当作外部互证。
 基于原书页定位与 OCR 初读；原件图注还需复核，不作独立验证或硬门禁通过声明。[底本图文 Markdown](../../../02-sources/original-markdown/chapter-09.md#pdf-p-5)现已归档。核验日期仍按实际核验范围登记。
 
 新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。

@@ -10,12 +10,12 @@ sources:
       chapter_id: "08"
       source_file: "02-sources/original-markdown/chapter-08.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,14 @@ An example of mechanized British spinning, distinct from the water frame discuss
 - **对象边界：** 著录本章具体对象，不由图注补写未载的规格。 [wdh-08，PDF p.2，图 8.01]
 
 - **机制与用工：** 正文将珍妮纺纱机作为一人同时完成此前多人完成的纺纱工作的实例，并与水力纺纱机区别。 [wdh-08，PDF p.2，图 8.01]
+
+## 精读补充
+
+[原书 PDF p.2／印刷页 190／左栏／图 8.01](../../../02-sources/original-markdown/chapter-08.md#pdf-p-2)
+
+**图注与正文：** 图注印作1764年；右栏正文将哈格里夫斯与该设备联系，并强调单人可承担原先多人纺纱工作。不要把这个年份扩展为图像创作年份。
+
+**图面、比较与可知范围：** 画面让操作人员和一排工作部位同框，机器的横向尺度占画面多半，手与轮相邻。可研究劳动组织如何被描绘；不能从人物数计算产量。
 
 ## 历史意义
 
@@ -51,6 +59,7 @@ An example of mechanized British spinning, distinct from the water frame discuss
 
 ## 验证状态
 
+- 2026-12-06 对照原扫描核对本次精读补充。图注、正文和可见图面分别读，不将单一底本当作外部互证。
 基于原书页定位与 OCR 初读；原件图注还需复核，不作独立验证或硬门禁通过声明。[底本图文 Markdown](../../../02-sources/original-markdown/chapter-08.md#pdf-p-2)现已归档。核验日期仍按实际核验范围登记。
 
 新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。

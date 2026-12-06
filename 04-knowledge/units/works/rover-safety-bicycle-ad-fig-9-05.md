@@ -10,12 +10,12 @@ sources:
       chapter_id: "09"
       source_file: "02-sources/original-markdown/chapter-09.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,14 @@ This card concerns an advertisement for the bicycle, not the specifications of a
 - **对象边界：** 著录本章具体对象，不由图注补写未载的规格。 [wdh-09，PDF p.13，图 9.05]
 
 - **媒介与商品：** 图上的标题和厂商信息与自行车图并列，是可识别的销售广告。 [wdh-09，PDF p.13，图 9.05]
+
+## 精读补充
+
+[原书 PDF p.13／印刷页 239／左栏／图 9.05](../../../02-sources/original-markdown/chapter-09.md#pdf-p-13)
+
+**图注与正文：** 图注标为1885年广告。画面大字标题和下部厂名构成身份识别，广告用语不自动证明自行车通过了现代安全测试。
+
+**图面、比较与可知范围：** 车体侧面图占视觉中心，上有商品名，下有说明和厂商行。阅读次序先看产品、再读承诺、最后找厂方；不从示意图推具体传动比。
 
 ## 历史意义
 
@@ -51,6 +59,7 @@ This card concerns an advertisement for the bicycle, not the specifications of a
 
 ## 验证状态
 
+- 2026-12-06 对照原扫描核对本次精读补充。图注、正文和可见图面分别读，不将单一底本当作外部互证。
 基于原书页定位与 OCR 初读；原件图注还需复核，不作独立验证或硬门禁通过声明。[底本图文 Markdown](../../../02-sources/original-markdown/chapter-09.md#pdf-p-13)现已归档。核验日期仍按实际核验范围登记。
 
 新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。

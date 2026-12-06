@@ -10,12 +10,12 @@ sources:
       chapter_id: "10"
       source_file: "02-sources/original-markdown/chapter-10.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,14 @@ The pictured peony pattern is one documented drawing, not a proxy for the entire
 - **对象边界：** 著录本章具体对象，不由图注补写未载的规格。 [wdh-10，PDF p.6，图 10.02]
 
 - **题材与制作：** 卡片记录福克纳所画牡丹纹样；正文把它同莫里斯更繁密反复的图样对照。 [wdh-10，PDF p.6，图 10.02]
+
+## 精读补充
+
+[原书 PDF p.6／印刷页 254／右栏／图 10.02](../../../02-sources/original-markdown/chapter-10.md#pdf-p-6)
+
+**图注与正文：** 图注指凯特·福克纳、1880年；正文讨论曲茎、花朵与其他重复花纹的区别。本卡对象是手绘图案，不据此指定最终材料、批量或买家。
+
+**图面、比较与可知范围：** 大型花头与弯茎、尖叶相互交叠，花叶超出边缘，适合讨论截取与重复潜力；看不到完整重复单元，不强填拼版周期。
 
 ## 历史意义
 
@@ -51,6 +59,7 @@ The pictured peony pattern is one documented drawing, not a proxy for the entire
 
 ## 验证状态
 
+- 2026-12-06 对照原扫描核对本次精读补充。图注、正文和可见图面分别读，不将单一底本当作外部互证。
 基于原书页定位与 OCR 初读；原件图注还需复核，不作独立验证或硬门禁通过声明。[底本图文 Markdown](../../../02-sources/original-markdown/chapter-10.md#pdf-p-6)现已归档。核验日期仍按实际核验范围登记。
 
 新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。

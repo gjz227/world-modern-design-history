@@ -10,12 +10,12 @@ sources:
       chapter_id: "10"
       source_file: "02-sources/original-markdown/chapter-10.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,14 @@ The reproduced page identifies a Kelmscott edition, not the date when Chaucer wr
 - **对象边界：** 著录本章展示的一个版本，不用来指未刊手稿或作者。 [wdh-10，PDF p.26，图 10.14]
 
 - **版本与印页：** 图注标凯尔姆斯哥特印刷厂、1896年和封底标题页。 [wdh-10，PDF p.26，图 10.14]
+
+## 精读补充
+
+[原书 PDF p.26／印刷页 274／跨栏／图 10.14](../../../02-sources/original-markdown/chapter-10.md#pdf-p-26)
+
+**图注与正文：** 图注把选页标为凯尔姆斯哥特印刷厂《乔叟作品集》1896年版；图示文字与装饰是所选页，不据它断言整本书没有别的版式。
+
+**图面、比较与可知范围：** 多层边框与密集植物纹包围显著的题字，字和纹邻接但仍有轮廓层次。可与卡斯隆字样比较：这里标题属于书籍整体造型，后者排列样字便于比较。
 
 ## 历史意义
 
@@ -51,6 +59,7 @@ The reproduced page identifies a Kelmscott edition, not the date when Chaucer wr
 
 ## 验证状态
 
+- 2026-12-06 对照原扫描核对本次精读补充。图注、正文和可见图面分别读，不将单一底本当作外部互证。
 基于原书页定位与 OCR 初读；原件图注还需复核，不作独立验证或硬门禁通过声明。[底本图文 Markdown](../../../02-sources/original-markdown/chapter-10.md#pdf-p-26)现已归档。核验日期仍按实际核验范围登记。
 
 新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。

@@ -10,12 +10,12 @@ sources:
       chapter_id: "11"
       source_file: "02-sources/original-markdown/chapter-11.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,14 @@ The caption presents an 1882 tram as an example of German industrial design. [wd
 - **对象边界：** 著录本章具体对象，不由图注补写未载的规格。 [wdh-11，PDF p.12，图 11.06]
 
 - **制造者与年代：** 图注列西门子—哈尔斯克和1882年；章节把车辆置于大型工业公司的发展语境。 [wdh-11，PDF p.12，图 11.06]
+
+## 精读补充
+
+[原书 PDF p.12／印刷页 294／左栏／图 11.06](../../../02-sources/original-markdown/chapter-11.md#pdf-p-12)
+
+**图注与正文：** 图注认定西门子—哈尔斯克公司与1882年的电车图；右栏正文称公司1881年建造第一辆有轨电车。两处说的范围不完全相同，不并成单一首车日期。
+
+**图面、比较与可知范围：** 车厢侧视露出窗带，车顶上方还可见线条和外部环境。以此读公共交通的空间呈现；路线、速度、载客数和供电方案不能从照片反推。
 
 ## 历史意义
 
@@ -51,6 +59,7 @@ The caption presents an 1882 tram as an example of German industrial design. [wd
 
 ## 验证状态
 
+- 2026-12-06 对照原扫描核对本次精读补充。图注、正文和可见图面分别读，不将单一底本当作外部互证。
 基于原书页定位与 OCR 初读；原件图注还需复核，不作独立验证或硬门禁通过声明。[底本图文 Markdown](../../../02-sources/original-markdown/chapter-11.md#pdf-p-12)现已归档。核验日期仍按实际核验范围登记。
 
 新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。

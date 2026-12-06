@@ -10,12 +10,12 @@ sources:
       chapter_id: "08"
       source_file: "02-sources/original-markdown/chapter-08.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,14 @@ The chapter uses the chart as a published visual form for statistics; it is dist
 - **对象边界：** 著录本章具体对象，不由图注补写未载的规格。 [wdh-08，PDF p.18，图 8.13]
 
 - **图形与出版：** 图 8.13 选自普莱费尔1821年的农业困境书信。原图标题写小麦价格与每周工资，横向跨1565–1821年；上方另标统治时期。 [wdh-08，PDF p.18，图 8.13]
+
+## 精读补充
+
+[原书 PDF p.18／印刷页 206／跨栏／图 8.13](../../../02-sources/original-markdown/chapter-08.md#pdf-p-18)
+
+**图注与正文：** 图注将本图收于1821年的《关于我国农业困境的信》。下文转述《商业和政治图集》及苏格兰贸易柱形案例，不能把邻段的对象和数字安到本图上。
+
+**图面、比较与可知范围：** 可见横向时间段、竖向网格、不同高度的黑色区域与下方变化曲线。表面并置不同数据形态；需核图内单位才可比较数量，不能把黑块和曲线当同一指标。
 
 ## 历史意义
 
@@ -51,6 +59,7 @@ The chapter uses the chart as a published visual form for statistics; it is dist
 
 ## 验证状态
 
+- 2026-12-06 对照原扫描核对本次精读补充。图注、正文和可见图面分别读，不将单一底本当作外部互证。
 基于原书页定位与 OCR 初读；已对照图题和出处图注；其余解释和外部来源未作全量核验。[底本图文 Markdown](../../../02-sources/original-markdown/chapter-08.md#pdf-p-18)现已归档。核验日期仍按实际核验范围登记。
 
 增补时查看了图 8.13 原图标题及图形，不采信相邻段落对其他统计图的描述作为此图题名。
