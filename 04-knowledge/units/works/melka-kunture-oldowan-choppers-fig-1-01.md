@@ -4,7 +4,7 @@ name_en: "Melka Kunture Oldowan Choppers (fig. 1.01)"
 type: work
 sources:
   - citation: "《世界设计史》第一卷，第 1 章"
-    location: "PDF p.5／印刷页 035／跨栏上图／图 1.01"
+    location: "PDF p.5／印刷页 035／跨栏上图／图 1.01；对照 p.4 左栏"
     evidence_ref:
       doc_id: "wdh-01"
       chapter_id: "01"
@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -30,6 +30,10 @@ The figure documents a group of Oldowan choppers from Melka Kunture, Ethiopia, d
 
 - **作品识别与角色：** 图注将这组砍斫器图例定位在埃塞俄比亚玛卡龚杜雷。卡只指图列样本，不是奥杜韦文化或工具制造法的通用定义。 [PDF p.5／印刷页 035／跨栏上图／图 1.01](../../../02-sources/original-markdown/chapter-01.md#pdf-p-5)。
 - **形制与版面：** 上方图组在黑底中呈三块亮边、不规则的厚石轮廓；右上标记只是画面中可见的藏品标识线索。下半页别题阿舍利手斧，不属于同组。 [PDF p.5／印刷页 035／跨栏上图／图 1.01](../../../02-sources/original-markdown/chapter-01.md#pdf-p-5)。
+
+### 再读细化
+
+- **图示出土地与文化得名地：** 图 1.01 给出出土地玛卡龚杜雷、埃塞俄比亚；p.4 正文称奥杜韦文化名取自坦桑尼亚奥杜韦峡谷。样本的出土地不是文化名称由来，也不据此建立传播路线。 [原书 PDF p.5／印刷页 035／图 1.01 图注，对照 p.4 左栏](../../../02-sources/original-markdown/chapter-01.md#pdf-p-5) · [evd-melka-kunture-oldowan-choppers-fig-1-01-003](../../quality/evidence/works/melka-kunture-oldowan-choppers-fig-1-01.md#evd-melka-kunture-oldowan-choppers-fig-1-01-003)
 
 ## 历史意义
 

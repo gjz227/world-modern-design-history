@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 5
+version: 6
 ---
 
 ## 描述
@@ -31,6 +31,11 @@ The ceramic cooking vessel pictured in fig. 1.05 is identified in the caption as
 | 材料、器形、年代 | 原书图注标定陶制炊具及大致年代。照片显示能容纳内容物的内凹器口与包围它的器壁；不能据拍摄角度估算体积。[图 1.05](../../../02-sources/original-markdown/chapter-01.md#pdf-p-8) |
 | 类型功能与纹饰 | 右栏把陶器与做饭、储存及绳压所得装饰相联系。这里分别记录图注的“炊具”定名与正文的类型概括；没有器物残留分析，不能从图中证明该件都装过什么。[同页右栏陶器段](../../../02-sources/original-markdown/chapter-01.md#pdf-p-8) |
 | 区域比较 | 本页同时谈到湖南早期陶片和日本绳文陶器。两例都是章节讨论的证据，但不是同一文化，也不能用一件图版证明陶器发源、传播路线或者定居农业。[同页左栏](../../../02-sources/original-markdown/chapter-01.md#pdf-p-8) |
+
+### 再读细化
+
+- **文化时段与图示个体：** 同页有湖南早期陶片、日本绳文时代及图 1.05 三个不同的叙述对象。公元前约 5000 年只落在图示个体，不替代整段文化时界，也不连接两地的制陶起源。 [原书 PDF p.8／印刷页 038／左栏陶器段、图 1.05 图注](../../../02-sources/original-markdown/chapter-01.md#pdf-p-8) · [evd-early-jomon-cooking-vessel-004](../../quality/evidence/works/early-jomon-cooking-vessel.md#evd-early-jomon-cooking-vessel-004)
+- **观察纹理与辨认纹样意义：** 图 1.05 器壁可见方向性的线纹；正文以绳压说明这一类陶器常见的装饰方式，并将纹样意义保留为不确定。不可据照片确认具体工序或纹饰语义。 [原书 PDF p.8／印刷页 038／右栏陶器段、图 1.05 图面](../../../02-sources/original-markdown/chapter-01.md#pdf-p-8) · [evd-early-jomon-cooking-vessel-005](../../quality/evidence/works/early-jomon-cooking-vessel.md#evd-early-jomon-cooking-vessel-005)
 
 ## 历史意义
 

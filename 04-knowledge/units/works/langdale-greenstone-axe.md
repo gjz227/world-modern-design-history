@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 5
+version: 6
 ---
 
 ## 描述
@@ -31,6 +31,11 @@ The greenstone axe in fig. 1.04 is identified in the caption as a Neolithic prod
 | 材料与归属 | 绿岩和兰代尔派克工场归属来自图注。图注给的是工场归属，不提供器物出土点、具体制作者或工场编号。[图 1.04](../../../02-sources/original-markdown/chapter-01.md#pdf-p-7) |
 | 多视角 | 同一图版展示宽面和侧向轮廓；侧向轮廓有利于比较厚度和渐收形态。照片没有给出可用比例尺，不能从图中算尺寸，也不能确认装柄方式。[图 1.04](../../../02-sources/original-markdown/chapter-01.md#pdf-p-7) |
 | 生产语境 | 正文把英国湖区绿岩放在硬石选择以及磨制斧、扁斧的讨论中。这支持对制斧材料与地域的说明，不等于认定这件绿岩斧就是正文另述的扁斧。[右栏石材段](../../../02-sources/original-markdown/chapter-01.md#pdf-p-7) |
+
+### 再读细化
+
+- **工场归属与图片署名：** 图 1.04 将斧子称为兰代尔派克工场产品；紧邻的 Portable Antiquities Scheme 与 Foreman 字样位于图片版权行，不能据此确定收藏归属、出土点或制作者姓名。 [原书 PDF p.7／印刷页 037／图 1.04 图注、版权行](../../../02-sources/original-markdown/chapter-01.md#pdf-p-7) · [evd-langdale-greenstone-axe-004](../../quality/evidence/works/langdale-greenstone-axe.md#evd-langdale-greenstone-axe-004)
+- **石材处理与对象界线：** 正文讨论不宜做片刀的玄武岩、绿岩，以及硬石磨抛与湖区生产；右栏另释扁斧，不能把其装配或用途自动套到图 1.04 绿岩斧上。 [原书 PDF p.7／印刷页 037／右栏石材段、扁斧段](../../../02-sources/original-markdown/chapter-01.md#pdf-p-7) · [evd-langdale-greenstone-axe-005](../../quality/evidence/works/langdale-greenstone-axe.md#evd-langdale-greenstone-axe-005)
 
 ## 历史意义
 

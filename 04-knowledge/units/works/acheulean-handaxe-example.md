@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 5
+version: 6
 ---
 
 ## 描述
@@ -31,6 +31,11 @@ The Acheulean handaxe reproduced in fig. 1.02 is dated by the book's caption to 
 | 器形与图版 | 图版并列呈现较宽的轮廓视角和狭窄侧向视角。从对照可以区分平面轮廓与厚度；不能从照片猜尺寸，也不把四个视图当成四件可区分的藏品。[图 1.02](../../../02-sources/original-markdown/chapter-01.md#pdf-p-5) |
 | 类型语境 | 原书在 Mode 2 下区分心形、锥形、卵形手斧，并把“两面器”解释为阿舍利石器的制形特征；图注没有把这一件指派给某个明确子型，也没有说明具体石种。[原书正文](../../../02-sources/original-markdown/chapter-01.md#pdf-p-4) |
 | 用途与争议 | 正文并置实际用途推测与科恩、米森的象征／展示解释。对称性是可观察的特征；展示是需要另证的解释，不是这件手斧的已知用途。[原书正文](../../../02-sources/original-markdown/chapter-01.md#pdf-p-4) · [续页](../../../02-sources/original-markdown/chapter-01.md#pdf-p-6) |
+
+### 再读细化
+
+- **多视角与样本边界：** 图 1.02 可见四个宽窄不同的轮廓视图。图注并未按视图分别编号，不把视图数等同于器物数，也不由图判断尺寸。 [原书 PDF p.5／印刷页 035／图 1.02 图面](../../../02-sources/original-markdown/chapter-01.md#pdf-p-5) · [evd-acheulean-handaxe-example-004](../../quality/evidence/works/acheulean-handaxe-example.md#evd-acheulean-handaxe-example-004)
+- **展示假说的理由与适用范围：** 正文转述科恩与米森的展示假说，理由涉及某些手斧的对称性及过大或过小的尺寸；这不是对图 1.02 实物用途的检测结果。 [原书 PDF p.6／印刷页 036／左栏首段，续 p.4 右栏末](../../../02-sources/original-markdown/chapter-01.md#pdf-p-6) · [evd-acheulean-handaxe-example-005](../../quality/evidence/works/acheulean-handaxe-example.md#evd-acheulean-handaxe-example-005)
 
 ## 历史意义
 

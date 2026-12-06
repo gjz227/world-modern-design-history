@@ -7,6 +7,8 @@
 | evd-acheulean-handaxe-example-001 | acheulean-handaxe-example | claim-acheulean-handaxe-example-01 · 对象与年代 | wdh-01 | PDF p.5／035，图 1.02 图注 | 阿舍利手斧，公元前500,000至公元前300,000年间。 | source_claim | book_wdh | |
 | evd-acheulean-handaxe-example-002 | acheulean-handaxe-example | claim-acheulean-handaxe-example-02 · 用途解释的证据边界 | wdh-01 | PDF p.4／034 右栏末段，p.6／036 左栏续段 | 阿舍利工具的用途只是一种推测 | source_claim | book_wdh | |
 | evd-acheulean-handaxe-example-003 | acheulean-handaxe-example | claim-acheulean-handaxe-example-03 · 类型语境 | wdh-01 | PDF p.4／034 右栏，Mode 2 段 | 心形、锥形、卵形等形状划分的几种类型的手斧 | source_claim | book_wdh | |
+| <a id="evd-acheulean-handaxe-example-004"></a>evd-acheulean-handaxe-example-004 | acheulean-handaxe-example | claim-acheulean-handaxe-example-04 · 多视角与样本边界 | wdh-01 | [PDF p.5／印刷页 035／图 1.02 图面](../../../../02-sources/original-markdown/chapter-01.md#pdf-p-5) | 不适用：原图观察 | basic_fact | book_wdh | 2026-12-06 |
+| <a id="evd-acheulean-handaxe-example-005"></a>evd-acheulean-handaxe-example-005 | acheulean-handaxe-example | claim-acheulean-handaxe-example-05 · 展示假说的理由与适用范围 | wdh-01 | [PDF p.6／印刷页 036／左栏首段，续 p.4 右栏末](../../../../02-sources/original-markdown/chapter-01.md#pdf-p-6) |  | source_claim | book_wdh | 2026-12-06 |
 
 [对应知识卡](../../../units/works/acheulean-handaxe-example.md) · [断言登记](../../claims-ch01-07.md)
 
