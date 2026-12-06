@@ -10,12 +10,12 @@ sources:
       chapter_id: "25"
       source_file: "02-sources/original-markdown/chapter-25.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ This is a reproduced 1926 layout rather than an abstract alphabet system. [wdh-2
 **收录边界：** 这一条目指 泰格《字母》版式 的图示对象，不合并同名的品牌、组织或其他实物。
 
 - **编码与载体：** 正文写《字母》以二十六个罗马字母及舞姿图像组织版面，并联系舞蹈与朗诵。 [wdh-25，PDF p.18，图 25.09]
+
+## 精读补充
+
+原书定位：[PDF p.18／印刷页 260／右栏图、左栏正文／图 25.09](../../../02-sources/original-markdown/chapter-25.md#pdf-p-18)。
+
+**图注与正文。** 图注给泰格《字母》版式与 1926 年，左栏区分舞者梅尔诺娃的表演、诗歌朗读和泰格用照片做每字一页的版式。书中称文字与照片结合为版饰图像，不是一套纯字模。
+
+**图面、比较与可知范围。** 页右的 K 与粗线框连成几何形，舞者照片和它同处一页但未被化成同一笔画。能比较身体姿势与字母轮廓，不能拿这一页推出全套照片姿势或摄影署名。
+
+**证据边界。** 图注、正文与图面来自同一底本；新增观察及比较不等同于独立互证或正式关系。[证据账](../../quality/evidence/works/teige-alphabet-layout-fig-25-09.md)。
 
 ## 历史意义
 

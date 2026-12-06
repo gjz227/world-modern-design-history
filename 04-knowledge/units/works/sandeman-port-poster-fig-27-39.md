@@ -10,12 +10,12 @@ sources:
       chapter_id: "27"
       source_file: "02-sources/original-markdown/chapter-27.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The pictured 1928 Sandeman poster is a commercial graphic in the Portuguese sect
 **收录边界：** 这一条目指 桑德曼波特酒海报 的图示对象，不合并同名的品牌、组织或其他实物。
 
 - **作者与商品：** 图注标乔治·马斯沃特-布朗、1928年和桑德曼形象，类型为波特酒品牌海报。 [wdh-27，PDF p.57，图 27.39]
+
+## 精读补充
+
+原书定位：[PDF p.57／印刷页 401／左栏／图 27.39](../../../02-sources/original-markdown/chapter-27.md#pdf-p-57)。
+
+**图注与正文。** 图注标乔治·马斯奥特·布朗、1928 年，著录对象是波特酒海报。旁栏随后列葡萄牙插画和刊物，不把这些刊物的作者集体移作海报署名。
+
+**图面、比较与可知范围。** 宽檐帽、披风和一旁小杯收成单一深色剪影，底部 SANDEMAN’S 与 PORT 形成独立两层。可比较形象记忆与文字识别，不能从这一张图确认酒的配方、投放范围或商标何时定型。
+
+**证据边界。** 图注、正文与图面来自同一底本；新增观察及比较不等同于独立互证或正式关系。[证据账](../../quality/evidence/works/sandeman-port-poster-fig-27-39.md)。
 
 ## 历史意义
 

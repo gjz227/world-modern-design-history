@@ -10,12 +10,12 @@ sources:
       chapter_id: "26"
       source_file: "02-sources/original-markdown/chapter-26.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The caption attributes the ringed glass to Aino Aalto and dates it to 1932. [wdh
 **收录边界：** 这一条目指 艾诺·阿尔托螺纹玻璃 的图示对象，不合并同名的品牌、组织或其他实物。
 
 - **表面与署名：** 图注列艾诺·阿尔托、螺纹玻璃及1932年；环状表面纹样是对象识别线索。 [wdh-26，PDF p.17，图 26.12]
+
+## 精读补充
+
+原书定位：[PDF p.17／印刷页 329／左栏图／图 26.12](../../../02-sources/original-markdown/chapter-26.md#pdf-p-17)；[前页正文：PDF p.16／印刷页 328／右栏](../../../02-sources/original-markdown/chapter-26.md#pdf-p-16)。
+
+**图注与正文。** 图注给艾诺·阿尔托、螺纹玻璃、1932 年。前页说明竞赛入选作品是一组不同器形，并称器表由阶梯状螺纹构成；本页旁文还引出后来的萨沃伊花瓶，不能用后者的波浪轮廓替代本图。
+
+**图面、比较与可知范围。** 图示杯体由较宽开口向底部收窄，外侧有连续的水平凸纹。可比较表面节奏与器壁轮廓，不由照片确认模具、原始色号、全组尺寸或能否堆叠。
+
+**证据边界。** 图注、正文与图面来自同一底本；新增观察及比较不等同于独立互证或正式关系。[证据账](../../quality/evidence/works/aino-aalto-glass-fig-26-12.md)。
 
 ## 历史意义
 

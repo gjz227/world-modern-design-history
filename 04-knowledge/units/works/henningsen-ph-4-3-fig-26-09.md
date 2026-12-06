@@ -10,12 +10,12 @@ sources:
       chapter_id: "26"
       source_file: "02-sources/original-markdown/chapter-26.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The caption identifies the pictured PH 4-3 table lamp with a 1927 date. [wdh-26�
 **收录边界：** 这一条目指 亨宁森 PH 4-3 台灯 的图示对象，不合并同名的品牌、组织或其他实物。
 
 - **部件与光：** 图注列亨宁森 PH 4-3 台灯及1927年。可从多层罩体与光源遮挡的关系理解造型。 [wdh-26，PDF p.11，图 26.09]
+
+## 精读补充
+
+原书定位：[PDF p.11／印刷页 323／左栏图／图 26.09](../../../02-sources/original-markdown/chapter-26.md#pdf-p-11)；[前页正文：PDF p.10／印刷页 322／右栏](../../../02-sources/original-markdown/chapter-26.md#pdf-p-10)。
+
+**图注与正文。** 图注称此件为 1927 年 PH 4-3 系列台灯。前页讲 PH 系列用多层罩片控制眩光，又在提到图 26.09 时另写钢结构、透明罩与钢底座；把系列一般描述和这件的结构叙述分开。
+
+**图面、比较与可知范围。** 图中的浅色灯罩与黑色细杆、圆底形成强烈明暗对照，罩体轮廓在浅底有部分隐没。不能凭照片准确数罩片、辨材料层次或推出实测防眩效果。
+
+**证据边界。** 图注、正文与图面来自同一底本；新增观察及比较不等同于独立互证或正式关系。[证据账](../../quality/evidence/works/henningsen-ph-4-3-fig-26-09.md)。
 
 ## 历史意义
 

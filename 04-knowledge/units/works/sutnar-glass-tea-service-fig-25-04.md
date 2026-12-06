@@ -10,12 +10,12 @@ sources:
       chapter_id: "25"
       source_file: "02-sources/original-markdown/chapter-25.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The caption identifies a 1931 glass tea service by Ladislav Sutnar. [wdh-25，PD
 **收录边界：** 这一条目指 苏特纳尔玻璃茶具 的图示对象，不合并同名的品牌、组织或其他实物。
 
 - **材料与类型：** 图注记苏特纳尔玻璃茶具、1931年，及布拉格装饰艺术博物馆的图版出处。 [wdh-25，PDF p.9，图 25.04]
+
+## 精读补充
+
+原书定位：[PDF p.9／印刷页 251／左栏图、右栏正文／图 25.04](../../../02-sources/original-markdown/chapter-25.md#pdf-p-9)。
+
+**图注与正文。** 图注给苏特纳尔玻璃茶具、1931 年。右栏将其置于美丽家装商店的现代家庭用品中，并用它区分这组玻璃器皿和莫泽尔工厂的切割、雕刻与彩色玻璃。不能据此确定图示器物厂牌。
+
+**图面、比较与可知范围。** 壶的拱形把和侧出的流与较小杯具并列，容器口、把手和壶嘴的剪影容易区分。可比较成套器物如何用相近的轮廓形成整体，黑白图不足以辨颜色、配方或一套共有几件。
+
+**证据边界。** 图注、正文与图面来自同一底本；新增观察及比较不等同于独立互证或正式关系。[证据账](../../quality/evidence/works/sutnar-glass-tea-service-fig-25-04.md)。
 
 ## 历史意义
 

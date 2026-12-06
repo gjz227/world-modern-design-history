@@ -10,12 +10,12 @@ sources:
       chapter_id: "29"
       source_file: "02-sources/original-markdown/chapter-29.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The caption documents a Havana periodical cover without resolving the full bibli
 **收录边界：** 这一条目指 马萨格尔《生活》杂志哈瓦那号封面 的图示对象，不合并同名的品牌、组织或其他实物。
 
 - **同名消歧：** 图注明确马萨格尔及1928年《生活》杂志哈瓦那号的封面。 [wdh-29，PDF p.13，图 29.03]
+
+## 精读补充
+
+原书定位：[PDF p.13／印刷页 525／左栏图／图 29.03](../../../02-sources/original-markdown/chapter-29.md#pdf-p-13)；[前页正文：PDF p.12／印刷页 524／左栏](../../../02-sources/original-markdown/chapter-29.md#pdf-p-12)。
+
+**图注与正文。** 图注和前页正文均指出这是马萨格尔于 1928 年为 Life 的哈瓦那号所作封面。右图 29.04 是卡布雷拉的蒂沃利啤酒广告，两者都涉及古巴视觉文化却不是一个委托。
+
+**图面、比较与可知范围。** Life 与 HAVANA NUMBER 并列在顶部，人物扇面的图案和前景的花形分属两层，后方几何块为人物提供边界。可研究不同尺度的装饰与专题刊名共同工作，不按外观给人物身份或国籍定性。
+
+**证据边界。** 图注、正文与图面来自同一底本；新增观察及比较不等同于独立互证或正式关系。[证据账](../../quality/evidence/publications/social-havana-cover-fig-29-03.md)。
 
 ## 历史意义
 

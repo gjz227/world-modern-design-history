@@ -10,12 +10,12 @@ sources:
       chapter_id: "29"
       source_file: "02-sources/original-markdown/chapter-29.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The 1940 poster is a publicity object distinct from the film itself. [wdh-29，P
 **收录边界：** 这一条目指 《这是细节》电影海报 的图示对象，不合并同名的品牌、组织或其他实物。
 
 - **印刷物与影片：** 电影海报的对象是《这是细节》宣传图；正文把视觉海报与早期报纸广告、节目册区分。 [wdh-29，PDF p.27，图 29.07]
+
+## 精读补充
+
+原书定位：[PDF p.27／印刷页 539／右栏图、左栏正文／图 29.07](../../../02-sources/original-markdown/chapter-29.md#pdf-p-27)。
+
+**图注与正文。** 图注给海报和 1940 年，虽章名时段止于 1939 年，不能因此改图注年代。左栏提墨西哥有声电影及演员坎蒂弗拉斯，未给该海报设计者；大字演员名不能当作者署名。
+
+**图面、比较与可知范围。** CANTINFLAS 在上沿弧排，片名在底部另一段弧线上，中间圆形场景容纳多个人物，两侧留给较小工作或发行字行。可分析明星名与片名如何争取注意，不由海报孤例确定票房或发行规模。
+
+**证据边界。** 图注、正文与图面来自同一底本；新增观察及比较不等同于独立互证或正式关系。[证据账](../../quality/evidence/works/ahi-esta-el-detalle-poster.md)。
 
 ## 历史意义
 

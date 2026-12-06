@@ -10,12 +10,12 @@ sources:
       chapter_id: "27"
       source_file: "02-sources/original-markdown/chapter-27.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The 1938 caption documents the adjustable bookshelf without establishing its dim
 **收录边界：** 这一条目指 阿尔比尼可伸缩书架 的图示对象，不合并同名的品牌、组织或其他实物。
 
 - **机制与空间：** 1938年图示可伸缩书架，正文说它兼为隔断，玻璃层板由竖向框架系统支撑。 [wdh-27，PDF p.20，图 27.10]
+
+## 精读补充
+
+原书定位：[PDF p.20／印刷页 364／左栏图、右栏正文／图 27.10](../../../02-sources/original-markdown/chapter-27.md#pdf-p-20)。
+
+**图注与正文。** 图注标 1938 年，正文给概念设计 1938–1940 年，并把它写为书架与空间隔断两用；还列安全玻璃隔板、钢索和 V 形木框，不把年段视为图注日期错误。
+
+**图面、比较与可知范围。** 画面中的深色 V 形斜杆和竖向细线贯穿多片水平隔板，透空处让背后空间仍可见。可读稳定边界与层板的视觉分离，但不能从静照确认调整动作或承重上限。
+
+**证据边界。** 图注、正文与图面来自同一底本；新增观察及比较不等同于独立互证或正式关系。[证据账](../../quality/evidence/works/albini-adjustable-bookshelf-fig-27-10.md)。
 
 ## 历史意义
 

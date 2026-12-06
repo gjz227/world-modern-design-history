@@ -10,12 +10,12 @@ sources:
       chapter_id: "24"
       source_file: "02-sources/original-markdown/chapter-24.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The 1928 caption identifies an advertisement for Giso lamps, not the luminaire i
 **收录边界：** 这一条目指 Giso 灯具海报 的图示对象，不合并同名的品牌、组织或其他实物。
 
 - **品牌与媒介：** 同页正文介绍以 Giso 作商品名的灯具及批量生产；卡片对象是广告图而非灯具本身。 [wdh-24，PDF p.9，图 24.05]
+
+## 精读补充
+
+原书定位：[PDF p.9／印刷页 179／右栏／图 24.05](../../../02-sources/original-markdown/chapter-24.md#pdf-p-9)。
+
+**图注与正文。** 图注把海报标为 1928 年，正文则把新灯具系列投产放在 1926 年，说明企业以 Giso 销售，并以部件标准化供应多种灯。广告日期不是灯具系列的起点。
+
+**图面、比较与可知范围。** GISO 字母与灯具轮廓相重叠，两个明亮圆形沿纵向深色块排列，底端另有厂商信息。版面将发光面和品牌结合，但无从读出部件尺寸、接线或光照表现。
+
+**证据边界。** 图注、正文与图面来自同一底本；新增观察及比较不等同于独立互证或正式关系。[证据账](../../quality/evidence/works/giso-lamp-advertisement-fig-24-05.md)。
 
 ## 历史意义
 

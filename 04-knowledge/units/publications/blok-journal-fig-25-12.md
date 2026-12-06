@@ -10,12 +10,12 @@ sources:
       chapter_id: "25"
       source_file: "02-sources/original-markdown/chapter-25.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The reproduced cover and spread identify an illustrated issue, not the journal�
 **收录边界：** 这一条目指 《方块》1924 年图示刊本 的图示对象，不合并同名的品牌、组织或其他实物。
 
 - **版次与构成：** 图版同时呈现刊封和展开页，标1924年；所在段落从粗黑字母和排版讨论构成。 [wdh-25，PDF p.28，图 25.12]
+
+## 精读补充
+
+原书定位：[PDF p.28／印刷页 270／跨栏图、左栏正文／图 25.12](../../../02-sources/original-markdown/chapter-25.md#pdf-p-28)。
+
+**图注与正文。** 图注明确《方块》杂志封面和内容展开，1924 年。正文提到厚重黑卷标将文本分区并与图片相间，还提到协会分化与第 6–7 期宣言；不能把后者的内容默认贴给图示跨页。
+
+**图面、比较与可知范围。** 并置的版面包含黑条、机械形图、乐谱和大小不同的图像块。跨页足以说明刊物借图文区块建立节奏，但不足以确定每块作者、整刊页序或印刷工艺。
+
+**证据边界。** 图注、正文与图面来自同一底本；新增观察及比较不等同于独立互证或正式关系。[证据账](../../quality/evidence/publications/blok-journal-fig-25-12.md)。
 
 ## 历史意义
 
