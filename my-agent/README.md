@@ -40,7 +40,3 @@ node --test my-agent/adapter.test.cjs
 改规则先改 `type-profile.json`，改路由规则用 `adapter.js`。如需重新生成 HTML，在仓库根目录运行 `python my-agent/build-html.py`，再运行测试。不要手改生成页来绕过契约。
 
 此目录是可运行的第一步工具与 Agent 指令，不是已部署的聊天服务或能自动读章节的流水线。
-
-## 交互知识图谱
-
-[打开图谱说明／下载 HTML](graph/README.md)。基于仓库中既有 37 章、149 张草稿的章节导航。不替代第 3 步的章节输入，也不是正式关系图谱验收。
