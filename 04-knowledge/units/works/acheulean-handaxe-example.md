@@ -4,61 +4,61 @@ name_en: "Acheulean handaxe, fig. 1.02"
 type: work
 sources:
   - citation: "《世界设计史》第一卷，第 1 章〈史前时代〉"
-    location: "PDF p.5，图 1.02"
+    location: "PDF pp.4–6（印刷页 034–036），图 1.02"
     evidence_ref:
       doc_id: "wdh-01"
       chapter_id: "01"
       source_file: "02-sources/original-markdown/chapter-01.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 4
+version: 5
 ---
 
 ## 描述
 
-图 1.02 所示石制手斧，是本章阐述阿舍利工具形制的例证。 [wdh-01，PDF p.5]
+图 1.02 所示的阿舍利手斧，原书图注把它断在公元前 50 万至 30 万年。底本用这件石器说明阿舍利工具的形制，但没有给出它的出土点、尺寸或使用痕迹。
 
-The stone handaxe in figure 1.02 illustrates an Acheulean tool form. [wdh-01，PDF p.5]
+The Acheulean handaxe reproduced in fig. 1.02 is dated by the book's caption to 500,000–300,000 BCE. The book uses it to illustrate Acheulean tool form, but gives no findspot, dimensions, or use-wear evidence for this example.
 
 ## 核心内容
 
-- **形制与边界：** 图中对象是所示阿舍利手斧。正文的象征或展示解释是针对用途的解释性主张，并非由此图直接证明。 [wdh-01，PDF p.5，图 1.02]
-
-- **图示范围：** 书中将此手斧约断为公元前50万至30万年；识别媒介为石器。 [wdh-01，PDF p.5，图 1.02]
+| 对象属性 | 内容与依据 |
+|---|---|
+| 器形与图版 | 图版并列呈现较宽的轮廓视角和狭窄侧向视角。从对照可以区分平面轮廓与厚度；不能从照片猜尺寸，也不把四个视图当成四件可区分的藏品。[图 1.02](../../../02-sources/original-markdown/chapter-01.md#pdf-p-5) |
+| 类型语境 | 原书在 Mode 2 下区分心形、锥形、卵形手斧，并把“两面器”解释为阿舍利石器的制形特征；图注没有把这一件指派给某个明确子型，也没有说明具体石种。[原书正文](../../../02-sources/original-markdown/chapter-01.md#pdf-p-4) |
+| 用途与争议 | 正文并置实际用途推测与科恩、米森的象征／展示解释。对称性是可观察的特征；展示是需要另证的解释，不是这件手斧的已知用途。[原书正文](../../../02-sources/original-markdown/chapter-01.md#pdf-p-4) · [续页](../../../02-sources/original-markdown/chapter-01.md#pdf-p-6) |
 
 ## 历史意义
 
-把轮廓和加工痕迹作为设计史材料，先与磨制绿岩斧区分加工传统，不把形状直接读成仪式意图。（基于上述底本的分析，不作独立事实证据。）
+同一器物可按外观、制造传统和所处情境被解释，三者证据不是同一回事。图版能约束形制判断，出土语境或微痕才有机会区分实际使用、展示或两者并存。
 
 ## 比较与研究问题
 
-若要判断切割或展示，需找使用痕迹与出土组合，不靠外观独断。
+与兰代尔派克绿岩斧比较，先比较材料、表面处理和所给来源信息，再问两者是否有可比功能。不从轮廓相似倒推同一技术谱系。
 
 ## 在层级体系中的位置
 
-暂经由原书第 01 章导航；不把章节作为学术主题挂载。
+用可回到原书图版的个案，区分看得见的形态、图注所给的身份和年代，以及须由其他材料支持的解释。 本章是阅读导航，尚不作为正式主题。
 
 ## 相关知识元
 
 本次未批准正式关系。
 
-- **比较阅读，非正式关系：** [兰代尔派克绿岩斧](langdale-greenstone-axe.md)。依本卡的历史意义与研究问题比较，不作谱系推断。
+- **比较阅读，非正式关系：** [兰代尔派克绿岩斧](langdale-greenstone-axe.md)。按上文指定的比较维度阅读，不作谱系推断。
 - [第 01 章知识元分析](../../../chapters/01.md#知识元分析)
 
 ## 验证状态
 
-- 已登记原书片段与源文件目录。扫描页已转换并归档，当前可打开[底本图文 Markdown](../../../02-sources/original-markdown/chapter-01.md#pdf-p-5)回查。
-- 提炼依据含扫描识别文本；未把未校引语、外部来源或验证日期写成已有事实。此处未填写 `last_verified`、`review_due`，不宣称通过正式字段门禁。
-- [逐条证据与定位](../../quality/evidence/works/acheulean-handaxe-example.md)
+- 2026-12-06：已对照原扫描的相关图版、图注和正文，核实下列证据账所列陈述。原书图注、原书叙述和照片观察分开；比较和问题不算已验证结论。
+- 全部证据来自同一底本，未做独立外部核验；保留原库的草稿元数据，不把此轮局部支持判读当作整卡状态派生或系统验收。
+前次图注对象核对保留在[全书抽核表](../../quality/figure-review-ch01-37.md)。
 
-新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
+[回查原书](../../../02-sources/original-markdown/chapter-01.md#pdf-p-5) · [逐条证据](../../quality/evidence/works/acheulean-handaxe-example.md)
 
 ## 参考文献
 
-1. 《世界设计史》第一卷，第 1 章〈史前时代〉，PDF p.5，图 1.02。[底本登记](../../../02-sources/registry.md)
-
-**原图局部核对：**已对照 PDF p.5、图 1.02 的图注；复核仅覆盖该条，不代表整卡或独立来源已验证。[见原图复核表](../../quality/figure-review-ch01-37.md)。
+1. 《世界设计史》第一卷，第 1 章〈史前时代〉，PDF pp.4–6（印刷页 034–036），图 1.02。[底本登记](../../../02-sources/registry.md)

@@ -1,11 +1,12 @@
 # 图 1.02 所示阿舍利手斧（Acheulean handaxe, fig. 1.02）：证据账
 
-本次登记了页、摘要和断言；逐字引语留空。单源，不视为已通过审定。
+2026-12-06 按原扫描核对。短引按阅读顺序合并换行与排版空格；没有将图像观察或研究问题写成引文。同书各页同属 `book_wdh`，非独立互证。
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-acheulean-handaxe-example-001 | acheulean-handaxe-example | claim-acheulean-handaxe-example-01 · 对象辨识 | wdh-01 | PDF p.5，图 1.02 | 阿舍利手斧 | entity_identity_only | book_wdh | |
-| evd-acheulean-handaxe-example-002 | acheulean-handaxe-example | claim-acheulean-handaxe-example-02 · 形制与边界 | wdh-01 | PDF p.5，图 1.02 | | source_claim | book_wdh | |
+| evd-acheulean-handaxe-example-001 | acheulean-handaxe-example | claim-acheulean-handaxe-example-01 · 对象与年代 | wdh-01 | PDF p.5／035，图 1.02 图注 | 阿舍利手斧，公元前500,000至公元前300,000年间。 | source_claim | book_wdh | |
+| evd-acheulean-handaxe-example-002 | acheulean-handaxe-example | claim-acheulean-handaxe-example-02 · 用途解释的证据边界 | wdh-01 | PDF p.4／034 右栏末段，p.6／036 左栏续段 | 阿舍利工具的用途只是一种推测 | source_claim | book_wdh | |
+| evd-acheulean-handaxe-example-003 | acheulean-handaxe-example | claim-acheulean-handaxe-example-03 · 类型语境 | wdh-01 | PDF p.4／034 右栏，Mode 2 段 | 心形、锥形、卵形等形状划分的几种类型的手斧 | source_claim | book_wdh | |
 
 [对应知识卡](../../../units/works/acheulean-handaxe-example.md) · [断言登记](../../claims-ch01-07.md)
 
