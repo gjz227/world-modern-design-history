@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -30,6 +30,10 @@ The chapter treats Egyptian hieroglyphs as a writing system and distinguishes th
 
 - **定义和边界：** 本页左栏把埃及象形文字列为书写系统并给出希腊来源称 hieroglyphs；右栏另谈卷轴使用的祭祀体和后来更便于实用的世俗体，三者不写成仅有字号区别。 [PDF p.9／印刷页 049／左栏文字系统段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-9)。
 - **原书用法：** 教材以建筑上的刻写和卷轴上的书写分别组织叙述，指出部分符号可表音，同时保留象形线索。这里不从其简述推出已经完备的符号分类。 [PDF p.9／印刷页 049／左栏文字系统段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-9)。
+
+### 再读细化
+
+- **断代原字待校：** 扫描的最晚刻写句写作公元前 394 年，同句却又称它远晚于埃及沦为罗马殖民地。这里登记底本句内时间冲突，不将其改写为另一纪年，也不把这句话用于确定象形文字最后使用时间。 [原书 PDF p.9／印刷页 049／左栏文字系统段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-9) · [evd-egyptian-hieroglyphs-003](../../quality/evidence/terms/egyptian-hieroglyphs.md#evd-egyptian-hieroglyphs-003)
 
 ## 历史意义
 

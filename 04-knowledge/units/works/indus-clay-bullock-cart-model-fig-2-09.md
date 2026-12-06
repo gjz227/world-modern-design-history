@@ -13,7 +13,7 @@ created: 2026-12-06
 updated: 2026-12-06
 consensus: tentative
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -29,6 +29,10 @@ Fig. 2.09 reproduces a clay model of a bullock cart, not a surviving wooden cart
 | [PDF p.13／053 跨栏，图 2.09](../../../02-sources/original-markdown/chapter-02.md#pdf-p-13) | 图注归于摩亨佐达罗，约前 2400 年；年代用于该模型的定位，不等于木轮车首次出现的时间。 |
 | [PDF p.13／053 右栏，模型段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-13) | 原书从不同模型区分人坐和载物的空间。该图的轮、车和动物轮廓可观察，但不能从模型计算原车载重和尺度。 |
 | [PDF p.13／053 右栏，模型段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-13) | 原书将赤褐色小模型作为认识木轮车的间接材料；卡片明确图中媒介是黏土，不能替真实车辆认定木材或制作工艺。 |
+
+### 再读细化
+
+- **车型类型与图面证据等级：** 底本从多种模型比较乘用／载物空间；这张照片能以模型身份记录轮、车体与动物，但暗部遮蔽多个细节，不能单靠它断定这件属于哪一载物亚型。 [原书 PDF p.13／印刷页 053／右栏模型段、图 2.09](../../../02-sources/original-markdown/chapter-02.md#pdf-p-13) · [evd-indus-clay-bullock-cart-model-fig-2-09-004](../../quality/evidence/works/indus-clay-bullock-cart-model-fig-2-09.md#evd-indus-clay-bullock-cart-model-fig-2-09-004)
 
 ## 历史意义
 

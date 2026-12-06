@@ -13,7 +13,7 @@ created: 2026-12-06
 updated: 2026-12-06
 consensus: tentative
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 定义
@@ -28,6 +28,10 @@ Linear A is treated as a distinct writing form in the book's Aegean account and 
 |---|---|
 | [PDF p.12／052 左栏，克里特文字段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-12) | 原书把线形文字 A 与约前 1700–1550 年的使用区间连在一起，指本书年表而非由本文独立重新断代。 |
 | [PDF p.12／052 左栏，克里特文字段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-12) | 底本按先后介绍 A 与 B；先后不等于两者可按同一语言逐字替换，也不等于已证实相同使用范围。 |
+
+### 再读细化
+
+- **象形阶段的载体不直接继承：** 段落先讲较早象形记号曾用于印章、泥板，后讲线形 A 的使用区间和音节文字叙述。不得把前句所有载体无差别填给 A；右栏印度河印模也不是 A 的例字。 [原书 PDF p.12／印刷页 052／左栏克里特文字段、同页图 2.08](../../../02-sources/original-markdown/chapter-02.md#pdf-p-12) · [evd-linear-a-003](../../quality/evidence/terms/linear-a.md#evd-linear-a-003)
 
 ## 历史意义
 

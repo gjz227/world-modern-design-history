@@ -13,7 +13,7 @@ created: 2026-12-06
 updated: 2026-12-06
 consensus: tentative
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -28,6 +28,10 @@ This entry covers the Greek relief reproduced in fig. 2.05, not a surviving vess
 |---|---|
 | [PDF p.7／047 左栏，图 2.05](../../../02-sources/original-markdown/chapter-02.md#pdf-p-7) | 图注指明媒介和地理归属，并标为前 400 年；年代属于此图示个案，不是船型起源的年代。 |
 | [PDF p.7／047 左栏，图 2.05](../../../02-sources/original-markdown/chapter-02.md#pdf-p-7) | 这是图注对题材的指认；照片可观察反复排列的长线与人物形态，不根据浮雕补绘看不见的部分，也不推断具体航行史。 |
+
+### 再读细化
+
+- **雅典图例与腓尼基正文对象错位：** 图注点名雅典、希腊，并定为浅浮雕；正文却把图号嵌在腓尼基船舶论述里。图像可用来理解教材所比较的船型，不把这件浮雕改为腓尼基器物，也不凭图补出被表现船舶的构造。 [原书 PDF p.7／印刷页 047／左栏图 2.05 图注与右栏船舶段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-7) · [evd-attic-trireme-relief-fig-2-05-003](../../quality/evidence/works/attic-trireme-relief-fig-2-05.md#evd-attic-trireme-relief-fig-2-05-003)
 
 ## 历史意义
 

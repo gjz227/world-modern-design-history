@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 5
+version: 6
 ---
 
 ## 描述
@@ -31,6 +31,11 @@ Fig. 2.06 reproduces the limestone sarcophagus of Ahiram of Byblos. Its caption 
 | [PDF p.8／048 通栏，图 2.06 图注](../../../02-sources/original-markdown/chapter-02.md#pdf-p-8) | 图注确认材质和铭文字体归属；照片可见棺盖、边带与浮雕，不能用这张照片校读每一个字。 |
 | [PDF p.8／048 通栏，图 2.06 图注](../../../02-sources/original-markdown/chapter-02.md#pdf-p-8) | 原书图注给公元前 10 世纪，保留为图注断代。 |
 | [PDF p.8／048 左栏，腓尼基字母段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-8) | 同页正文把所说铭文追溯到公元前 11 世纪，未清楚解释与图注年代是否采用不同对象或断代。两说并列待证，不把差别归咎于 OCR。 |
+
+### 再读细化
+
+- **从装饰分区到铭文可读性的限度：** 照片可分辨突出的棺盖、上部连续边带和侧壁人物浮雕；图注说有腓尼基铭文。照片中能划定装饰分区，不等于能定位全部文字或从浮雕读出人名。 [原书 PDF p.8／印刷页 048／图 2.06 图面](../../../02-sources/original-markdown/chapter-02.md#pdf-p-8) · [evd-ahiram-sarcophagus-fig-2-06-004](../../quality/evidence/works/ahiram-sarcophagus-fig-2-06.md#evd-ahiram-sarcophagus-fig-2-06-004)
+- **石棺单件与字母流传论证：** 教材以石棺举早期铭文，随即另述字母流传，并把可能关联婆罗米的说法明确留作争议。单件图和这段综述不能当成已经核准的两方传承证据。 [原书 PDF p.8／印刷页 048／左栏腓尼基文字段及右栏承接句](../../../02-sources/original-markdown/chapter-02.md#pdf-p-8) · [evd-ahiram-sarcophagus-fig-2-06-005](../../quality/evidence/works/ahiram-sarcophagus-fig-2-06.md#evd-ahiram-sarcophagus-fig-2-06-005)
 
 ## 历史意义
 

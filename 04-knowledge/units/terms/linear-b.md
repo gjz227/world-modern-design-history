@@ -13,7 +13,7 @@ created: 2026-12-06
 updated: 2026-12-06
 consensus: tentative
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 定义
@@ -28,6 +28,10 @@ Linear B is listed after Linear A in the Aegean account; the book uses tablet fi
 |---|---|
 | [PDF p.12／052 左栏，克里特文字段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-12) | 底本把这一年代和线形文字 B 的出现联系；不是每枚 B 泥板的年代。 |
 | [PDF p.12／052 左栏，克里特文字段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-12) | 原书把泥板例与克诺索斯附近和希腊大陆的发现相连，不用这个段落代替语文学释读。 |
+
+### 再读细化
+
+- **发现地与解读史必须分开：** 教材给 B 的泥板发现地和出现时段，不是对所有 B 泥板内容的释读；同一段总称克里特文字未破译，语句范围不清，本卡不把该总称当作 B 的当前破译状态。 [原书 PDF p.12／印刷页 052／左栏克里特文字段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-12) · [evd-linear-b-003](../../quality/evidence/terms/linear-b.md#evd-linear-b-003)
 
 ## 历史意义
 

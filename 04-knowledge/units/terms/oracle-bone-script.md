@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 5
+version: 6
 ---
 
 ## 定义
@@ -31,6 +31,10 @@ Oracle bone script here refers to writing incised on bone or turtle shell. Fig. 
 | [PDF p.16／056 右栏，甲骨与金文段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-16) | 按本段的载体区分甲骨文与青铜器上的金文；不能把区别简化为两个彼此无关的语系。 |
 | [PDF p.17／057 左栏，图 2.11](../../../02-sources/original-markdown/chapter-02.md#pdf-p-17) | 图注用于身份指认；照片可见刻写符号聚在特定区域并有多处分缝，不以图片决定每条纹是占卜裂痕、破损还是接缝。 |
 | [PDF p.16／056 右栏，甲骨占卜段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-16) | 原书借卜辞说明时间和政务记录等研究价值；所选文字段未释读图 2.11 的具体卜辞。 |
+
+### 再读细化
+
+- **示图、史料用途与后世书写媒介：** 图 2.11 提供商代甲骨实例；p.16 用王室谱系说明卜辞史料价值，但没有把该照片指定成王室谱系。p.17 木条竹简、帛及毛笔说明其他记录媒介，不当成图 2.11 的书写工具。 [原书 PDF p.17／印刷页 057／左栏图 2.11、右栏中国汉字；参 p.16 卜辞段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-17) · [evd-oracle-bone-script-004](../../quality/evidence/terms/oracle-bone-script.md#evd-oracle-bone-script-004)
 
 ## 历史意义
 

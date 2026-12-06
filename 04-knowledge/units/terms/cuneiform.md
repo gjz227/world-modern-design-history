@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 5
+version: 6
 ---
 
 ## 定义
@@ -31,6 +31,11 @@ Cuneiform is a writing system identified by wedge-shaped signs. The book relates
 | [PDF p.4／044 左栏，字形段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-4) | 原书从象形来源讲到字形抽象化；不要把图 2.02 上的字形当作最初阶段。 |
 | [PDF p.4／044 左栏末，书写载体段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-4) | 工具、湿黏土与字形是不同分析层面；这里证实底本所述载体和刻写工具，不从照片还原每笔书写顺序。 |
 | [PDF p.4／044 右栏首段，泥板记录](../../../02-sources/original-markdown/chapter-02.md#pdf-p-4) | 底本把商业与行政列为重要用途，也提到练习等其他用途，不把泥板限定为账本。 |
+
+### 再读细化
+
+- **字形、语言与工具三层：** 教材一处用楔形外观解释名称，另一处区分刻写文字和压印标识的作用。图 2.02 同一书写体系记录两种语言，恰可对照：楔形是字形线索，双语是语言线索，湿黏土本身并不能决定两者。 [原书 PDF p.4／印刷页 044／左栏字形段、右栏相邻印章段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-4) · [evd-cuneiform-004](../../quality/evidence/terms/cuneiform.md#evd-cuneiform-004)
+- **抄写实践的使用面：** 同页区分商业／行政记录、学校单词练习，并提到后来的书信、刻印和仪式用法；这些是类型层的陈述，不是对图 2.02 内容的译读。 [原书 PDF p.4／印刷页 044／右栏首段，泥板文书](../../../02-sources/original-markdown/chapter-02.md#pdf-p-4) · [evd-cuneiform-005](../../quality/evidence/terms/cuneiform.md#evd-cuneiform-005)
 
 ## 历史意义
 

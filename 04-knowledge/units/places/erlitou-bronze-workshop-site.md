@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -30,6 +30,10 @@ The book locates a bronze-production workshop at the Erlitou site; the Shang ves
 
 - **名称和地点边界：** 教材在二里头遗址谈到考古发现的青铜工坊，并以其说明有现场铸造。此卡只收地点语境，不把工坊当有明确组织沿革的机构。 [PDF p.15／印刷页 055／左栏二里头青铜工坊段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-15)。
 - **现场证据与周边图例：** 同页区分二里头与后续二里岗文化；右栏的图 2.10 图注明写商朝青铜方鼎，不作为二里头工坊实物或现场照片。 [PDF p.15／印刷页 055／左栏二里头青铜工坊段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-15)。
+
+### 再读细化
+
+- **现场发现与区域历史解释分层：** 教材以发现青铜工坊支持现场生产，而用极有可能限定范铸方法；p.14 引述的城市布局是更大范围的遗址描述。章末艾兰论文仅记为溯源线索，未核论文，不把城市范围、铸法归因或在地生产扩写为每件器物身世。 [原书 PDF p.15／印刷页 055／左栏工坊段，参 p.14 中国段末及 p.19 文献综述](../../../02-sources/original-markdown/chapter-02.md#pdf-p-15) · [evd-erlitou-bronze-workshop-site-003](../../quality/evidence/places/erlitou-bronze-workshop-site.md#evd-erlitou-bronze-workshop-site-003)
 
 ## 历史意义
 

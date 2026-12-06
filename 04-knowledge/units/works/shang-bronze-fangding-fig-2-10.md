@@ -13,7 +13,7 @@ created: 2026-12-06
 updated: 2026-12-06
 consensus: tentative
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -29,6 +29,10 @@ Fig. 2.10 presents a Shang bronze fangding dated by the caption to the sixteenth
 | [PDF p.15／055 右栏，图 2.10](../../../02-sources/original-markdown/chapter-02.md#pdf-p-15) | 原书图注确认青铜、方鼎和商代，断为前 16 世纪；不从章内其他青铜器推断该件作坊。 |
 | [PDF p.15／055 右栏，鼎的器型段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-15) | 正文将方鼎与圆腹三足的形式区分。照片能检查方体和耳，某些足被透视遮挡时以正文的类型描述为准。 |
 | [PDF p.15／055 右栏，鼎的纹样段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-15) | 这是对鼎类装饰的概括；不把这段列出的每种纹饰硬指认在图 2.10 上，也不据纹样断定该件祭祀对象。 |
+
+### 再读细化
+
+- **可见形制与纹饰命名的证据不同：** 图中可辨方形器身、双耳以及腿部和装饰带；正文用方腹四足区分器型，并保留兽面所用词可能晚出的疑问。可见纹饰不等于能断定原名、用途、器主或祭祀对象。 [原书 PDF p.15／印刷页 055／右栏鼎段、图 2.10](../../../02-sources/original-markdown/chapter-02.md#pdf-p-15) · [evd-shang-bronze-fangding-fig-2-10-004](../../quality/evidence/works/shang-bronze-fangding-fig-2-10.md#evd-shang-bronze-fangding-fig-2-10-004)
 
 ## 历史意义
 

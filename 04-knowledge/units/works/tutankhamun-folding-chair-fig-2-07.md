@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 5
+version: 6
 ---
 
 ## 描述
@@ -31,6 +31,10 @@ The folding chair in fig. 2.07 was found in Tutankhamun's tomb. The book uses it
 | [PDF p.11／051 左栏，图 2.07 图注](../../../02-sources/original-markdown/chapter-02.md#pdf-p-11) | 图注明确墓葬归属，年代印为前 1333–1323 年；不把墓葬语境扩张为所有埃及人的生活条件。 |
 | [PDF p.10／050 右栏，折椅段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-10) | 底本说明交叉框架的折合结构；图可观察交叉腿和弧形座面，不能据此估计尺寸、承重或各部件材种。 |
 | [PDF p.10／050 右栏，折椅段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-10) | 便携是正文明确提及的设计性质；军旅空间是正文的可能用途解释，不是对这件墓葬椅实用经历的证明。 |
+
+### 再读细化
+
+- **椅、床与王座的对象分界：** 图注确认照片对象是墓中折叠椅，p.10 同一节却先讲折椅又写折叠床，并另有王座。图中可见交叉架与弧形座面；床的空间描述及王座的描绘，不能写为此椅的形制。 [原书 PDF p.11／印刷页 051／左栏图 2.07；对读 p.10 右栏](../../../02-sources/original-markdown/chapter-02.md#pdf-p-11) · [evd-tutankhamun-folding-chair-fig-2-07-004](../../quality/evidence/works/tutankhamun-folding-chair-fig-2-07.md#evd-tutankhamun-folding-chair-fig-2-07-004)
 
 ## 历史意义
 

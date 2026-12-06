@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -30,6 +30,10 @@ Papyrus is the plant-derived writing support in the chapter’s discussion of Eg
 
 - **定义和边界：** 原书以纸莎草植物命名纸莎草纸，并将这种柔性载体与前述泥板相对举。这里定义的是书写材料，不是同名植物本身或某件传世卷轴。 [PDF p.9／印刷页 049／右栏纸莎草纸段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-9)。
 - **原书用法：** 本页在说明植物薄条黏合后，接着举卷轴，以及文字与绘图在卷轴上并置；它又以不同抄本说明《死亡之书》并非只有一版。 [PDF p.9／印刷页 049／右栏纸莎草纸段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-9)。
+
+### 再读细化
+
+- **载体、卷轴及抄本分工：** 教材分别写到植物条带黏合、卷轴载体及若干《死亡之书》抄本中抄写员和绘图者的分工。这是材料、物理载体形态、文本和个别抄本四个著录层级；正文不识别具体委托者或传世抄本。 [原书 PDF p.9／印刷页 049／右栏纸莎草纸与《死亡之书》段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-9) · [evd-egyptian-papyrus-writing-support-003](../../quality/evidence/terms/egyptian-papyrus-writing-support.md#evd-egyptian-papyrus-writing-support-003)
 
 ## 历史意义
 

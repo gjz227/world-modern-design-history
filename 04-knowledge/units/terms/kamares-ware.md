@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -30,6 +30,10 @@ Kamares Ware denotes a Cretan ceramic group named after a find context, not the 
 
 - **定义和边界：** 正文以克里特同名洞穴说明陶器类名，并说其他克里特地区也见类似碎片。不把发现地写作每件的制作地。 [PDF p.11／印刷页 051／右栏爱琴海文明段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-11)。
 - **原书用法：** 原文把约公元前 2000 年已有的器型和大胆、抽象的用色形式放在同一段。该页左栏图 2.07 是埃及折叠椅，不能当作这种陶器的插图。 [PDF p.11／印刷页 051／右栏爱琴海文明段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-11)。
+
+### 再读细化
+
+- **作品材料和纹样原型的限定：** 同一段先用滑石丰收者容器举石质礼器，再转入卡马瑞斯陶器。石料不能因相邻段落而转入卡马瑞斯陶器的材料字段；教材的动植物原型说仍是推测。 [原书 PDF p.11／印刷页 051／右栏卡马瑞斯陶器段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-11) · [evd-kamares-ware-003](../../quality/evidence/terms/kamares-ware.md#evd-kamares-ware-003)
 
 ## 历史意义
 

@@ -13,7 +13,7 @@ created: 2026-12-06
 updated: 2026-12-06
 consensus: tentative
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -29,6 +29,10 @@ The Lydian gold coin in fig. 2.04 brings metal currency and recognizable animal 
 | [PDF p.6／046 左栏，图 2.04 图注](../../../02-sources/original-markdown/chapter-02.md#pdf-p-6) | 图注标定材质、币种与前 560–546 年；单张图片只能据图讨论这一面，不可描述背面、称重或纯度。 |
 | [PDF p.5／045 右栏，货币段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-5) | 底本把图案读为对向的牛和狮。作者说组合含义不明，狮子代表克罗伊斯的说法是推测。 |
 | [PDF p.5／045 左栏，货币段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-5) | 正文讨论货币将价值和实物交换分开；未为这个币例标面值，不因断代和材质替它推定购买力。 |
+
+### 再读细化
+
+- **钱币断年和现代馆方记录：** 前 560–546 年是图示金币的断代；图版署名行列有 1926 年获赠及馆藏编号 26.59.2。馆方获得年份不等于铸年或发掘年，图版也未给出该币实测重量。 [原书 PDF p.6／印刷页 046／图 2.04 图注、版权行；对照 p.5](../../../02-sources/original-markdown/chapter-02.md#pdf-p-6) · [evd-lydian-gold-coin-fig-2-04-004](../../quality/evidence/works/lydian-gold-coin-fig-2-04.md#evd-lydian-gold-coin-fig-2-04-004)
 
 ## 历史意义
 

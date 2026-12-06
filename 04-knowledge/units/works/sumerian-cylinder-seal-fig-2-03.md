@@ -15,7 +15,7 @@ confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 5
+version: 6
 ---
 
 ## 描述
@@ -31,6 +31,10 @@ Fig. 2.03 juxtaposes a Sumerian cylinder seal and a modern impression, distingui
 | [PDF p.5／045 跨栏，图 2.03](../../../02-sources/original-markdown/chapter-02.md#pdf-p-5) | 原注给圆柱印章断代为前 2350–2150 年；同一图版上的展开印记不是这个年代的第二件古物。 |
 | [PDF p.5／045 跨栏，图 2.03](../../../02-sources/original-markdown/chapter-02.md#pdf-p-5) | 图左圆柱外形狭窄，右侧印记展开为横带；可比较印记上的人物、动物和竖列符号，但不代替铭文解读。 |
 | [PDF p.5／045 左栏上部，圆柱印模段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-5) | 底本讨论在黏土上反复留下图形及标识所有权；不等于图 2.03 的具体主人、受印物和用途均已查明。 |
+
+### 再读细化
+
+- **技术讨论、古物与现代印记三层：** 正文约前 3400 年提到圆柱印模的较早应用；原图注把这枚印章断在前 2350–2150 年，并单列现代印记。不用早期技术时间重定单件，也不把现代试印算作远古接受史证据。 [原书 PDF p.5／印刷页 045／跨栏图 2.03 图注，参 p.4–5 正文](../../../02-sources/original-markdown/chapter-02.md#pdf-p-5) · [evd-sumerian-cylinder-seal-fig-2-03-004](../../quality/evidence/works/sumerian-cylinder-seal-fig-2-03.md#evd-sumerian-cylinder-seal-fig-2-03-004)
 
 ## 历史意义
 

@@ -13,7 +13,7 @@ created: 2026-12-06
 updated: 2026-12-06
 consensus: tentative
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -29,6 +29,10 @@ Fig. 2.08 shows an Indus seal from Mohenjo-daro, with marks above an animal moti
 | [PDF p.12／052 右栏，图 2.08](../../../02-sources/original-markdown/chapter-02.md#pdf-p-12) | 图注归于摩亨佐达罗的印度河文明，并给前 2500–1700 年的范围，不据此给单件固定年。 |
 | [PDF p.13／053 左栏，印模图像段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-13) | 由底本对同类印模的说明区分动物形象与上部标记；眼前所见的角和身体不够鉴定动物物种。 |
 | [PDF p.13／053 左栏，印章标记段](../../../02-sources/original-markdown/chapter-02.md#pdf-p-13) | 底本陈述文字性质仍受限制；护身或辨别商品是文中提出的可能用途，不是这枚印模用途的考古结论。 |
+
+### 再读细化
+
+- **原页断代和用途证据分离：** 原扫描图说明确写公元前 2500–1700 年，图文转写中的前 250 缺一位。正文说同类印模用途未定；校正读数不同时解决这枚印模的用途、材质和字符释读。 [原书 PDF p.12／印刷页 052／右栏图 2.08，对照 p.13 左栏](../../../02-sources/original-markdown/chapter-02.md#pdf-p-12) · [evd-indus-seal-mohenjo-daro-fig-2-08-004](../../quality/evidence/works/indus-seal-mohenjo-daro-fig-2-08.md#evd-indus-seal-mohenjo-daro-fig-2-08-004)
 
 ## 历史意义
 

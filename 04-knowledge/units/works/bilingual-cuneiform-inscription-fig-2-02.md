@@ -13,7 +13,7 @@ created: 2026-12-06
 updated: 2026-12-06
 consensus: tentative
 evidence_status: unverified
-version: 1
+version: 2
 ---
 
 ## 描述
@@ -29,6 +29,10 @@ Fig. 2.02 shows a bilingual cuneiform inscription with tightly spaced horizontal
 | [PDF p.4／044 左栏，图 2.02](../../../02-sources/original-markdown/chapter-02.md#pdf-p-4) | 原注明确苏美尔文和阿卡德文，双语不等于由两套文字分别写成。 |
 | [PDF p.4／044 左栏，图 2.02](../../../02-sources/original-markdown/chapter-02.md#pdf-p-4) | 按图注记地理归属；照片不能确定出土单位、上下文或两语段落如何分布。 |
 | [PDF p.4／044 左栏，图 2.02](../../../02-sources/original-markdown/chapter-02.md#pdf-p-4) | 图注将该铭文放在较晚年代范围，不能因为它配在文字起源段旁，就把它当成楔形文字创制时的文物。 |
+
+### 再读细化
+
+- **图录标识与年代字段：** 图注的公元前 4–1 世纪是铭文断代；下方所列 1886 是馆方购买年份，馆藏编号为 86.11.286a。三项分栏著录，不把近代记录当古代铭刻时间，也不能凭馆藏号确证出土单位。 [原书 PDF p.4／印刷页 044／图 2.02 图注与版权行](../../../02-sources/original-markdown/chapter-02.md#pdf-p-4) · [evd-bilingual-cuneiform-inscription-fig-2-02-004](../../quality/evidence/works/bilingual-cuneiform-inscription-fig-2-02.md#evd-bilingual-cuneiform-inscription-fig-2-02-004)
 
 ## 历史意义
 
