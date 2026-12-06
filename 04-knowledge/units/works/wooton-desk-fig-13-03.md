@@ -10,12 +10,12 @@ sources:
       chapter_id: "13"
       source_file: "02-sources/original-markdown/chapter-13.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 consensus: tentative
 confidence: low
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The desk dated 1876 is documented in the chapter’s exhibition context. [wdh-13
 **对象边界：** 仅指图中 伍顿秘书办公桌，未把同类对象的属性写入本卡。
 
 - **结构与用途：** 伍顿的办公桌闭合像柜子，打开露出隔间和抽屉，用内部划分组织办公物件。 [wdh-13，PDF p.7，图 13.03]
+
+## 精读补充
+
+[回到原书：PDF p.7／印刷页 377／右栏／图 13.03](../../../02-sources/original-markdown/chapter-13.md#pdf-p-7)。
+
+**图注与正文。** 正文把伍顿公司（印第安纳波利斯）秘书办公桌放在费城百年博览会的家具讨论中，特意列出隔间、抽屉、搁架与文件柜，并把这组设施读作归档系统。图注给出 1876 年。
+
+**图面、比较与可知范围。** 图中左为打开、右为闭合的形态；打开后，侧门内外与中央区域形成不同密度的格网，闭合后则主要看见高柜式外壳。可比较『把工作分区暴露出来』与『把分区藏起来』两个动作，不能由图数清格数或认定实际归档速度。
+
+**证据边界。** 图注、正文和图面均出自同一原书，互为定位而非独立互证；本节未将比较解释升级为正式关系。[证据账](../../quality/evidence/works/wooton-desk-fig-13-03.md)。
 
 ## 历史意义
 
@@ -51,7 +61,7 @@ The desk dated 1876 is documented in the chapter’s exhibition context. [wdh-13
 
 ## 验证状态
 
-依据为原书扫描 OCR 和物理页。逐字引文与外部互证未完成；不填核验日期。
+依据为原书扫描 OCR 和物理页。原始卡片未全面核引；本次仅新增所列引文，外部互证仍未完成；不填核验日期。
 
 新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 

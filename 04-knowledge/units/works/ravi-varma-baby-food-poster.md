@@ -10,12 +10,12 @@ sources:
       chapter_id: "16"
       source_file: "02-sources/original-markdown/chapter-16.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 consensus: tentative
 confidence: low
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The caption identifies an advertisement for baby food. [wdh-16，PDF p.14，图 
 **对象边界：** 仅指图中 拉维·瓦尔玛婴儿食品海报，未把同类对象的属性写入本卡。
 
 - **商品与题材：** 图注标拉维·瓦尔玛及梅林牌婴儿食品；因此这件图像的用途是商品海报，而非独立绘画。 [wdh-16，PDF p.14，图 16.08]
+
+## 精读补充
+
+[回到原书：PDF p.14／印刷页 514／左栏／图 16.08](../../../02-sources/original-markdown/chapter-16.md#pdf-p-14)。
+
+**图注与正文。** 图注标瓦尔玛及婴儿食品海报，左栏紧接着谈到人物后的奶牛和绘画复制到商业日历的做法。这说明教材把人物画的广告转用与日历版式关联起来，不等于该图本身就是日历。
+
+**图面、比较与可知范围。** 场景人物为中心，左下有并排容器，右下另见带文字的食品包装，牛位于景深中。商品在边角嵌入画面而非占据中央；照片可用于讨论视觉层级，不足以证明具体配方、原印刷色彩或谁委托该版。
+
+**证据边界。** 图注、正文和图面均出自同一原书，互为定位而非独立互证；本节未将比较解释升级为正式关系。[证据账](../../quality/evidence/works/ravi-varma-baby-food-poster.md)。
 
 ## 历史意义
 
@@ -51,7 +61,7 @@ The caption identifies an advertisement for baby food. [wdh-16，PDF p.14，图 
 
 ## 验证状态
 
-依据为原书扫描 OCR 和物理页。逐字引文与外部互证未完成；不填核验日期。
+依据为原书扫描 OCR 和物理页。原始卡片未全面核引；本次仅新增所列引文，外部互证仍未完成；不填核验日期。
 
 新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 

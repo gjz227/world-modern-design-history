@@ -10,12 +10,12 @@ sources:
       chapter_id: "15"
       source_file: "02-sources/original-markdown/chapter-15.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 consensus: tentative
 confidence: low
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The 1905 Argentine cover is evidence of a pictured issue. [wdh-15，PDF p.9，�
 **对象边界：** 仅指图中 《面孔和面具》1905 年图示期次，未把同类对象的属性写入本卡。
 
 - **版本与载体：** 图 15.04 为1905年《面孔和面具》封面；单期印页可以观察当时的视觉取向。 [wdh-15，PDF p.9，图 15.04]
+
+## 精读补充
+
+[回到原书：PDF p.9／印刷页 479／左栏图、跨栏正文／图 15.04](../../../02-sources/original-markdown/chapter-15.md#pdf-p-9)。
+
+**图注与正文。** 左栏末与右栏开头合读：教材称其为带插图的周刊，初刊于 1898 年，载新闻、政治讽刺、文学、科学和文化等。图注 1905 年只约束图示期次；正文所列作者是刊物人员线索，不等于这一幅封面作者。
+
+**图面、比较与可知范围。** 图中人物在屋面与远处天体、云团之间构成纵深，底部另有题文，主体图像与底部短文的分工清楚。可以据此研究一图配短文的叙事方式，不能单凭原图归定它讽刺的具体政治事件。
+
+**证据边界。** 图注、正文和图面均出自同一原书，互为定位而非独立互证；本节未将比较解释升级为正式关系。[证据账](../../quality/evidence/publications/caras-y-caretas-1905-cover.md)。
 
 ## 历史意义
 
@@ -51,7 +61,7 @@ The 1905 Argentine cover is evidence of a pictured issue. [wdh-15，PDF p.9，�
 
 ## 验证状态
 
-依据为原书扫描 OCR 和物理页。逐字引文与外部互证未完成；不填核验日期。
+依据为原书扫描 OCR 和物理页。原始卡片未全面核引；本次仅新增所列引文，外部互证仍未完成；不填核验日期。
 
 新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 

@@ -10,12 +10,12 @@ sources:
       chapter_id: "16"
       source_file: "02-sources/original-markdown/chapter-16.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 consensus: tentative
 confidence: low
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The royal figure is the subject, not evidence of a royal commission. [wdh-16，P
 **对象边界：** 仅指图中 以朱拉隆功为主题的巧克力广告，未把同类对象的属性写入本卡。
 
 - **图像人物与委托：** 约1868年图版以朱拉隆功为主题；教材没有据此确认由王室下单。 [wdh-16，PDF p.21，图 16.12]
+
+## 精读补充
+
+[回到原书：PDF p.21／印刷页 521／整版／图 16.12](../../../02-sources/original-markdown/chapter-16.md#pdf-p-21)。
+
+**图注与正文。** 图注作约 1868 年；印面另有 Royaume de Siam，且人名旁并列 1853、1868。先分记题材年代和教材估年，不把画面上的数字当作广告的正式出版日期。
+
+**图面、比较与可知范围。** 顶部法文品牌 Chocolat Poulain 与宣传短句占一带，下方并置椭圆肖像、群像和纹章，再加王国与王室识别文字。这里有王室肖像供商品传播使用的证据，没有王室委托、本人代言或在暹罗发行的证据。
+
+**证据边界。** 图注、正文和图面均出自同一原书，互为定位而非独立互证；本节未将比较解释升级为正式关系。[证据账](../../quality/evidence/works/chulalongkorn-chocolate-ad.md)。
 
 ## 历史意义
 
@@ -51,7 +61,7 @@ The royal figure is the subject, not evidence of a royal commission. [wdh-16，P
 
 ## 验证状态
 
-依据为原书扫描 OCR 和物理页。逐字引文与外部互证未完成；不填核验日期。
+依据为原书扫描 OCR 和物理页。原始卡片未全面核引；本次仅新增所列引文，外部互证仍未完成；不填核验日期。
 
 新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 

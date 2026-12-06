@@ -10,12 +10,12 @@ sources:
       chapter_id: "15"
       source_file: "02-sources/original-markdown/chapter-15.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 consensus: tentative
 confidence: low
 source_count: 1
 evidence_status: unverified
-version: 3
+version: 4
 ---
 
 ## 描述
@@ -29,6 +29,16 @@ The pictured journal illustrates the connection between pictorial reporting and 
 **对象边界：** 仅指图中 《点石斋画报》，未把同类对象的属性写入本卡。
 
 - **出版媒介：** 图示《点石斋画报》封面，附近正文把照相平版印刷纳入中文图文出版条件。 [wdh-15，PDF p.19，图 15.07]
+
+## 精读补充
+
+[回到原书：PDF p.19／印刷页 489／左栏图、双栏正文／图 15.07](../../../02-sources/original-markdown/chapter-15.md#pdf-p-19)。
+
+**图注与正文。** 左栏记载 1884–1898 年每月出三期，每期八幅白描，并并列石版平版与照相平版。右栏另讲吴友如 1890 年离开后办《飞影阁画报》，后者不是《点石斋画报》的一期。
+
+**图面、比较与可知范围。** 图示封面的大字书名分列，小字署款与印章另占区域，上方另见藏书标记。封面题字、刊外收藏痕迹与内页白描是三类信息；此图不能确认某内页的印法或精确期号。
+
+**证据边界。** 图注、正文和图面均出自同一原书，互为定位而非独立互证；本节未将比较解释升级为正式关系。[证据账](../../quality/evidence/publications/dianshizhai-pictorial.md)。
 
 ## 历史意义
 
@@ -51,7 +61,7 @@ The pictured journal illustrates the connection between pictorial reporting and 
 
 ## 验证状态
 
-依据为原书扫描 OCR 和物理页。逐字引文与外部互证未完成；不填核验日期。
+依据为原书扫描 OCR 和物理页。原始卡片未全面核引；本次仅新增所列引文，外部互证仍未完成；不填核验日期。
 
 新增的历史意义、比较与问题是分析层，未并入已核断言。原章节和页／图号仍是回查入口。
 
