@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline';base-uri 'none';form-action 'none'">
+<title>世界现代设计史 · 交互知识图谱</title>
+<style>
+:root{--ink:#152833;--muted:#4b626b;--line:#d9e4e6;--sea:#235e68;--paper:#f5f9f9;--white:#fff;--root:#193b50}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font:15px/1.55 system-ui,"Microsoft YaHei",sans-serif;background:var(--paper)}a{color:#14566f}button,input,select{font:inherit}button,input,select{border:1px solid #b4c7cb;border-radius:7px;background:white;color:var(--ink);padding:.38rem .63rem}button{cursor:pointer}button:hover{border-color:#487e87;background:#f0f6f6}button:disabled{opacity:.5;cursor:default}*:focus-visible{outline:3px solid #c46d29;outline-offset:2px}
+header{background:var(--white);border-bottom:1px solid var(--line);padding:1.15rem 1.5rem .85rem}.kicker{color:var(--sea);letter-spacing:.15em;font-size:.74rem;font-weight:750}h1{margin:.12rem 0 .28rem;font-size:clamp(1.5rem,4vw,2.3rem);line-height:1.2}h2{font-size:1.25rem;margin:.25rem 0 .55rem}p{margin:.25rem 0 .7rem}.stats,.note,.legend{color:var(--muted);font-size:.86rem}.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem;margin:.75rem 0 .43rem}.toolbar input[type=search]{width:min(100%,18rem)}.toolbar select{max-width:min(100%,15rem)}.toolbar label{white-space:nowrap}.legend{display:flex;align-items:center;flex-wrap:wrap;gap:.7rem}.mark{display:inline-block;width:.75rem;height:.75rem;background:#258978;border-radius:50%;margin-right:.25rem}.dash{display:inline-block;width:1.5rem;border-top:2px dashed #6b9097;vertical-align:middle;margin-right:.25rem}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(16rem,22rem);min-height:68vh}.view{position:relative;min-width:0;border-right:1px solid var(--line)}#surface{display:block;width:100%;height:min(72vh,810px);min-height:460px;touch-action:none;background-color:#f4f8f9;background-image:radial-gradient(#cddcdf 1px,transparent 1px);background-size:18px 18px;cursor:grab}#surface.dragging{cursor:grabbing}.tools{position:absolute;bottom:12px;left:12px;display:flex;gap:.35rem}.tools button{min-width:2.6rem}.crumb{position:absolute;top:10px;left:12px;max-width:90%;background:#fff;border:1px solid var(--line);border-radius:6px;padding:3px 8px;color:var(--muted);pointer-events:none}
+aside{background:var(--white);padding:1rem 1.15rem;overflow-wrap:anywhere;max-height:min(72vh,810px);min-height:460px;overflow:auto}.pill{display:inline-block;color:#1d655d;background:#e5f2ed;border-radius:999px;padding:.15rem .54rem;font-size:.76rem;font-weight:700}.side-list{list-style:none;padding:0;margin:.45rem 0}.side-list li{margin:.3rem 0}.side-list button{width:100%;text-align:left}.links{display:flex;flex-wrap:wrap;gap:.7rem;margin:.65rem 0}.node{cursor:pointer}.node rect{stroke-width:1.3}.node:hover rect,.node:focus rect,.node.selected rect{stroke:#c06e32;stroke-width:2.5}.node:focus{outline:none}.node text{pointer-events:none}.edge{fill:none;stroke:#7c9da6;stroke-width:1.4;stroke-dasharray:5 4;opacity:.62}.edge.selected{stroke:#b86d39;stroke-width:2.5;opacity:1}.blank{fill:#4b626b}.sr-only{position:absolute;width:1px;height:1px;clip:rect(0,0,0,0);overflow:hidden}
+footer{border-top:1px solid var(--line);padding:.7rem 1.5rem;color:var(--muted);font-size:.8rem}.paging{display:flex;align-items:center;gap:.5rem;margin:.4rem 0}
+@media(max-width:760px){main{grid-template-columns:1fr}.view{border-right:0}#surface{height:56vh;min-height:360px}aside{border-top:1px solid var(--line);min-height:0;max-height:none}.toolbar select{max-width:48vw}header,footer{padding-left:.85rem;padding-right:.85rem}}
+</style></head><body>
+<header><div class="kicker">MY AGENT / 图谱导航</div><h1>世界现代设计史 · 交互知识图谱</h1>
+<p id="stats" class="stats"></p>
+<div class="toolbar">
+<label class="sr-only" for="query">搜索知识卡或章节</label><input id="query" type="search" placeholder="搜索知识卡、章节或英文标识">
+<label class="sr-only" for="chapter">跳到章节</label><select id="chapter"><option value="">全书总览</option></select>
+<label class="sr-only" for="kind">知识元类型</label><select id="kind"><option value="">全部类型</option></select>
+<label><input type="checkbox" id="edge" checked> 章节／类型导航线</label>
+<button type="button" id="reset">重置视图</button>
+</div><div class="legend"><span><i class="mark"></i>知识元草稿</span><span><i class="dash"></i>导航线，不是史实关系</span><span>拖动画布 · 滚轮缩放 · 点击节点看出处</span></div>
+</header>
+<main><section class="view" aria-label="图谱画布">
+<div class="crumb" id="crumb">全书总览</div>
+<svg id="surface" role="group" aria-label="可拖动缩放的交互图谱"><g id="scene"></g></svg>
+<div class="tools"><button type="button" id="out" aria-label="缩小">−</button><button type="button" id="in" aria-label="放大">＋</button><button type="button" id="fit">适合窗口</button></div>
+</section><aside id="detail" aria-label="节点详情"></aside></main>
+<footer>离线可交互｜原卡、证据与图文原书链接需要联网及仓库权限｜<span id="baseline"></span></footer>
+<noscript>请启用浏览器 JavaScript 以使用可交互图谱。</noscript>
+<script id="data" type="application/json">@@GRAPH_DATA@@</script>
+<script>
+'use strict';
+const d=JSON.parse(document.getElementById('data').textContent);
+const el=id=>document.getElementById(id), ns='http://www.w3.org/2000/svg';
+const chapters=new Map(d.chapters.map(c=>[c.id,c]));
+const units=new Map(d.cards.map(u=>[u.id,u]));
+const pinned='https://github.com/gjz227/world-modern-design-history/blob/'+d.snapshot+'/';
+const states={page:0,chapter:'',volume:'',type:'',query:'',selected:''};
+const groups=[{id:'v-I',label:'第一卷'},{id:'v-II',label:'第二卷'}];
+const scene=el('scene'),svg=el('surface'),detail=el('detail');
+const camera={x:0,y:0,w:1200,h:760,baseW:1200,baseH:760};
+let bounds={w:1200,h:760};
+const title=(a,text)=>{a.textContent=text;return a;};
+function add(tag,text,parent=detail,className=''){const n=document.createElement(tag);if(className)n.className=className;if(text)n.textContent=text;parent.append(n);return n}
+function option(parent,value,label){const o=add('option',label,parent);o.value=value}
+function link(label,path,parent=detail){const a=add('a',label,parent);a.href=pinned+path.split('/').map(encodeURIComponent).join('/').replace(/%23/g,'#');a.target='_blank';a.rel='noopener noreferrer';return a}
+function button(label,action,parent){const b=add('button',label,parent);b.type='button';b.addEventListener('click',action);return b}
+function sv(tag,props,parent=scene){const n=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(props))n.setAttribute(k,v);parent.append(n);return n}
+const typeColors={works:'#167a6b',publications:'#32668f',terms:'#846121',places:'#77517b'};
+const unitName=u=>u.chapters[states.chapter]?.label||u.title;
+const bucket=(id,type)=>d.cards.filter(u=>(!id||id in u.chapters)&&(!type||u.kind===type));
+const normalize=s=>s.normalize('NFKC').toLowerCase().replace(/[\s_\-–：:《》]+/g,'');
+function matches(u){
+  const hay=normalize([u.title,u.slug,d.kinds[u.kind],...Object.values(u.chapters).map(a=>a.label),
+  ...Object.keys(u.chapters).map(x=>'第'+x+'章'+chapters.get(x).title)].join(' '));
+  return states.query.trim().split(/\s+/).filter(Boolean).every(q=>hay.includes(normalize(q)));
+}
+function listItem(list,label,handler){const li=add('li','',list);return button(label,handler,li)}
+function selectVolume(id){states.volume=id;states.chapter='';states.query='';states.type='';states.page=0;states.selected='';for(const key of ['chapter','query','kind'])el(key).value='';render()}
+function selectChapter(id){states.volume='';states.chapter=id;el('chapter').value=id;states.query='';el('query').value='';states.selected='';states.page=0;render()}
+function filterType(id){states.type=id;el('kind').value=id;states.page=0;states.selected='';render()}
+function selectUnit(id,origin='graph'){states.selected=id;draw();showDetail();
+  if(origin==='keyboard')for(const node of scene.querySelectorAll('[data-node]'))if(node.getAttribute('data-node')===id){node.focus({preventScroll:true});break;}}
+const CHUNK=24;
+function visibleData(){return bucket(states.chapter,states.type).filter(matches)}
+function paginate(list){const count=Math.max(1,Math.ceil(list.length/CHUNK));states.page=Math.min(states.page,count-1);return {count,rows:list.slice(states.page*CHUNK,(states.page+1)*CHUNK)}}
+function paging(parent,n){if(n<=1)return;const group=add('div','',parent,'paging');
+  button('上一页',()=>{states.page--;states.selected='';render()},group).disabled=states.page<=0;
+  add('span',(states.page+1)+' / '+n,group);
+  button('下一页',()=>{states.page++;states.selected='';render()},group).disabled=states.page>=n-1;
+}
+function showDetail(){
+  detail.replaceChildren();
+  const u=units.get(states.selected);
+  if(u){
+    add('span',(d.kinds[u.kind]||u.kind)+' · 知识元草稿',detail,'pill');add('h2',unitName(u));
+    if(unitName(u)!==u.title)add('p',u.title,detail,'note');
+    const links=add('div','',detail,'links');link('打开知识卡',u.id,links);if(u.evidence)link('对照证据记录',u.evidence,links);
+    add('p','章节索引与出处',detail,'kicker');
+    for(const [id,assoc] of Object.entries(u.chapters)){
+      const c=chapters.get(id);
+      add('h3','第 '+id+' 章｜'+c.title);
+      const links=add('div','',detail,'links');
+      button('在图中打开章节',()=>selectChapter(id),links);link('本章图文原书',c.source,links);
+      if(assoc.pages.length){const row=add('div','',detail,'links');for(const p of assoc.pages)link('PDF 物理页 '+p,c.source+'#pdf-p-'+p,row);}
+      else add('p','页段或图号以原知识卡和证据记录为准。',detail,'note');
+    }
+    add('p','此图不把同章、相似或导航归属当成正式关系。',detail,'note');return;
+  }
+  const active=chapters.get(states.chapter);
+  if(active||states.query.trim()||states.type){
+    const found=visibleData();const pg=paginate(found);
+    add('span',found.length+' 张草稿',detail,'pill');
+    add('h2',active?'第 '+active.id+' 章｜'+active.title:states.query.trim()?'搜索结果':d.kinds[states.type]);
+    if(active){const row=add('div','',detail,'links');link('章节导读',active.notes,row);link('本章图文原书',active.source,row);}
+    if(!found.length)add('p','没有匹配项。可换关键词或取消筛选。',detail,'note');
+    else{
+      const list=add('ul','',detail,'side-list');
+      for(const item of pg.rows)listItem(list,unitName(item),()=>selectUnit(item.id,'sidebar'));
+      paging(detail,pg.count);
+    }
+    if(states.query.trim())button('清除搜索',()=>{el('query').value='';states.query='';states.page=0;render()},detail);
+    return;
+  }
+  add('span','章节导航',detail,'pill');add('h2',states.volume?(states.volume==='I'?'第一卷':'第二卷'):'选择一个节点');
+  if(states.volume)button('返回全书总览',()=>selectVolume(''),detail);
+  add('p','从卷次浏览章节；点击章节点展开本章知识卡。点击知识卡可回到证据和原书。');
+  add('p',d.formal_status+'。主题、师承、传播关系目前均不从章节共现推断。',detail,'note');
+  for(const v of groups.filter(v=>!states.volume||v.id==='v-'+states.volume)){
+    const heading=add('h3','');if(states.volume)heading.textContent=v.label;else button(v.label+' · 展开卷次',()=>selectVolume(v.id.slice(2)),heading);
+    const list=add('ul','',detail,'side-list');
+    for(const c of d.chapters.filter(c=>'v-'+c.volume===v.id))listItem(list,'第 '+c.id+' 章｜'+c.title,()=>selectChapter(c.id));
+  }
+}
+function linesOf(s,max=16){
+  const arr=[...s];if(arr.length<=max)return [s];
+  if(arr.length<=max*2)return [arr.slice(0,max).join(''),arr.slice(max).join('')];
+  return [arr.slice(0,max).join(''),arr.slice(max,max*2-1).join('')+'…'];
+}
+function drawNode(n){
+  const g=sv('g',{class:'node'+(n.id===states.selected?' selected':''),transform:'translate('+n.x+' '+n.y+')',
+    role:'button',tabindex:0,'aria-label':n.label,'data-node':n.id});
+  title(sv('title',{},g),n.label);
+  const isUnit=!!n.kind;
+  const fill=n.root?'#193b50':n.volume?'#285e73':isUnit?'#fff':'#edf5f4';
+  sv('rect',{x:-n.w/2,y:-n.h/2,width:n.w,height:n.h,rx:9,fill,stroke:isUnit?(typeColors[n.kind]||'#617780'):'#9bb8bf'},g);
+  if(isUnit)sv('circle',{cx:-n.w/2+10,cy:0,r:3.7,fill:typeColors[n.kind]||'#617780'},g);
+  const list=linesOf(n.label,n.max||13);
+  const txt=sv('text',{'text-anchor':'middle',fill:n.root||n.volume?'#fff':'#193944','font-size':n.root?'16':n.volume?'14':'12','font-weight':n.root||n.volume?'700':'560'},g);
+  for(const [i,s] of list.entries())title(sv('tspan',{x:isUnit?5:0,y:list.length===1?4:(i?10:-5)},txt),s);
+  g.addEventListener('click',()=>{if(!dragged)n.action('mouse')});
+  g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();n.action('keyboard')}});
+}
+function drawEdge(a,b,picked){
+  if(!el('edge').checked)return;
+  const top=a.y+a.h/2, end=b.y-b.h/2, mid=top+(end-top)*.42;
+  sv('path',{d:'M '+a.x+' '+top+' V '+mid+' H '+b.x+' V '+end,class:'edge'+(picked?' selected':'')});
+}
+function compute(){
+  const nodes=[],edges=[];
+  const q=states.query.trim();
+  const root=(label,x,y,action)=>({id:'tree-root',x,y,w:300,h:48,label,root:true,max:20,action});
+  if(states.volume&&!states.chapter&&!states.type&&!q){
+    const w=1100,h=645, batch=d.chapters.filter(c=>c.volume===states.volume);
+    const label=states.volume==='I'?'第一卷':'第二卷';
+    const hub=root(label+' · '+batch.length+' 章',w/2,65,()=>selectVolume(''));nodes.push(hub);
+    batch.forEach((c,i)=>{const n={id:'ch-'+c.id,label:c.id+' '+c.title,x:120+214*(i%5),
+      y:178+104*Math.floor(i/5),w:184,h:55,max:13,action:()=>selectChapter(c.id)};nodes.push(n);edges.push([hub,n]);});
+    return {nodes,edges,w,h,crumb:label+' · 选择章节'};
+  }
+  if(!states.chapter&&!states.type&&!q){
+    const w=1250,h=600;
+    const hub=root('世界现代设计史',w/2,64,()=>fit());nodes.push(hub);
+    for(let v=0;v<2;v++){
+      const model=groups[v], batch=d.chapters.filter(c=>'v-'+c.volume===model.id);
+      const vx=v===0?327:923, base=v===0?90:686, vol={id:model.id,x:vx,y:149,w:190,h:40,volume:true,
+        label:model.label+' · '+batch.length+' 章',action:()=>selectVolume(model.id.slice(2))};
+      nodes.push(vol);edges.push([hub,vol]);
+      batch.forEach((c,i)=>{
+        const n={id:'ch-'+c.id,label:c.id+' '+c.title,x:base+118*(i%5),y:225+103*Math.floor(i/5),
+          w:106,h:58,max:8,action:()=>selectChapter(c.id)};
+        nodes.push(n);edges.push([vol,n]);
+      });
+    }
+    return {nodes,edges,w,h,crumb:'全书总览 · 按卷次与章节'};
+  }
+  const active=chapters.get(states.chapter), found=visibleData(), pg=paginate(found);
+  const cols=4,w=1110,h=Math.max(425,230+Math.ceil(pg.rows.length/cols)*100);
+  const label=active?'第 '+active.id+' 章｜'+active.title:q?'搜索结果 · '+found.length+' 项':d.kinds[states.type]+' · '+found.length+' 张';
+  const hub=root(label,w/2,70,()=>{states.selected='';draw();showDetail()});nodes.push(hub);
+  for(const [i,u] of pg.rows.entries()){
+    const n={id:u.id,label:unitName(u),x:151+269*(i%cols),y:194+100*Math.floor(i/cols),w:231,h:60,max:16,kind:u.kind,
+      action:origin=>selectUnit(u.id,origin)};
+    nodes.push(n);edges.push([hub,n,n.id===states.selected]);
+  }
+  return {nodes,edges,w,h,empty:found.length===0,crumb:label+(pg.count>1?' · 第 '+(states.page+1)+' 页':'')};
+}
+function draw(){
+  scene.replaceChildren();
+  const model=compute();bounds={w:model.w,h:model.h};
+  el('crumb').textContent=model.crumb;
+  for(const edge of model.edges)drawEdge(...edge);
+  for(const n of model.nodes)drawNode(n);
+  if(model.empty)title(sv('text',{x:model.w/2,y:195,'text-anchor':'middle',class:'blank'}),'没有匹配项，请调整搜索或筛选。');
+}
+function paint(){svg.setAttribute('viewBox',[camera.x,camera.y,camera.w,camera.h].join(' '))}
+function fit(){
+  const rect=svg.getBoundingClientRect();const ratio=Math.max(1,rect.width)/Math.max(1,rect.height);
+  camera.w=Math.max(bounds.w,bounds.h*ratio);camera.h=camera.w/ratio;camera.x=(bounds.w-camera.w)/2;camera.y=(bounds.h-camera.h)/2;
+  camera.baseW=camera.w;camera.baseH=camera.h;paint();
+}
+function render(){draw();showDetail();fit()}
+function zoom(f,clientX,clientY){
+  const rect=svg.getBoundingClientRect(), rx=clientX===undefined?.5:(clientX-rect.left)/rect.width,ry=clientY===undefined?.5:(clientY-rect.top)/rect.height;
+  const w=Math.min(camera.baseW*2,Math.max(camera.baseW*.16,camera.w*f));const h=camera.h*(w/camera.w);
+  camera.x+=(camera.w-w)*rx;camera.y+=(camera.h-h)*ry;camera.w=w;camera.h=h;paint();
+}
+let start=null,dragged=false;
+svg.addEventListener('wheel',e=>{e.preventDefault();zoom(e.deltaY>0?1.15:.87,e.clientX,e.clientY)},{passive:false});
+svg.addEventListener('pointerdown',e=>{if(!e.isPrimary||e.button!==0)return;
+  dragged=false;const rect=svg.getBoundingClientRect();start={id:e.pointerId,x:e.clientX,y:e.clientY,wx:camera.x,wy:camera.y,dx:camera.w/rect.width,dy:camera.h/rect.height};});
+svg.addEventListener('pointermove',e=>{
+  if(!start||start.id!==e.pointerId)return;
+  const dx=e.clientX-start.x,dy=e.clientY-start.y;
+  if(!dragged&&Math.hypot(dx,dy)<5)return;
+  if(!dragged){dragged=true;svg.setPointerCapture(e.pointerId);svg.classList.add('dragging')}
+  camera.x=start.wx-dx*start.dx;camera.y=start.wy-dy*start.dy;paint();
+});
+function stop(e){if(start?.id!==e.pointerId)return;start=null;svg.classList.remove('dragging')}
+svg.addEventListener('pointerup',stop);svg.addEventListener('pointercancel',stop);
+el('in').addEventListener('click',()=>zoom(.78));el('out').addEventListener('click',()=>zoom(1.28));el('fit').addEventListener('click',fit);
+el('reset').addEventListener('click',()=>{el('kind').value='';states.type='';el('edge').checked=true;selectChapter('')});
+el('edge').addEventListener('change',draw);
+el('chapter').addEventListener('change',e=>selectChapter(e.target.value));
+el('kind').addEventListener('change',e=>filterType(e.target.value));
+el('query').addEventListener('input',e=>{states.query=e.target.value;if(states.query.trim()){states.chapter='';el('chapter').value=''}states.page=0;states.selected='';render()});
+for(const c of d.chapters)option(el('chapter'),c.id,'第 '+c.id+' 章｜'+c.title);
+for(const [key,label] of Object.entries(d.kinds)){const count=bucket('',key).length;if(count)option(el('kind'),key,label+'（'+count+'）')}
+el('stats').textContent=d.counts.cards+' 张现有草稿 · '+d.counts.chapters+' 章 · '+d.counts.chapter_links+' 条章节导航链接 · 正式关系未纳入';
+el('baseline').textContent='GitHub 数据快照 '+d.snapshot.slice(0,7)+'，未新增或修改史实';
+window.addEventListener('resize',fit);render();
+</script></body></html>

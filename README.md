@@ -24,3 +24,5 @@
 [类型与字段适配（第 1 步）](my-agent/README.md) · [离线 HTML](my-agent/知识元类型适配.html) · [类型边界审查与发现（第 4 步）](my-agent/step-04.md)
 
 工具与既有章节、知识卡分开。第 4 步等待第 3 步的真实判断批次，不以旧库代替。
+
+[交互知识图谱（下载 HTML 离线打开）](my-agent/graph/世界现代设计史-交互知识图谱.html) · [图谱使用说明](my-agent/graph/README.md)
