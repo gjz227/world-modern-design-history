@@ -10,12 +10,12 @@ sources:
       chapter_id: "04"
       source_file: "02-sources/original-markdown/chapter-04.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 4
+version: 5
 ---
 
 ## 描述
@@ -29,6 +29,14 @@ Figure 4.05 illustrates October in an illuminated manuscript, not an independent
 - **媒介与改类理由：** 仅收录十月页这一件泥金图像，不收录整部未刊时祷书作为出版物。 [wdh-04，PDF p.11，图 4.05]
 
 - **媒介与版面：** 手抄时祷书的十月册页，以月份为组织单元；图示对象是泥金绘饰的单页。 [wdh-04，PDF p.11，图 4.05]
+
+## 精读补充
+
+[原书 PDF p.11／印刷页 085／右栏／图 4.05](../../../02-sources/original-markdown/chapter-04.md#pdf-p-11)
+
+- **原书提供的身份与范围：** 图注明确所选是《贝里公爵的豪华时祷书》十月页、泥金手抄本，印作 1485–1489 年；记录为图注断代，不替整部手稿或各制作阶段断代。
+- **图版细读：** 上方半圆图带与下方矩形场景分区，场景又以远处建筑和近景农事形成纵深。图像是单页，不能据此复原整书页序或每月图页格式。
+- **比较与后续问题：** 同页「泥金手抄本」段区分抄写、饰稿和编辑；这是生产组织背景，不是本页各部分的个人署名。比较印刷书时，可先看月份、图面和文本各怎样占据页面。
 
 ## 历史意义
 
@@ -51,6 +59,7 @@ Figure 4.05 illustrates October in an illuminated manuscript, not an independent
 
 ## 验证状态
 
+- 2026-12-06 对照扫描核对本轮新增内容；图注、图面观察和比较各自标明。旧记录未重新核验的部分不随之升级。
 - 已登记原书片段与源文件目录。扫描页已转换并归档，当前可打开[底本图文 Markdown](../../../02-sources/original-markdown/chapter-04.md#pdf-p-11)回查。
 - 提炼依据含扫描识别文本；未把未校引语、外部来源或验证日期写成已有事实。此处未填写 `last_verified`、`review_due`，不宣称通过正式字段门禁。
 - [逐条证据与定位](../../quality/evidence/works/tres-riches-heures-october.md)

@@ -10,12 +10,12 @@ sources:
       chapter_id: "04"
       source_file: "02-sources/original-markdown/chapter-04.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 4
+version: 5
 ---
 
 ## 描述
@@ -29,6 +29,14 @@ The surviving illustration records a historical mechanical device; it is not the
 - **媒介：** 条目是文献里的水钟插图，记录机械设计构想；图像不是传世机械实物。 [wdh-04，PDF p.18，图 4.08]
 
 - **题材与文献：** 图注将水钟图归入加扎利《精巧机械装置知识》；同页正文谈到报时与自动乐师。 [wdh-04，PDF p.18，图 4.08]
+
+## 精读补充
+
+[原书 PDF p.18／印刷页 092／左栏／图 4.08](../../../02-sources/original-markdown/chapter-04.md#pdf-p-18)
+
+- **原书提供的身份与范围：** 图注把水钟图与加扎利及《精巧机械装置知识》联系，标 1206 年。该年份先当作底本所给来源定位，不能证明图示装置现存。
+- **图版细读：** 画面左侧有文字，中间有上方弧形区、横排造型和下方人物。正文将该例和显示时间、天体运行以及报时表演并述；本图不能单独证实内部机构或运行状态。
+- **比较与后续问题：** 这里可研究同一页面如何让读者同时理解装置外形和表演构想；不要把书中再现物当成一台经检验的实物。
 
 ## 历史意义
 
@@ -51,6 +59,7 @@ The surviving illustration records a historical mechanical device; it is not the
 
 ## 验证状态
 
+- 2026-12-06 对照扫描核对本轮新增内容；图注、图面观察和比较各自标明。旧记录未重新核验的部分不随之升级。
 - 已登记原书片段与源文件目录。扫描页已转换并归档，当前可打开[底本图文 Markdown](../../../02-sources/original-markdown/chapter-04.md#pdf-p-18)回查。
 - 提炼依据含扫描识别文本；未把未校引语、外部来源或验证日期写成已有事实。此处未填写 `last_verified`、`review_due`，不宣称通过正式字段门禁。
 - [逐条证据与定位](../../quality/evidence/works/al-jazari-water-clock-fig-4-08.md)

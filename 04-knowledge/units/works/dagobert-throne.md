@@ -10,12 +10,12 @@ sources:
       chapter_id: "04"
       source_file: "02-sources/original-markdown/chapter-04.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 4
+version: 5
 ---
 
 ## 描述
@@ -29,6 +29,14 @@ Figure 4.01 illustrates the throne associated with Dagobert as an example of med
 - **器型：** 按图注与达戈贝特相关的王座作为中世纪坐具实例；图注称名不单独证明每一部件的制作年代。 [wdh-04，PDF p.5，图 4.01]
 
 - **身份与图注：** 教材将王座联系于法国达戈贝特一世，并在图注标出7世纪。 [wdh-04，PDF p.5，图 4.01]
+
+## 精读补充
+
+[原书 PDF p.5／印刷页 079／左栏／图 4.01](../../../02-sources/original-markdown/chapter-04.md#pdf-p-5)
+
+- **原书提供的身份与范围：** 图注认定法国、7 世纪，并以达戈贝特一世命名；这个标记不证明照片中所有构件同时制成。
+- **图版细读：** 图上可辨座下两侧交错的斜向构件，以及座上部的弧形轮廓。暗部不足以判定材质、接合和可折叠性。
+- **比较与后续问题：** 可与图坦卡蒙墓折椅比较交叉形体，但要把「形体相似」与「两件都能折叠」分开。王座的名称可作为考察权力标志的起点，不足以重建使用礼仪。
 
 ## 历史意义
 
@@ -51,6 +59,7 @@ Figure 4.01 illustrates the throne associated with Dagobert as an example of med
 
 ## 验证状态
 
+- 2026-12-06 对照扫描核对本轮新增内容；图注、图面观察和比较各自标明。旧记录未重新核验的部分不随之升级。
 - 已登记原书片段与源文件目录。扫描页已转换并归档，当前可打开[底本图文 Markdown](../../../02-sources/original-markdown/chapter-04.md#pdf-p-5)回查。
 - 提炼依据含扫描识别文本；未把未校引语、外部来源或验证日期写成已有事实。此处未填写 `last_verified`、`review_due`，不宣称通过正式字段门禁。
 - [逐条证据与定位](../../quality/evidence/works/dagobert-throne.md)

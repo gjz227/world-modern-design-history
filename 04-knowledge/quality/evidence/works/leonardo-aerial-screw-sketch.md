@@ -6,6 +6,8 @@
 |---|---|---|---|---|---|---|---|---|
 | evd-leonardo-aerial-screw-sketch-001 | leonardo-aerial-screw-sketch | claim-leonardo-aerial-screw-sketch-01 · 对象辨识 | wdh-06 | PDF p.8，图 6.02 | 飞机螺旋桨手绘草图 | entity_identity_only | book_wdh | |
 | evd-leonardo-aerial-screw-sketch-002 | leonardo-aerial-screw-sketch | claim-leonardo-aerial-screw-sketch-02 · 媒介与改类理由 | wdh-06 | PDF p.8，图 6.02 | | source_claim | book_wdh | |
+| evd-leonardo-aerial-screw-sketch-003 | leonardo-aerial-screw-sketch | claim-leonardo-aerial-screw-sketch-03 · 图注身份与范围 | wdh-06 | [PDF p.8／印刷页 122／跨栏／图 6.02](../../../../02-sources/original-markdown/chapter-06.md#pdf-p-8)（图注） | 飞机螺旋桨手绘草图 | source_claim | book_wdh | |
+| evd-leonardo-aerial-screw-sketch-004 | leonardo-aerial-screw-sketch | claim-leonardo-aerial-screw-sketch-04 · 图像特征 | wdh-06 | [PDF p.8／印刷页 122／跨栏／图 6.02](../../../../02-sources/original-markdown/chapter-06.md#pdf-p-8)（图面；正文语境另见知识元） | 不适用：原图观察，无逐字引语 | basic_fact | book_wdh | |
 
 [对应知识卡](../../../units/works/leonardo-aerial-screw-sketch.md) · [断言登记](../../claims-ch01-07.md)
 

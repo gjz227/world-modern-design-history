@@ -10,12 +10,12 @@ sources:
       chapter_id: "06"
       source_file: "02-sources/original-markdown/chapter-06.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 4
+version: 5
 ---
 
 ## 描述
@@ -29,6 +29,14 @@ The chapter uses the figure to illustrate a distinctive Ottoman court calligraph
 - **视觉形态：** 图示苏莱曼的图格拉是宫廷书写标识的特定图例；不用它代表所有图格拉。 [wdh-06，PDF p.38，图 6.17]
 
 - **字形与制度：** 同页把图格拉放在官方公文语境，说明苏莱曼式样以花体阿拉伯文字表现统治者称号。 [wdh-06，PDF p.38，图 6.17]
+
+## 精读补充
+
+[原书 PDF p.38／印刷页 152／左栏／图 6.17](../../../02-sources/original-markdown/chapter-06.md#pdf-p-38)
+
+- **原书提供的身份与范围：** 原注将该图格拉归苏莱曼，正文把图格拉连到官方文书及帝王自称的语境；不由图注给这幅图另外指定文书种类或制作日期。
+- **图版细读：** 左侧是叠合的环形，中部竖划明显，线条伸向右侧。书写、轮廓与内填花纹形成层级；这里未译读整幅文字。
+- **比较与后续问题：** 可同德川家纹比较权威标记如何取得辨识度，但图格拉还有书写与授权语境，不能仅当作通用纹章或现代商标。
 
 ## 历史意义
 
@@ -51,6 +59,7 @@ The chapter uses the figure to illustrate a distinctive Ottoman court calligraph
 
 ## 验证状态
 
+- 2026-12-06 对照扫描核对本轮新增内容；图注、图面观察和比较各自标明。旧记录未重新核验的部分不随之升级。
 - 已登记原书片段与源文件目录。扫描页已转换并归档，当前可打开[底本图文 Markdown](../../../02-sources/original-markdown/chapter-06.md#pdf-p-38)回查。
 - 提炼依据含扫描识别文本；未把未校引语、外部来源或验证日期写成已有事实。此处未填写 `last_verified`、`review_due`，不宣称通过正式字段门禁。
 - [逐条证据与定位](../../quality/evidence/works/suleiman-tughra-fig-6-17.md)

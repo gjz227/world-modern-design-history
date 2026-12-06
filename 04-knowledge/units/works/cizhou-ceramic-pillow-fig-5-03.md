@@ -10,12 +10,12 @@ sources:
       chapter_id: "05"
       source_file: "02-sources/original-markdown/chapter-05.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 4
+version: 5
 ---
 
 ## 描述
@@ -29,6 +29,14 @@ The caption of figure 5.03 identifies the Cizhou ceramic pillow as Northern Song
 - **器型与年代：** 对象按图注为北宋磁州窑瓷枕，朝代信息不细化为未载的确切年份。 [wdh-05，PDF p.5，图 5.03]
 
 - **年代与类别：** 图注归为北宋磁州窑瓷枕；正文把瓷枕置于宋代日用器和窑业增长的讨论。 [wdh-05，PDF p.5，图 5.03]
+
+## 精读补充
+
+[原书 PDF p.5／印刷页 099／左栏／图 5.03](../../../02-sources/original-markdown/chapter-05.md#pdf-p-5)
+
+- **原书提供的身份与范围：** 图注标为北宋、960–1127 年。这是朝代范围，不是制作年；不从通类说明补具体窑址、作坊或藏品编号。
+- **图版细读：** 图上从斜上方看得到折角枕面、边框、枝上鸟纹和侧壁纹饰。面与壁使用不同构图；黑白照片不足以鉴定釉色、胎质和用笔。
+- **比较与后续问题：** 正文在同页把瓷枕放进宋代碗盘以外的器物生产中。与绳文陶器比较时，先看纹样依附在卧放的平面还是环绕的器壁上，不推定工艺延续。
 
 ## 历史意义
 
@@ -51,6 +59,7 @@ The caption of figure 5.03 identifies the Cizhou ceramic pillow as Northern Song
 
 ## 验证状态
 
+- 2026-12-06 对照扫描核对本轮新增内容；图注、图面观察和比较各自标明。旧记录未重新核验的部分不随之升级。
 - 已登记原书片段与源文件目录。扫描页已转换并归档，当前可打开[底本图文 Markdown](../../../02-sources/original-markdown/chapter-05.md#pdf-p-5)回查。
 - 提炼依据含扫描识别文本；未把未校引语、外部来源或验证日期写成已有事实。此处未填写 `last_verified`、`review_due`，不宣称通过正式字段门禁。
 - [逐条证据与定位](../../quality/evidence/works/cizhou-ceramic-pillow-fig-5-03.md)

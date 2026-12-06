@@ -10,12 +10,12 @@ sources:
       chapter_id: "07"
       source_file: "02-sources/original-markdown/chapter-07.md"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 confidence: low
 consensus: tentative
 source_count: 1
 evidence_status: unverified
-version: 4
+version: 5
 ---
 
 ## 描述
@@ -29,6 +29,14 @@ Figure 7.19 documents this edition associated with Hon’ami Kōetsu and Suminok
 - **版本：** 图中所标版本为 1608 年印本，与本阿弥光悦、角仓素庵有关；该日期不是故事原作创作年份。 [wdh-07，PDF p.25，图 7.19]
 
 - **版本与印刷：** 1608年图示本关联本阿弥光悦与角仓素庵；正文以其说明活字如何容纳书法字形。 [wdh-07，PDF p.25，图 7.19]
+
+## 精读补充
+
+[原书 PDF p.25／印刷页 183／跨栏／图 7.19](../../../02-sources/original-markdown/chapter-07.md#pdf-p-25)
+
+- **原书提供的身份与范围：** 图注并列本阿弥光悦和角仓素庵，列 1608 年。具体职责需结合正文；不将两人写成古典故事作者，也不把 1608 年当成故事原作年份。
+- **图版细读：** 图示左页为带边框的场景，右页为纵向手写风格字列。正文把这一版本作为活字印刷可有较高艺术水平的例子；不能凭单张黑白印样判断全书印色、用纸或每个字的制版细节。
+- **比较与后续问题：** 与《寻爱绮梦》1499 年跨页对读，可具体比较一边整页画一边纵排字，与两页同时以上图下文排列的区别。
 
 ## 历史意义
 
@@ -51,6 +59,7 @@ Figure 7.19 documents this edition associated with Hon’ami Kōetsu and Suminok
 
 ## 验证状态
 
+- 2026-12-06 对照扫描核对本轮新增内容；图注、图面观察和比较各自标明。旧记录未重新核验的部分不随之升级。
 - 已登记原书片段与源文件目录。扫描页已转换并归档，当前可打开[底本图文 Markdown](../../../02-sources/original-markdown/chapter-07.md#pdf-p-25)回查。
 - 提炼依据含扫描识别文本；未把未校引语、外部来源或验证日期写成已有事实。此处未填写 `last_verified`、`review_due`，不宣称通过正式字段门禁。
 - [逐条证据与定位](../../quality/evidence/publications/tales-of-ise-1608-print.md)
