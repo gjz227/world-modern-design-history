@@ -15,7 +15,7 @@ consensus: tentative
 confidence: low
 source_count: 1
 evidence_status: unverified
-version: 4
+version: 5
 ---
 
 ## 描述
@@ -39,6 +39,8 @@ The cover identifies issue 2 rather than the internal page shown nearby. [wdh-18
 **图面、比较与可知范围。** BLAST 与 WAR NUMBER 分处顶端，JULY 1915 贴在右侧留白；黑底的折线和斜向密集图案与顶部刊名分层。比较同页内页可见以字级构成宣言和以图形构成封面的区别，不能由封面推定整期页式或印刷颜色。
 
 **证据边界。** 同一原书的图注、图面和正文互相定位，不是独立外证。比较仅用于研究，不登记为已经审定的正式关系。[证据账](../../quality/evidence/publications/blast-issue-2.md)。
+
+**相邻图版复核。** 图 18.18 的图注只称《爆炸》的页面并写 1915 年，未标期次。正文讨论宣言用单一字体、不同字级和大小写交错，页上也可见重复的 BLAST 与不对称文字轮廓。图 18.19 的第二期封面不能替图 18.18 确认期次。 这页作为同刊排版比较材料附录，不纳入第二期版次字段，也不另造版本。[回看图 18.18](../../../02-sources/original-markdown/chapter-18.md#pdf-p-22)。
 
 ## 历史意义
 
