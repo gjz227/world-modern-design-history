@@ -1330,9 +1330,9 @@ B. Dunlop, 1840—1921年)发明的充气轮胎。
 
 THE ROVER SAFETY
 
-![原书图版（图号待核）](chapter-09-p013-funk-01.jpg)
+![图 9.05｜Rover Safety 自行车广告](chapter-09-p013-funk-01.jpg)
 
-**原书图版（图号待核）** · 原 PDF 第 13 页 · 左栏
+**图 9.05｜Rover Safety 自行车广告** · 原 PDF 第 13 页 · 左栏
 
 STARLEY &amp; SUTTON, METEOR WORKS, WEST DIEHARD, COVENTRY. ENGLAND.
 

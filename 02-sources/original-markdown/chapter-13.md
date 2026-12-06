@@ -2576,10 +2576,6 @@ Workshops) o按他的话说，他想要“推广莫里
 
 ## PDF p. 23
 
-![原书图版（图号待核）](chapter-13-p023-funk-01.jpg)
-
-**原书图版（图号待核）** · 原 PDF 第 23 页 · 跨栏
-
 No. 317 ARM ROCKER, SPRING SEAT CUSH ION, SHWEFSKIN, VELOUR OR cotton VELVET CRAFTSMA隸 CANVAS HEIGHT OF BACK FROM FLOOR 3s in. height of seat from floor 15 in. size of SEAT 21 in. wide. 19 in. deep
 
 No. 318
@@ -2594,15 +2590,15 @@ $16.50 CRAFTS'IAN CAKVAS
 
 13.50 HEIGHT OF BACK FROM FLOOR 38 in. HEIGHT OF SEAT FROM FLOOR 18 in. SIZE OF SEAT 21 ill. WIDE, 19 in. DEEP
 
-![原书图版（图号待核）](chapter-13-p023-funk-02.jpg)
-
-**原书图版（图号待核）** · 原 PDF 第 23 页 · 跨栏
-
 No. 219 SETTLE, SPRING SEAT CUSHION
 
 SOFT LEATHER VELOUR OR COTTON VELVET CRAFTSMAN CANVAS HEIGHT OF BACK FROM FLOOR
 
 HEIGHT OF SEAT FROM FLOOR LENGTH 72 in. DEPTH 23 in,
+
+![图 13.09｜古斯塔夫·斯蒂克利家具目录页](chapter-13-p023-f13-09-verified.jpg)
+
+**图 13.09｜古斯塔夫·斯蒂克利家具目录页** · 原 PDF 第 23 页 · 跨栏
 
 图1399:古斯塔夫•斯蒂克利，目录页，1909年左右。
 
@@ -6424,9 +6420,9 @@ LEVI STRAUSS &amp; GO.
 
 FACTORY-SAN FRANCISCO*CAL. COPPER RIVETED
 
-![原书图版（图号待核）](chapter-13-p055-funk-02.jpg)
+![图 13.28｜Levi Strauss & Co. 商标](chapter-13-p055-funk-02.jpg)
 
-**原书图版（图号待核）** · 原 PDF 第 55 页 · 跨栏
+**图 13.28｜Levi Strauss & Co. 商标** · 原 PDF 第 55 页 · 跨栏
 
 T ft A O E
 
@@ -6562,9 +6558,9 @@ Manufactures in the United States, Vol. 2,1860—
 
 WUMW
 
-![原书图版（图号待核）](chapter-13-p056-funk-01.jpg)
+![图 13.30｜《Rough on Rats》广告](chapter-13-p056-funk-01.jpg)
 
-**原书图版（图号待核）** · 原 PDF 第 56 页 · 右栏
+**图 13.30｜《Rough on Rats》广告** · 原 PDF 第 56 页 · 右栏
 
 1860—1910》(The Rise of Big Business, 1860— ”10)揭示了业务的扩展在19世纪时期成为设
 

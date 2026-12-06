@@ -776,9 +776,9 @@ Ogata)所注意到的，该展览赞扬了展览中所展
 
 平面艺术有兴趣。乔治，莱曼(Georges Lemmen,
 
-![原书图版（图号待核）](chapter-12-p008-funk-01.jpg)
+![图 12.04｜Tropon 海报](chapter-12-p008-funk-01.jpg)
 
-**原书图版（图号待核）** · 原 PDF 第 8 页 · 右栏
+**图 12.04｜Tropon 海报** · 原 PDF 第 8 页 · 左栏
 
 困12.04:亨利•凡•德♦维尔德，Tropon海报，1897年。
 
@@ -1216,9 +1216,9 @@ Workshops )的先例，麦耶-格拉非也成立了一
 
 巴黎细木家具生产商采用新艺术风格生产家具，
 
-![原书图版（图号待核）](chapter-12-p012-funk-02.jpg)
+![图 12.08｜沙龙套装家具](chapter-12-p012-funk-02.jpg)
 
-**原书图版（图号待核）** · 原 PDF 第 12 页 · 右栏
+**图 12.08｜沙龙套装家具** · 原 PDF 第 12 页 · 右栏
 
 图1208:乔治•德•弗赫，沙龙套装家具，1900年。私人
 
@@ -1855,6 +1855,10 @@ abcdefgbijklmnopq rsMxyz caauaaou ^xcefiflffffiffl —o
 (123456789 0) ?
 
 FfSiDXIUM DESKXNY • WCNOT, ,f *W*w 3 PAFTTXIŒI D&gt; «*!*« 4. 4 •*• C«wh«4 ***" E J. nM CahMli, PAJUS (W)
+
+![图 12.13｜奥理奥勒字体样张](chapter-12-p018-f12-13-verified.jpg)
+
+**图 12.13｜奥理奥勒字体样张** · 原 PDF 第 18 页 · 右栏
 
 图1213：乔治•奥理奥勒，奥理奥勒字体，1901年。
 
@@ -2600,9 +2604,9 @@ Foundry)将一种艾克曼字母表铸造成金属字体，
 
 ^ Fetfe Sckmann ass
 
-![原书图版（图号待核）](chapter-12-p025-funk-01.jpg)
+![图 12.16｜艾克曼字体样张](chapter-12-p025-funk-01.jpg)
 
-**原书图版（图号待核）** · 原 PDF 第 25 页 · 左栏
+**图 12.16｜艾克曼字体样张** · 原 PDF 第 25 页 · 左栏
 
 Die wahrs Hlldunn betielrt nkftr !n I»I«m W®en g Iwrew 3e4m*iTBwkrerti. ian» Hem in tob«i«l /” 32收1皿8 &lt;1 岐 aemS，s uod dBrlMellshroH &lt;t« v«llmi&lt;t«!. &amp;d&lt;el
 
@@ -3612,9 +3616,9 @@ Sanatorium), 一个在维也纳市郊的提供给遭受
 
 生产的家具和照明设备。霍夫曼还在疗养院为
 
-![原书图版（图号待核）](chapter-12-p034-funk-01.jpg)
+![图 12.23｜扶手椅](chapter-12-p034-funk-01.jpg)
 
-**原书图版（图号待核）** · 原 PDF 第 34 页 · 左栏
+**图 12.23｜扶手椅** · 原 PDF 第 34 页 · 左栏
 
 图1223:卡拉曼♦穆萨，金钟柏扶手椅，嬢嵌做木和黄铜，
 
@@ -3624,9 +3628,9 @@ Sanatorium), 一个在维也纳市郊的提供给遭受
 
 第12章 新艺术和装饰的冲动( 1890—1914)
 
-![原书图版（图号待核）](chapter-12-p034-funk-02.jpg)
+![图 12.24｜约瑟夫·霍夫曼设计的椅子](chapter-12-p034-funk-02.jpg)
 
-**原书图版（图号待核）** · 原 PDF 第 34 页 · 右栏
+**图 12.24｜约瑟夫·霍夫曼设计的椅子** · 原 PDF 第 34 页 · 右栏
 
 图1224:约瑟夫•霍夫曼，椅子，1905年。
 
