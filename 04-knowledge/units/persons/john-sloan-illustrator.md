@@ -1,0 +1,31 @@
+---
+title: "约翰·斯隆"
+name_en: "John Sloan"
+type: person
+sources:
+  - citation: "《世界设计史》第13章〈美国〉"
+    location: "PDF p.46 右中；PDF p.51 右中"
+    evidence_ref:
+      doc_id: wdh-13
+      chapter_id: "13"
+      source_file: 02-sources/original-markdown/chapter-13.md
+created: "2026-12-07"
+updated: "2026-12-07"
+confidence: low
+consensus: tentative
+source_count: 1
+evidence_status: unverified
+version: 1
+---
+
+# 约翰·斯隆
+
+## 定义与边界
+
+原章先列为《小伙子》插图者，再列小杂志招贴创作者；后一个名目没有明确一一对应的刊名。
+
+## 原书断言与证据
+
+- [PDF p.46 右中；PDF p.51 右中](../../../02-sources/original-markdown/chapter-13.md#pdf-p-46)：原章先列为《小伙子》插图者，再列小杂志招贴创作者；后一个名目没有明确一一对应的刊名。
+
+[断言证据表](../../quality/evidence/persons/john-sloan-illustrator.md) · [逐小节精读](../../../chapters/sections/13.md)
