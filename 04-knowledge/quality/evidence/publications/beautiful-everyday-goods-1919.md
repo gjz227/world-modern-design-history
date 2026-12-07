@@ -1,0 +1,5 @@
+# 《更美的日常用品》｜证据
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-beautiful-everyday-goods-1919-001 | beautiful-everyday-goods-1919 | definition | wdh-26 | [PDF p.2 右末至PDF p.3 左](../../../../02-sources/original-markdown/chapter-26.md#pdf-p-2) | — | source_claim | book_wdh | 2026-12-07 |
