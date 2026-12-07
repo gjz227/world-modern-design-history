@@ -1,0 +1,5 @@
+# 亨克·沃达｜证据
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-henk-wouda-ch24-001 | henk-wouda-ch24 | definition | wdh-24 | [PDF p.5 右至PDF p.7 左](../../../../02-sources/original-markdown/chapter-24.md#pdf-p-5) | — | source_claim | book_wdh | 2026-12-07 |
