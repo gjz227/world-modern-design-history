@@ -1,0 +1,5 @@
+# 卡伦·布洛｜证据
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-karen-bulow-ch31-001 | karen-bulow-ch31 | definition | wdh-31 | [11两栏](../../../../02-sources/original-markdown/chapter-31.md#pdf-p-11) | — | source_claim | book_wdh | 2026-12-07 |
