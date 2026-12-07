@@ -1,0 +1,31 @@
+---
+title: "谢尔盖·希丘金"
+name_en: "Sergei Shchukin"
+type: person
+sources:
+  - citation: "《世界设计史》第18章〈先锋派的艺术与文学〉"
+    location: "PDF p.18 左下–右上"
+    evidence_ref:
+      doc_id: wdh-18
+      chapter_id: "18"
+      source_file: 02-sources/original-markdown/chapter-18.md
+created: "2026-12-07"
+updated: "2026-12-07"
+confidence: low
+consensus: tentative
+source_count: 1
+evidence_status: unverified
+version: 1
+---
+
+# 谢尔盖·希丘金
+
+## 定义与边界
+
+莫斯科收藏渠道；原书后文将其住宅作为卡门斯基书页的题材。
+
+## 原书断言与证据
+
+- [PDF p.18 左下–右上](../../../02-sources/original-markdown/chapter-18.md#pdf-p-18)：莫斯科收藏渠道；原书后文将其住宅作为卡门斯基书页的题材。
+
+[断言证据表](../../quality/evidence/persons/sergei-shchukin-ch18.md) · [逐小节精读](../../../chapters/sections/18.md)
