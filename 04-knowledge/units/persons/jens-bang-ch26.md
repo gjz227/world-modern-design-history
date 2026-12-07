@@ -1,0 +1,31 @@
+---
+title: "延斯·邦"
+name_en: "Jens Bang"
+type: person
+sources:
+  - citation: "《世界设计史》第26章〈斯堪的纳维亚〉"
+    location: "PDF p.11 右"
+    evidence_ref:
+      doc_id: wdh-26
+      chapter_id: "26"
+      source_file: 02-sources/original-markdown/chapter-26.md
+created: "2026-12-07"
+updated: "2026-12-07"
+confidence: low
+consensus: tentative
+source_count: 1
+evidence_status: unverified
+version: 1
+---
+
+# 延斯·邦
+
+## 定义与边界
+
+在Holmegaard负责设计，非B&O的Peter Boas Bang。
+
+## 原书断言与证据
+
+- [PDF p.11 右](../../../02-sources/original-markdown/chapter-26.md#pdf-p-11)：在Holmegaard负责设计，非B&O的Peter Boas Bang。
+
+[断言证据表](../../quality/evidence/persons/jens-bang-ch26.md) · [逐小节精读](../../../chapters/sections/26.md)
