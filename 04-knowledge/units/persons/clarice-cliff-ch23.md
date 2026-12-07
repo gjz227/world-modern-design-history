@@ -1,0 +1,31 @@
+---
+title: "克拉丽斯·克利夫"
+name_en: "Clarice Cliff"
+type: person
+sources:
+  - citation: "《世界设计史》第23章〈英国〉"
+    location: "PDF p.13 右至PDF p.14 左"
+    evidence_ref:
+      doc_id: wdh-23
+      chapter_id: "23"
+      source_file: 02-sources/original-markdown/chapter-23.md
+created: "2026-12-07"
+updated: "2026-12-07"
+confidence: low
+consensus: tentative
+source_count: 1
+evidence_status: unverified
+version: 1
+---
+
+# 克拉丽斯·克利夫
+
+## 定义与边界
+
+本书以纽波特作坊和彩饰、系列及后来艺术总监工作为线索。
+
+## 原书断言与证据
+
+- [PDF p.13 右至PDF p.14 左](../../../02-sources/original-markdown/chapter-23.md#pdf-p-13)：本书以纽波特作坊和彩饰、系列及后来艺术总监工作为线索。
+
+[断言证据表](../../quality/evidence/persons/clarice-cliff-ch23.md) · [逐小节精读](../../../chapters/sections/23.md)
