@@ -1,0 +1,31 @@
+---
+title: "克里斯蒂安·赫特"
+name_en: "Christian Herter"
+type: person
+sources:
+  - citation: "《世界设计史》第13章〈美国〉"
+    location: "PDF p.16 左中"
+    evidence_ref:
+      doc_id: wdh-13
+      chapter_id: "13"
+      source_file: 02-sources/original-markdown/chapter-13.md
+created: "2026-12-07"
+updated: "2026-12-07"
+confidence: low
+consensus: tentative
+source_count: 1
+evidence_status: unverified
+version: 1
+---
+
+# 克里斯蒂安·赫特
+
+## 定义与边界
+
+本章列其为赫特兄弟之一，工作室另一设计师散蒂耶区别署名。
+
+## 原书断言与证据
+
+- [PDF p.16 左中](../../../02-sources/original-markdown/chapter-13.md#pdf-p-16)：本章列其为赫特兄弟之一，工作室另一设计师散蒂耶区别署名。
+
+[断言证据表](../../quality/evidence/persons/christian-herter.md) · [逐小节精读](../../../chapters/sections/13.md)
