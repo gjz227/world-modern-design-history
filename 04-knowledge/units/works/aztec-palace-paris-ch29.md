@@ -1,0 +1,31 @@
+---
+title: "1889年巴黎展墨西哥“阿兹特克宫”"
+name_en: ""
+type: work
+sources:
+  - citation: "《世界设计史》第29章〈拉丁美洲：古巴、墨西哥和巴西〉"
+    location: "PDF p.15 右栏上"
+    evidence_ref:
+      doc_id: wdh-29
+      chapter_id: "29"
+      source_file: 02-sources/original-markdown/chapter-29.md
+created: "2026-12-07"
+updated: "2026-12-07"
+confidence: low
+consensus: tentative
+source_count: 1
+evidence_status: unverified
+version: 1
+---
+
+# 1889年巴黎展墨西哥“阿兹特克宫”
+
+## 定义与边界
+
+历史宫样象征国家身份，和法国机械馆的技术风格不同。
+
+## 原书断言与证据
+
+- [PDF p.15 右栏上](../../../02-sources/original-markdown/chapter-29.md#pdf-p-15)：历史宫样象征国家身份，和法国机械馆的技术风格不同。
+
+[断言证据表](../../quality/evidence/works/aztec-palace-paris-ch29.md) · [逐小节精读](../../../chapters/sections/29.md)
