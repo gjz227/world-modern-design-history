@@ -1,0 +1,31 @@
+---
+title: "烟草广告中侍者的声音识别史"
+name_en: ""
+type: work
+sources:
+  - citation: "《世界设计史》第28章〈美国〉"
+    location: "PDF p.69 右栏下"
+    evidence_ref:
+      doc_id: wdh-28
+      chapter_id: "28"
+      source_file: 02-sources/original-markdown/chapter-28.md
+created: "2026-12-07"
+updated: "2026-12-07"
+confidence: low
+consensus: tentative
+source_count: 1
+evidence_status: unverified
+version: 1
+---
+
+# 烟草广告中侍者的声音识别史
+
+## 定义与边界
+
+与货架包装不同，历史特征为角色及广播声音，不复述促销口号。
+
+## 原书断言与证据
+
+- [PDF p.69 右栏下](../../../02-sources/original-markdown/chapter-28.md#pdf-p-69)：与货架包装不同，历史特征为角色及广播声音，不复述促销口号。
+
+[断言证据表](../../quality/evidence/works/philip-morris-bellhop-ch28.md) · [逐小节精读](../../../chapters/sections/28.md)
