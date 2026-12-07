@@ -1,0 +1,5 @@
+# 塞韦罗·波扎蒂（塞波）｜证据
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-severo-pozzati-sepo-ch27-001 | severo-pozzati-sepo-ch27 | definition | wdh-27 | [PDF p.32 右至PDF p.33 左](../../../../02-sources/original-markdown/chapter-27.md#pdf-p-32) | — | source_claim | book_wdh | 2026-12-07 |
