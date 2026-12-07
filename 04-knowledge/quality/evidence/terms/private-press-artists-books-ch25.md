@@ -1,0 +1,5 @@
+# 捷克艺术家的私人出版｜证据
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-private-press-artists-books-ch25-001 | private-press-artists-books-ch25 | definition | wdh-25 | [PDF p.15 左](../../../../02-sources/original-markdown/chapter-25.md#pdf-p-15) | — | source_claim | book_wdh | 2026-12-07 |
