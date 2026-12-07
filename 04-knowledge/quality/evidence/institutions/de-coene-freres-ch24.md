@@ -1,0 +1,5 @@
+# 德科恩兄弟家具制造公司｜证据
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-de-coene-freres-ch24-001 | de-coene-freres-ch24 | definition | wdh-24 | [PDF p.27 右；PDF p.29 左至PDF p.30 左](../../../../02-sources/original-markdown/chapter-24.md#pdf-p-27) | — | source_claim | book_wdh | 2026-12-07 |
